@@ -1,50 +1,85 @@
+<div align="center">
+
+<img src="assets/apple-touch-icon.png" width="96" alt="Candle icon">
+
 # Asian Lives Matter
 
-This is a community-maintained, sourced news timeline of violence against Asian and Asian American people, and of the response to it.
+**A community-maintained, sourced news timeline of violence against Asian and Asian American people, and the response to it.**
 
-The first case page is **Jie Cai "Jacky" Liang**, a 42-year-old chef who was beaten on a Brooklyn subway platform on November 25, 2026 and died on December 4.
+![Languages](https://img.shields.io/badge/languages-English%20%7C%20%E4%B8%AD%E6%96%87-3a4044)
+![Static site](https://img.shields.io/badge/site-static%20HTML-5c6468)
+![Code license](https://img.shields.io/badge/code-MIT-b8923a)
+![Content license](https://img.shields.io/badge/content-CC%20BY%204.0-b8923a)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-4f6b58)
 
-It is a plain static site with no build step and no dependencies. GitHub Pages hosts it for free.
+English | [中文](README_zh.md)
 
-## Structure
+</div>
 
+---
+
+## About
+
+When violence against Asian and Asian American people makes the news, the coverage spreads across dozens of outlets in several languages and is hard to follow over time. This project gathers it in one place, in order, with a source for every entry, in English and Chinese.
+
+The first case is **Jie Cai "Jacky" Liang (梁杰财)**, a 42-year-old chef who was beaten on a Brooklyn subway platform on November 25, 2026, and died on December 4.
+
+### Features
+
+- **Case timelines** with search, category filters and a scrubber bar along the bottom of the page.
+- **Bilingual**: every entry has English and Chinese text; switch with the `EN | 中文` toggle.
+- **Every entry is sourced** and links to the original reporting.
+- **Family fundraiser link** per case, shown only when confirmed by news reports.
+- **Static site**: plain HTML, CSS, JavaScript and JSON. No build step, no dependencies.
+
+## Contribute
+
+Found reporting we're missing? Give your AI coding agent (Claude Code, Cursor, Codex…) this prompt, replacing the link:
+
+```text
+Read AGENTS.md in https://github.com/liltom-dev/asian-lives-matter, then add this news story to the Jacky Liang timeline the way it describes: <article link>
+
+Write the title and summary in your own words in English and Chinese, cite the source, follow the editorial rules, run `node scripts/validate.mjs`, and open a pull request against main.
 ```
-index.html                  Case page: case switcher, stats, timeline, bottom scrubber bar
-                            (index.html?case=<slug>; opens the default case from data/cases.json)
-cases/jie-cai-liang.html    Redirect from the old case URL
-contribute.html             How to contribute and the editorial rules
-about.html                  About and corrections
-data/cases.json             Cases in the switcher bar, hero text, default case
-data/jie-cai-liang.json     Timeline entries for the case  ← most contributions go here
-assets/                     CSS, the timeline renderer and site config
-scripts/validate.mjs        Data checker (runs in CI on every pull request)
-.github/                    Issue form for news links, PR template, CI workflow
-```
 
-## Set up (once)
+Every pull request goes through an automatic data check, an AI review against the editorial rules, and approval by a maintainer. Nothing is merged automatically.
 
-1. Create a GitHub repo named `asian-lives-matter` and push these files.
-2. In `assets/site.js`, set `repo` to your repo URL so the "Submit" and "Edit" buttons work.
-3. Go to **Settings → Pages → Build and deployment**. Choose **Deploy from a branch**, then `main` and `/ (root)`.
-4. The site goes live at `https://<user>.github.io/asian-lives-matter/`.
-5. Recommended: go to **Settings → Branches** and protect `main`. Require a pull request review and the `Validate timeline data` check before merging. Every change is then reviewed by a maintainer.
+No agent? [Submit a link with the issue form](../../issues/new?template=news-submission.yml), or edit `data/<case>.json` yourself. See [AGENTS.md](AGENTS.md) for the format and [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
-## Preview locally
+### Editorial rules
 
-The pages load JSON with `fetch`, so they need a local server rather than opening the files directly:
+- Every entry needs a published source: news reporting or an official statement.
+- Summaries are written in our own words.
+- Allegations stay allegations until a court decides.
+- We never name minors who are suspects, and never publish private addresses or graphic footage.
+- We stay neutral and note where sources disagree.
+
+## Run it locally
+
+The pages load JSON with `fetch`, so use a local server rather than opening the files directly:
 
 ```bash
 python3 -m http.server 8000
 # open http://localhost:8000
-node scripts/validate.mjs   # check data before committing
+node scripts/validate.mjs   # check the data
 ```
 
-## Contributing
+## Project structure
 
-See [contribute.html](contribute.html) or [CONTRIBUTING.md](CONTRIBUTING.md). In short:
+```
+index.html                  Case page: case bar, stats, timeline, scrubber bar (index.html?case=<slug>)
+contribute.html             How to contribute (agent prompt, rules, review process)
+about.html                  About and corrections
+data/cases.json             Cases, hero text, default case, family fundraisers
+data/<case>.json            Timeline entries and phases for one case   ← most contributions go here
+assets/                     CSS, JavaScript, icons
+scripts/validate.mjs        Data check (runs on every pull request)
+AGENTS.md                   Instructions for contributing and reviewing agents
+```
 
-- **Non-coders:** use the **Submit a news link** issue form.
-- **Everyone else:** add an entry to `data/<case>.json` and open a pull request.
+## Deploy
+
+GitHub Pages serves the site with no build step: go to **Settings → Pages → Deploy from a branch**, then choose `main` and `/ (root)`.
 
 ## License
 
