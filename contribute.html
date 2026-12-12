@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contribute · Asian Lives Matter</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Asian Lives <span>Matter</span></a>
+      <nav><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cases/jie-cai-liang.html">Jacky Liang</a></li>
+        <li><a href="contribute.html" aria-current="page">Contribute</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="wrap prose">
+    <h1>Contribute news</h1>
+    <p>Anyone can add to the timeline. There are two ways to do it.</p>
+
+    <h2>1. The easy way: submit a link (no coding)</h2>
+    <p>Fill in a short form on GitHub. Paste the article link, give the date of the event and write a one-sentence summary. A maintainer will check it and add it.</p>
+    <p><a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="#">Open the submission form</a></p>
+
+    <h2>2. Edit the timeline directly (pull request)</h2>
+    <p>Every case has one data file, such as <code>data/jie-cai-liang.json</code>. Open it on GitHub, click the pencil icon and add an entry anywhere in the <code>entries</code> list. The site sorts entries by date automatically.</p>
+<pre><code>{
+  "date": "2026-12-14",
+  "category": "legal",
+  "title": "Short, factual headline",
+  "summary": "One to three sentences in your own words.",
+  "sources": [
+    { "outlet": "Outlet name", "title": "Article headline", "url": "https://…", "language": "en" }
+  ]
+}</code></pre>
+    <p><strong>Categories:</strong> <code>incident</code>, <code>investigation</code>, <code>legal</code>, <code>family</code>, <code>community</code>, <code>government</code>, <code>international</code>, <code>media</code>.<br>
+    <strong>Optional fields:</strong> <code>time</code> (e.g. "9:20 p.m.") and <code>"upcoming": true</code> for scheduled events, such as court dates.</p>
+    <p>When you open the pull request, an automatic check validates the file. If it fails, the error message tells you which entry and which field to fix.</p>
+
+    <h2>Editorial rules</h2>
+    <ul>
+      <li><strong>Every entry needs at least one published source.</strong> We accept news outlets, court or government statements and official posts. We do not accept rumors or unsourced social media posts.</li>
+      <li><strong>Write summaries in your own words.</strong> Do not paste paragraphs from articles.</li>
+      <li><strong>Say "alleged" until a court decides.</strong> Describe charges as charges.</li>
+      <li><strong>Never name or show minors who are suspects,</strong> even if some outlets have named them. Do not post anyone's home address or private contact details.</li>
+      <li><strong>Do not link to graphic footage</strong> of the attack.</li>
+      <li><strong>Stay factual and calm.</strong> Opinion and analysis pieces go under <code>media</code> and are labeled as analysis.</li>
+      <li><strong>If sources disagree</strong> (for example, about someone's age), say so in the summary rather than picking one.</li>
+    </ul>
+
+    <h2>Adding a new case page</h2>
+    <p>Copy <code>cases/jie-cai-liang.html</code> and <code>data/jie-cai-liang.json</code>, then rename both to the new slug and add the case to <code>data/cases.json</code>. Open an issue first so maintainers can discuss it.</p>
+  </main>
+
+  <footer><div class="wrap"><a data-repo-path="" href="#">GitHub</a></div></footer>
+</body>
+</html>

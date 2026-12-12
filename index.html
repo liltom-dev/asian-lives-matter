@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asian Lives Matter</title>
+  <meta name="description" content="A community-maintained, sourced record of violence against Asian and Asian American people, and the response to it.">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Asian Lives <span>Matter</span></a>
+      <nav><ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="cases/jie-cai-liang.html">Jacky Liang</a></li>
+        <li><a href="contribute.html">Contribute</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul></nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow">Remember · Record · Respond</div>
+      <h1>Asian lives matter.</h1>
+      <p>This is an open, community-maintained timeline of news about violence against Asian and Asian American people, and of how families, communities and institutions responded. Every entry links to its published source, and anyone can add to it on GitHub.</p>
+    </section>
+
+    <h2 class="eyebrow" style="margin-top:8px">Cases we are following</h2>
+    <div class="cards" id="cases"></div>
+
+    <section class="cta">
+      <h2>Saw news we're missing?</h2>
+      <p>You don't need to code. Open a short form on GitHub with the link and a one-line summary, and a maintainer will add it.</p>
+      <a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="contribute.html">Submit a news link</a>
+      <a class="btn secondary" href="contribute.html">How contributing works</a>
+    </section>
+  </main>
+
+  <footer><div class="wrap">Community project · Content is a summary of published reporting. Always check the linked sources. · <a data-repo-path="" href="#">GitHub</a></div></footer>
+
+  <script>
+    fetch("data/cases.json").then(r => r.json()).then(({ cases }) => {
+      const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      document.getElementById("cases").innerHTML = cases.map(c => `
+        <a class="card" href="${esc(c.page)}">
+          <h3>${esc(c.name)}</h3>
+          <div class="meta">${esc(c.dates)} · ${esc(c.place)}</div>
+          <p>${esc(c.blurb)}</p>
+          <span class="status">${esc(c.status)}</span>
+        </a>`).join("");
+    }).catch(() => {
+      document.getElementById("cases").innerHTML = '<a class="card" href="cases/jie-cai-liang.html"><h3>Jie Cai "Jacky" Liang</h3></a>';
+    });
+  </script>
+</body>
+</html>

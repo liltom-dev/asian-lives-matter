@@ -1,0 +1,57 @@
+#!/usr/bin/env node
+// Validates every case data file. Run: node scripts/validate.mjs
+import { readFileSync, existsSync } from "node:fs";
+
+const CATEGORIES = ["incident", "investigation", "legal", "family", "community", "government", "international", "media"];
+const errors = [];
+const warnings = [];
+
+function load(path) {
+  try { return JSON.parse(readFileSync(path, "utf8")); }
+  catch (e) { errors.push(`${path}: invalid JSON — ${e.message}`); return null; }
+}
+
+const index = load("data/cases.json");
+if (index) {
+  for (const c of index.cases || []) {
+    for (const k of ["slug", "name", "page"]) if (!c[k]) errors.push(`data/cases.json: case missing "${k}"`);
+    if (c.page && !existsSync(c.page)) errors.push(`data/cases.json: page not found: ${c.page}`);
+    const file = `data/${c.slug}.json`;
+    if (!existsSync(file)) { errors.push(`missing data file ${file}`); continue; }
+    checkCase(file, load(file));
+  }
+}
+
+function checkCase(file, data) {
+  if (!data) return;
+  if (!Array.isArray(data.entries)) { errors.push(`${file}: "entries" must be a list`); return; }
+  const seen = new Set();
+  data.entries.forEach((e, i) => {
+    const where = `${file} entry #${i + 1}${e.title ? ` ("${e.title}")` : ""}`;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date || "") || isNaN(Date.parse(e.date))) errors.push(`${where}: "date" must be YYYY-MM-DD`);
+    if (!CATEGORIES.includes(e.category)) errors.push(`${where}: "category" must be one of ${CATEGORIES.join(", ")}`);
+    if (!e.title || e.title.length > 120) errors.push(`${where}: "title" is required (max 120 chars)`);
+    if (!e.summary) errors.push(`${where}: "summary" is required`);
+    else if (e.summary.length > 700) errors.push(`${where}: "summary" is too long (max 700 chars) — summarize, don't paste`);
+    if ("upcoming" in e && typeof e.upcoming !== "boolean") errors.push(`${where}: "upcoming" must be true or false`);
+    if (!Array.isArray(e.sources) || !e.sources.length) errors.push(`${where}: at least one source is required`);
+    (e.sources || []).forEach((s, j) => {
+      let u; try { u = new URL(s.url); } catch { errors.push(`${where} source ${j + 1}: invalid url`); return; }
+      if (!/^https?:$/.test(u.protocol)) errors.push(`${where} source ${j + 1}: url must be http(s)`);
+      if (!s.outlet) errors.push(`${where} source ${j + 1}: "outlet" is required`);
+      if (!s.title) errors.push(`${where} source ${j + 1}: "title" is required`);
+    });
+    const key = `${e.date}|${(e.title || "").toLowerCase()}`;
+    if (seen.has(key)) warnings.push(`${where}: possible duplicate (same date and title)`);
+    seen.add(key);
+  });
+  console.log(`✓ ${file}: ${data.entries.length} entries checked`);
+}
+
+warnings.forEach((w) => console.warn("warning:", w));
+if (errors.length) {
+  errors.forEach((e) => console.error("error:", e));
+  console.error(`\n${errors.length} problem(s) found.`);
+  process.exit(1);
+}
+console.log("All data valid.");
