@@ -4,6 +4,12 @@ Thank you for helping keep this record accurate and complete.
 
 ## Add a news entry
 
+**With an AI agent (recommended):** give your coding agent this prompt, replacing the link:
+
+> Read AGENTS.md in https://github.com/liltom-dev/asian-lives-matter, then add this news story to the Jacky Liang timeline the way it describes: <article link>. Write the title and summary in your own words in English and Chinese, cite the source, follow the editorial rules, run `node scripts/validate.mjs`, and open a pull request against main.
+
+The full format and rules for agents are in [AGENTS.md](AGENTS.md).
+
 **No coding:** open an issue with the **Submit a news link** form.
 
 **Pull request:** edit `data/<case>.json` and add an object to `entries`. The order does not matter, because the site sorts by date.
