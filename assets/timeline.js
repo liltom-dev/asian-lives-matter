@@ -99,7 +99,7 @@
     const phases = (d.phases || []).map((p) => {
       const a = (toDate(p.start) - bar.start) / DAY / bar.days;
       const b = ((toDate(p.end) - bar.start) / DAY + 1) / bar.days;
-      return `<div class="phase" style="left:${a * 100}%;width:${(b - a) * 100}%;--c:${esc(p.color || "#b3261e")}"><span>${esc(pick(p, "label"))}</span></div>`;
+      return `<div class="phase" style="left:${a * 100}%;width:${(b - a) * 100}%;--c:${esc(p.color || "#5c6468")}"><span>${esc(pick(p, "label"))}</span></div>`;
     }).join("");
 
     const ticks = state.entries.map((e) =>
@@ -305,7 +305,7 @@
     // Category split
     const catCount = {};
     E.forEach((e) => (catCount[e.category] = (catCount[e.category] || 0) + 1));
-    const palette = ["#b3261e", "#c06a2b", "#7d3a2c", "#b8860b", "#2f7d4f", "#9a8f80", "#d98b84", "#5b6b8c"];
+    const palette = ["#3a4044", "#b8923a", "#5c6468", "#858c90", "#8a6a1f", "#a8a49a", "#d6c08a", "#26292b"];
     const cats = Object.entries(catCount).sort((a, b) => b[1] - a[1]);
     const split = cats.map(([c, n], i) => `<i style="flex:${n};background:${palette[i % palette.length]}"></i>`).join("");
     const legend = cats.slice(0, 4).map(([c, n], i) => `<span style="--c:${palette[i % palette.length]}">${esc(catLabel(c))} <b class="num">${n}</b></span>`).join("");
@@ -342,8 +342,8 @@
         <div class="k">${T("Sources cited", "引用来源")}</div>
         <div class="v green">${srcs.length}</div>
         <div class="s">${T("links to published reporting", "条已发表报道的链接")}</div>
-        <div class="split"><i style="flex:${en};background:#b3261e"></i><i style="flex:${zhN || 0.0001};background:#c06a2b"></i></div>
-        <div class="legend"><span style="--c:#b3261e">English <b class="num">${en}</b></span><span style="--c:#c06a2b">中文 <b class="num">${zhN}</b></span></div>
+        <div class="split"><i style="flex:${en};background:#3a4044"></i><i style="flex:${zhN || 0.0001};background:#b8923a"></i></div>
+        <div class="legend"><span style="--c:#3a4044">English <b class="num">${en}</b></span><span style="--c:#b8923a">中文 <b class="num">${zhN}</b></span></div>
       </div>
       <div class="stat">
         <div class="k">${next ? '<span class="live"></span>' : ""}${T("Next scheduled", "下一个日程")}</div>
