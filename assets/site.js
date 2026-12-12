@@ -22,8 +22,8 @@ window.SITE = {
       if (el.dataset.ariaEn) el.setAttribute("aria-label", lang === "zh" ? el.dataset.ariaZh : el.dataset.ariaEn);
     });
     document.querySelectorAll(".lang-toggle").forEach((b) => {
-      b.textContent = lang === "zh" ? "EN" : "中文";
-      b.setAttribute("aria-label", lang === "zh" ? "Switch to English" : "切换到中文");
+      b.setAttribute("aria-checked", lang === "zh" ? "true" : "false");
+      b.title = lang === "zh" ? "Switch to English" : "切换到中文";
     });
     window.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
   }
