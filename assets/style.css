@@ -241,3 +241,17 @@ body.has-tbar { padding-bottom: 118px; }
   .fund h2 .by { display: none; }
   .btn-fund { width: 100%; text-align: center; }
 }
+
+/* ── Compact top: two-column hero, shorter stats ── */
+@media (min-width: 900px) {
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 32px; align-items: end; }
+  .hero .lede { margin: 0; font-size: 15px; line-height: 1.6; }
+}
+.stat { min-height: 0; }
+.stat .legend { flex-wrap: nowrap; overflow: hidden; white-space: nowrap; margin-top: 6px; }
+.stat .bars { margin-top: 8px; }
+.stat .split { margin-top: 10px; }
+.controls { padding: 8px 0; }
+.controls input[type=search] { height: 34px; }
+.controls .sort { height: 34px; }
+.notice { margin: 0 0 20px; }

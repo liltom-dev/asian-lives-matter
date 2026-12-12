@@ -301,8 +301,10 @@
       ? `<span class="zh-name">${esc(caseInfo.name_zh || caseInfo.name)}</span> <span style="color:var(--muted);font-weight:600">${esc(caseInfo.short || "")}</span>`
       : esc(caseInfo.name);
     els.hero.innerHTML = `
-      <h1>${title}<span class="sub">${esc(pick(caseInfo, "headline_sub") || "")}</span></h1>
-      <div class="meta">${meta}</div>
+      <div class="hero-main">
+        <h1>${title}<span class="sub">${esc(pick(caseInfo, "headline_sub") || "")}</span></h1>
+        <div class="meta">${meta}</div>
+      </div>
       <p class="lede">${esc(pick(caseInfo, "lede") || "")}</p>`;
   }
 
