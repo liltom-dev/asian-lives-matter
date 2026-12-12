@@ -1,13 +1,13 @@
-// Renders a case timeline from data/<case>.json: the entry list plus a
+// Case page: reads data/cases.json, picks ?case=<slug> (or the default case),
+// then renders the case switcher, hero, stat cards, entry list and the
 // horizontal scrubber bar fixed to the bottom of the page.
-// Page needs: <main data-case data-root>, #timeline, #search, #filters, #count, #sort, #tbar.
 (function () {
-  const main = document.querySelector("[data-case]");
+  const main = document.querySelector("main[data-root]");
   if (!main) return;
-  const slug = main.dataset.case;
   const root = main.dataset.root || ".";
+  let slug = null, cases = [], caseInfo = null;
   const $ = (id) => document.getElementById(id);
-  const els = { list: $("timeline"), search: $("search"), filters: $("filters"), count: $("count"), sort: $("sort"), reviewed: $("last-reviewed"), bar: $("tbar") };
+  const els = { switcher: $("switcher"), hero: $("hero"), stats: $("stats"), list: $("timeline"), search: $("search"), filters: $("filters"), count: $("count"), sort: $("sort"), reviewed: $("last-reviewed"), bar: $("tbar") };
 
   const DAY = 864e5;
   const CATS = {
@@ -271,17 +271,114 @@
     renderList(); updateBar();
   });
 
+  // ── Switcher, hero, stats ──
+  function renderSwitcher() {
+    if (!els.switcher) return;
+    els.switcher.innerHTML = cases.map((c) =>
+      `<a class="pill${c.slug === slug ? " on" : ""}" role="tab" aria-selected="${c.slug === slug}" href="?case=${encodeURIComponent(c.slug)}">
+        <span class="ico" aria-hidden="true">${esc(c.icon || "•")}</span>${esc(pick(c, "short") || pick(c, "name"))}
+        <span class="n">${c._count != null ? c._count : ""}</span></a>`).join("") +
+      `<a class="pill add" data-repo-path="/issues/new" href="${window.SITE ? window.SITE.repo + "/issues/new" : "contribute.html"}">+ ${T("Suggest a case", "推荐案件")}</a>`;
+  }
+
+  function renderHero() {
+    if (!els.hero || !caseInfo) return;
+    const meta = (zh() && caseInfo.meta_zh ? caseInfo.meta_zh : caseInfo.meta || []).map(esc).join('<span class="dot"></span>');
+    const title = zh()
+      ? `<span class="zh-name">${esc(caseInfo.name_zh || caseInfo.name)}</span> <span style="color:var(--muted);font-weight:600">${esc(caseInfo.short || "")}</span>`
+      : esc(caseInfo.name);
+    els.hero.innerHTML = `
+      <h1>${title}<span class="sub">${esc(pick(caseInfo, "headline_sub") || "")}</span></h1>
+      <div class="meta">${meta}</div>
+      <p class="lede">${esc(pick(caseInfo, "lede") || "")}</p>`;
+  }
+
+  function renderStats() {
+    if (!els.stats) return;
+    const E = state.entries;
+    const srcs = E.flatMap((e) => e.sources || []);
+    const outlets = new Set(srcs.map((s) => s.outlet));
+    const first = E[0].date;
+    const todayIso = new Date().toISOString().slice(0, 10);
+    const daysSince = Math.max(0, Math.round((toDate(todayIso) - toDate(first)) / DAY));
+
+    // Category split
+    const catCount = {};
+    E.forEach((e) => (catCount[e.category] = (catCount[e.category] || 0) + 1));
+    const palette = ["#3080ff", "#54a2ff", "#90c5ff", "#1447e6", "#22c55e", "#f5b70a", "#a1a1a1", "#e879f9"];
+    const cats = Object.entries(catCount).sort((a, b) => b[1] - a[1]);
+    const split = cats.map(([c, n], i) => `<i style="flex:${n};background:${palette[i % palette.length]}"></i>`).join("");
+    const legend = cats.slice(0, 4).map(([c, n], i) => `<span style="--c:${palette[i % palette.length]}">${esc(catLabel(c))} <b class="num">${n}</b></span>`).join("");
+
+    // Entries per day (activity bars)
+    const perDay = [];
+    for (let i = 0; i < bar.days; i++) {
+      const iso = new Date(bar.start + i * DAY).toISOString().slice(0, 10);
+      perDay.push(E.filter((e) => e.date === iso && !e.upcoming).length);
+    }
+    const max = Math.max(1, ...perDay);
+    const bars = perDay.map((n) => `<i style="height:${Math.max(6, (n / max) * 100)}%;${n ? "" : "opacity:.18"}"></i>`).join("");
+
+    // Language split of sources
+    const en = srcs.filter((s) => (s.language || "en") === "en").length, zhN = srcs.length - en;
+
+    // Next scheduled event
+    const next = E.find((e) => e.upcoming && e.date >= todayIso);
+
+    els.stats.innerHTML = `
+      <div class="stat">
+        <div class="k">${T("Timeline entries", "时间线条目")}</div>
+        <div class="v blue">${E.length}<small>${T(`from ${outlets.size} outlets`, `来自 ${outlets.size} 家媒体`)}</small></div>
+        <div class="split">${split}</div>
+        <div class="legend">${legend}</div>
+      </div>
+      <div class="stat">
+        <div class="k">${T("Days since the attack", "遇袭至今")}</div>
+        <div class="v">${daysSince}<small>${T("days", "天")}</small></div>
+        <div class="s">${T("since", "自")} <b>${esc(fmtShort(first))}</b> · ${T("entries per day", "每日条目")}</div>
+        <div class="bars">${bars}</div>
+      </div>
+      <div class="stat">
+        <div class="k">${T("Sources cited", "引用来源")}</div>
+        <div class="v green">${srcs.length}</div>
+        <div class="s">${T("links to published reporting", "条已发表报道的链接")}</div>
+        <div class="split"><i style="flex:${en};background:#3080ff"></i><i style="flex:${zhN || 0.0001};background:#90c5ff"></i></div>
+        <div class="legend"><span style="--c:#3080ff">English <b class="num">${en}</b></span><span style="--c:#90c5ff">中文 <b class="num">${zhN}</b></span></div>
+      </div>
+      <div class="stat">
+        <div class="k">${next ? '<span class="live"></span>' : ""}${T("Next scheduled", "下一个日程")}</div>
+        <div class="v">${next ? esc(fmtShort(next.date)) : "—"}</div>
+        <div class="s">${next ? esc(pick(next, "title")) : T("No scheduled events yet", "暂无预定事件")}</div>
+        <div class="s" style="margin-top:auto;color:var(--dim)">${esc(pick(caseInfo, "status") || "")}</div>
+      </div>`;
+  }
+
   function renderAll() {
     if (!state.data) return;
     if (els.reviewed && state.data.last_reviewed) els.reviewed.textContent = fmtLong(state.data.last_reviewed);
-    buildFilters(); renderList(); buildBar();
+    renderSwitcher(); renderHero();
+    buildFilters(); renderList(); buildBar(); renderStats();
   }
   window.addEventListener("langchange", renderAll);
 
-  fetch(`${root}/data/${slug}.json`, { cache: "no-cache" })
+  fetch(`${root}/data/cases.json`, { cache: "no-cache" })
+    .then((r) => r.json())
+    .then((idx) => {
+      cases = idx.cases || [];
+      const want = new URLSearchParams(location.search).get("case");
+      caseInfo = cases.find((c) => c.slug === want) || cases.find((c) => c.slug === idx.default) || cases[0];
+      slug = caseInfo.slug;
+      const edit = $("edit-data");
+      if (edit) edit.dataset.repoPath = `/edit/main/data/${slug}.json`;
+      // Entry counts for the switcher pills
+      Promise.all(cases.map((c) => c.slug === slug ? null : fetch(`${root}/data/${c.slug}.json`).then((r) => r.json()).then((d) => (c._count = d.entries.length)).catch(() => {})))
+        .then(() => renderSwitcher());
+      return fetch(`${root}/data/${slug}.json`, { cache: "no-cache" });
+    })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       state.data = data;
+      caseInfo._count = data.entries.length;
       // Stable chronological order: date, then file order (contributors can append anywhere).
       state.entries = data.entries
         .map((e, i) => ({ ...e, _i: i }))
@@ -291,9 +388,10 @@
       renderAll();
       const target = location.hash && document.getElementById(location.hash.slice(1));
       if (target) setCurrent(+target.dataset.k, { scroll: true, smooth: false });
-      else syncFromScroll();
+      else { syncFromScroll(); if (state.current < 0 && state.entries.length) { state.current = 0; updateBar(); } }
     })
-    .catch(() => {
+    .catch((err) => {
+      console.error(err);
       els.list.innerHTML = `<li class="empty">${T("Could not load the timeline. If you opened this file directly, run a local server instead (see README).", "无法加载时间线。如果是直接打开的文件,请改用本地服务器(见 README)。")}</li>`;
     });
 })();

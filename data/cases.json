@@ -1,16 +1,19 @@
 {
+  "default": "jie-cai-liang",
   "cases": [
     {
       "slug": "jie-cai-liang",
+      "icon": "🕯️",
+      "short": "Jacky Liang",
+      "short_zh": "梁杰财",
       "name": "Jie Cai \"Jacky\" Liang",
       "name_zh": "梁杰财",
-      "dates": "Nov 25 – Dec 4, 2026",
-      "dates_zh": "2026年11月25日 – 12月4日",
-      "place": "Brooklyn, New York",
-      "place_zh": "纽约布鲁克林",
-      "blurb": "A 42-year-old chef was beaten on a subway platform while on his way home from work. He died nine days later.",
-      "blurb_zh": "一名42岁的厨师在下班回家途中于地铁月台遭殴打,九天后离世。",
-      "page": "cases/jie-cai-liang.html",
+      "headline_sub": "news timeline",
+      "headline_sub_zh": "新闻时间线",
+      "meta": ["Chef", "Age 42", "Died December 4, 2026", "Brooklyn, New York"],
+      "meta_zh": ["厨师", "42岁", "2026年12月4日离世", "纽约布鲁克林"],
+      "lede": "Jacky Liang came from Enping in Guangdong, China, and moved to New York in 2022, where he worked as a chef. On November 25, 2026, the night before Thanksgiving, he was beaten on a subway platform in Brooklyn while on his way home from work. He died nine days later. This timeline gathers the reporting on what happened and what has followed.",
+      "lede_zh": "梁杰财来自广东恩平,2022年移居纽约,在当地做厨师。2026年11月25日感恩节前夜,他在下班回家途中于布鲁克林一处地铁月台遭殴打,九天后离世。本页汇集了有关事件经过及后续发展的报道。",
       "status": "Ongoing — court proceedings",
       "status_zh": "进行中 — 司法程序"
     }

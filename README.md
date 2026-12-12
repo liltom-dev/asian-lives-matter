@@ -9,11 +9,12 @@ It is a plain static site with no build step and no dependencies. GitHub Pages h
 ## Structure
 
 ```
-index.html                  Home: mission and list of cases
-cases/jie-cai-liang.html    Case page (timeline with search and filters)
+index.html                  Case page: case switcher, stats, timeline, bottom scrubber bar
+                            (index.html?case=<slug>; opens the default case from data/cases.json)
+cases/jie-cai-liang.html    Redirect from the old case URL
 contribute.html             How to contribute and the editorial rules
 about.html                  About and corrections
-data/cases.json             List of cases shown on the home page
+data/cases.json             Cases in the switcher bar, hero text, default case
 data/jie-cai-liang.json     Timeline entries for the case  ← most contributions go here
 assets/                     CSS, the timeline renderer and site config
 scripts/validate.mjs        Data checker (runs in CI on every pull request)

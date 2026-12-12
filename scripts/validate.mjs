@@ -14,8 +14,8 @@ function load(path) {
 const index = load("data/cases.json");
 if (index) {
   for (const c of index.cases || []) {
-    for (const k of ["slug", "name", "page"]) if (!c[k]) errors.push(`data/cases.json: case missing "${k}"`);
-    if (c.page && !existsSync(c.page)) errors.push(`data/cases.json: page not found: ${c.page}`);
+    for (const k of ["slug", "name"]) if (!c[k]) errors.push(`data/cases.json: case missing "${k}"`);
+    if (c.slug && !/^[a-z0-9-]+$/.test(c.slug)) errors.push(`data/cases.json: slug "${c.slug}" must be lowercase letters, digits and dashes`);
     const file = `data/${c.slug}.json`;
     if (!existsSync(file)) { errors.push(`missing data file ${file}`); continue; }
     checkCase(file, load(file));

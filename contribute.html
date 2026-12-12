@@ -5,21 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contribute · Asian Lives Matter</title>
   <script>(function(){var l;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("alm-lang")}catch(e){}if(!l)l=/^zh/i.test(navigator.language||"")?"zh":"en";document.documentElement.dataset.lang=l==="zh"?"zh":"en"})()</script>
-  <link rel="stylesheet" href="assets/style.css?v=3">
-  <script src="assets/site.js?v=3" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono&display=swap">
+  <link rel="stylesheet" href="assets/style.css?v=4">
+  <script src="assets/site.js?v=4" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><span data-l="en">Asian Lives <em>Matter</em></span><span data-l="zh">亚裔的命<em>也是命</em></span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">🕯️</span><span data-l="en">Asian Lives <em>Matter</em></span><span data-l="zh">亚裔的命<em>也是命</em></span></a>
       <div class="header-right">
         <nav><ul>
-          <li><a href="index.html"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
-          <li><a href="cases/jie-cai-liang.html"><span data-l="en">Jacky Liang</span><span data-l="zh">梁杰财</span></a></li>
+          <li><a href="index.html"><span data-l="en">Cases</span><span data-l="zh">案件</span></a></li>
           <li><a href="contribute.html" aria-current="page"><span data-l="en">Contribute</span><span data-l="zh">参与贡献</span></a></li>
           <li><a href="about.html"><span data-l="en">About</span><span data-l="zh">关于</span></a></li>
         </ul></nav>
         <button class="lang-toggle" type="button" role="switch" aria-checked="false" aria-label="Language / 语言"><span class="lt-knob" aria-hidden="true"></span><span class="lt-opt" data-v="en">EN</span><span class="lt-opt" data-v="zh">中文</span></button>
+        <a class="btn-sm" data-repo-path="/issues/new?template=news-submission.yml" href="contribute.html"><span data-l="en">Submit</span><span data-l="zh">提交</span></a>
       </div>
     </div>
   </header>
@@ -62,7 +65,7 @@
       </ul>
 
       <h2>Adding a new case page</h2>
-      <p>Copy <code>cases/jie-cai-liang.html</code> and <code>data/jie-cai-liang.json</code>, then rename both to the new slug and add the case to <code>data/cases.json</code>. Open an issue first so maintainers can discuss it.</p>
+      <p>Add a data file such as <code>data/new-case-slug.json</code> (copy the structure of <code>data/jie-cai-liang.json</code>), then add the case to <code>data/cases.json</code>. It appears automatically in the case bar at the top of the home page. Open an issue first so maintainers can discuss it.</p>
     </div>
 
     <div data-l="zh">
@@ -102,7 +105,7 @@
       </ul>
 
       <h2>新增案件页面</h2>
-      <p>复制 <code>cases/jie-cai-liang.html</code> 和 <code>data/jie-cai-liang.json</code>,改成新的名称,并在 <code>data/cases.json</code> 中添加该案件。请先开一个 issue,方便维护者讨论。</p>
+      <p>新建一个数据文件,例如 <code>data/new-case-slug.json</code>(可参照 <code>data/jie-cai-liang.json</code> 的结构),再在 <code>data/cases.json</code> 中添加该案件,它会自动出现在首页顶部的案件切换栏。请先开一个 issue,方便维护者讨论。</p>
     </div>
   </main>
 
