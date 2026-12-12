@@ -313,16 +313,12 @@
     const confirmed = (f.confirmed_by || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.outlet)}</a>`).join(" · ");
     els.fund.hidden = false;
     els.fund.innerHTML = `
-      <div class="fund-ico" aria-hidden="true">🤍</div>
+      <span class="fund-ico" aria-hidden="true">🤍</span>
       <div class="fund-body">
-        <h2>${esc(pick(f, "title"))}</h2>
-        <p>${esc(pick(f, "note"))}</p>
-        ${confirmed ? `<div class="verified">✓ ${T("Confirmed by news reports:", "已经媒体报道核实:")} ${confirmed}</div>` : ""}
+        <h2>${esc(pick(f, "title"))}<span class="by">${esc(pick(f, "byline") || "")}</span></h2>
+        <div class="verified">✓ ${T("Confirmed by", "经媒体核实:")} ${confirmed} · ${T("This site doesn't handle donations; beware of copycat pages.", "本站不经手捐款,请警惕冒名募捐。")}</div>
       </div>
-      <div class="fund-cta">
-        <a class="btn-fund" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${T(`Donate on ${esc(f.platform || "the fundraiser")} ↗`, `前往 ${esc(f.platform || "募捐页面")} 捐款 ↗`)}</a>
-        <div class="safe">${T("This site doesn't collect or handle donations. Beware of copycat fundraisers; use this link.", "本站不经手任何捐款。请警惕冒名募捐,认准此链接。")}</div>
-      </div>`;
+      <a class="btn-fund" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer" title="${esc(pick(f, "note"))}">${T(`Donate on ${esc(f.platform || "the fundraiser")} ↗`, `前往 ${esc(f.platform || "募捐页面")} 捐款 ↗`)}</a>`;
   }
 
   function renderStats() {
