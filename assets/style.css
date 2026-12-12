@@ -24,6 +24,8 @@
   --amber: #b8923a;
   --glass: rgba(244, 243, 239, .9);
   --glow: rgba(184, 146, 58, .22);
+  --fund-btn: #8a6a1f;
+  --fund-ink: #ffffff;
   --radius: 10px;
   --max: 1100px;
   --serif: "Iowan Old Style", "Source Serif Pro", Georgia, "Noto Serif SC", "Songti SC", serif;
@@ -36,7 +38,7 @@
     --muted: #a3aaad; --dim: #7f878b; --line: #33373a; --line-2: #464b4e;
     --btn: #4a5257; --gold: #d4b062; --accent: #d4b062; --accent-2: #d4b062; --accent-soft: #3a3322;
     --accent-ring: rgba(212,176,98,.55); --sel-bg: #2c2a22; --tag-bg: #2e3234; --tag-ink: #d9d7d0;
-    --green: #8fb39a; --amber: #d4b062; --glass: rgba(27,29,30,.9); --glow: rgba(212,176,98,.2);
+    --green: #8fb39a; --amber: #d4b062; --glass: rgba(27,29,30,.9); --glow: rgba(212,176,98,.2); --fund-btn: #d4b062; --fund-ink: #1b1d1e;
   }
 }
 * { box-sizing: border-box; }
@@ -219,3 +221,27 @@ body.has-tbar { padding-bottom: 118px; }
 .chip.cchip:hover { border-color: var(--cc); color: var(--ink); }
 .chip.cchip[aria-pressed="true"] { background: var(--cc); border-color: var(--cc); color: #fff; }
 .chip.cchip[aria-pressed="true"] .cdot { background: #fff; }
+
+/* ── Family fundraiser banner ── */
+.fund {
+  display: flex; gap: 18px; align-items: center; margin: 24px 0 4px; padding: 18px 22px;
+  background: var(--sel-bg); border: 1px solid var(--gold); border-radius: 14px; box-shadow: inset 5px 0 0 var(--gold);
+}
+.fund[hidden] { display: none; }
+.fund-ico { flex: none; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; font-size: 22px; background: var(--paper); border: 1px solid var(--line); }
+.fund-body { flex: 1; min-width: 0; }
+.fund h2 { margin: 0 0 4px; font: 700 21px/1.25 var(--serif); }
+.fund p { margin: 0; color: var(--body); font-size: 14.5px; }
+.fund .verified { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+.fund .verified a { color: var(--accent); }
+.fund-cta { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.btn-fund { background: var(--fund-btn); color: var(--fund-ink); font-weight: 700; font-size: 15.5px; padding: 12px 22px; border-radius: 10px; text-decoration: none; white-space: nowrap; box-shadow: 0 4px 14px -6px var(--glow); }
+.btn-fund:hover { filter: brightness(1.08); text-decoration: none; }
+.fund .safe { max-width: 250px; text-align: right; font-size: 11.5px; color: var(--dim); line-height: 1.4; }
+@media (max-width: 760px) {
+  .fund { flex-direction: column; align-items: stretch; }
+  .fund-ico { display: none; }
+  .fund-cta { align-items: stretch; }
+  .btn-fund { text-align: center; }
+  .fund .safe { max-width: none; text-align: left; }
+}

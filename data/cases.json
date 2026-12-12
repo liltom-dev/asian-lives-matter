@@ -10,12 +10,44 @@
       "name_zh": "梁杰财",
       "headline_sub": "news timeline",
       "headline_sub_zh": "新闻时间线",
-      "meta": ["Chef", "Age 42", "Died December 4, 2026", "Brooklyn, New York"],
-      "meta_zh": ["厨师", "42岁", "2026年12月4日离世", "纽约布鲁克林"],
+      "meta": [
+        "Chef",
+        "Age 42",
+        "Died December 4, 2026",
+        "Brooklyn, New York"
+      ],
+      "meta_zh": [
+        "厨师",
+        "42岁",
+        "2026年12月4日离世",
+        "纽约布鲁克林"
+      ],
       "lede": "Jacky Liang came from Enping in Guangdong, China, and moved to New York in 2022, where he worked as a chef. On November 25, 2026, the night before Thanksgiving, he was beaten on a subway platform in Brooklyn while on his way home from work. He died nine days later. This timeline gathers the reporting on what happened and what has followed.",
       "lede_zh": "梁杰财来自广东恩平,2022年移居纽约,在当地做厨师。2026年11月25日感恩节前夜,他在下班回家途中于布鲁克林一处地铁月台遭殴打,九天后离世。本页汇集了有关事件经过及后续发展的报道。",
       "status": "Ongoing — court proceedings",
-      "status_zh": "进行中 — 司法程序"
+      "status_zh": "进行中 — 司法程序",
+      "fundraiser": {
+        "url": "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+        "platform": "GoFundMe",
+        "title": "Support Jacky Liang's family",
+        "title_zh": "支持梁杰财的家人",
+        "note": "The family's official fundraiser, organized by his cousin Jiming \"Jimmy\" Wu. It helps his 75-year-old mother, 11-year-old son and other relatives travel to New York, cover funeral costs and get support.",
+        "note_zh": "由梁杰财的表弟 Jiming \"Jimmy\" Wu 发起的家属官方募捐,用于帮助他75岁的母亲、11岁的儿子和其他亲属赴纽约、支付丧葬费用并维持生活。",
+        "confirmed_by": [
+          {
+            "outlet": "Newsweek",
+            "url": "https://newsweek.com/liang-fundraiser-breaks-11m-how-it-compares-to-prior-online-campaigns-12813998"
+          },
+          {
+            "outlet": "IBTimes",
+            "url": "https://www.ibtimes.co.uk/brooklyn-chef-liang-jie-cai-family-fundraiser-1837384"
+          },
+          {
+            "outlet": "The Standard (HK)",
+            "url": "https://www.thestandard.com.hk/world/article/350693/Global-crowdfunding-for-slain-New-York-subway-chef-surpasses-US46-million-as-family-granted-visas"
+          }
+        ]
+      }
     }
   ]
 }

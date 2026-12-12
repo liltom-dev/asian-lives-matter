@@ -7,7 +7,7 @@
   const root = main.dataset.root || ".";
   let slug = null, cases = [], caseInfo = null;
   const $ = (id) => document.getElementById(id);
-  const els = { switcher: $("switcher"), hero: $("hero"), stats: $("stats"), list: $("timeline"), search: $("search"), filters: $("filters"), count: $("count"), sort: $("sort"), reviewed: $("last-reviewed"), bar: $("tbar") };
+  const els = { switcher: $("switcher"), hero: $("hero"), fund: $("fund"), stats: $("stats"), list: $("timeline"), search: $("search"), filters: $("filters"), count: $("count"), sort: $("sort"), reviewed: $("last-reviewed"), bar: $("tbar") };
 
   const DAY = 864e5;
   const CATS = {
@@ -306,6 +306,25 @@
       <p class="lede">${esc(pick(caseInfo, "lede") || "")}</p>`;
   }
 
+  function renderFund() {
+    if (!els.fund) return;
+    const f = caseInfo && caseInfo.fundraiser;
+    if (!f || !f.url) { els.fund.hidden = true; els.fund.innerHTML = ""; return; }
+    const confirmed = (f.confirmed_by || []).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.outlet)}</a>`).join(" · ");
+    els.fund.hidden = false;
+    els.fund.innerHTML = `
+      <div class="fund-ico" aria-hidden="true">🤍</div>
+      <div class="fund-body">
+        <h2>${esc(pick(f, "title"))}</h2>
+        <p>${esc(pick(f, "note"))}</p>
+        ${confirmed ? `<div class="verified">✓ ${T("Confirmed by news reports:", "已经媒体报道核实:")} ${confirmed}</div>` : ""}
+      </div>
+      <div class="fund-cta">
+        <a class="btn-fund" href="${esc(f.url)}" target="_blank" rel="noopener noreferrer">${T(`Donate on ${esc(f.platform || "the fundraiser")} ↗`, `前往 ${esc(f.platform || "募捐页面")} 捐款 ↗`)}</a>
+        <div class="safe">${T("This site doesn't collect or handle donations. Beware of copycat fundraisers; use this link.", "本站不经手任何捐款。请警惕冒名募捐,认准此链接。")}</div>
+      </div>`;
+  }
+
   function renderStats() {
     if (!els.stats) return;
     const E = state.entries;
@@ -369,7 +388,7 @@
   function renderAll() {
     if (!state.data) return;
     if (els.reviewed && state.data.last_reviewed) els.reviewed.textContent = fmtLong(state.data.last_reviewed);
-    renderSwitcher(); renderHero();
+    renderSwitcher(); renderHero(); renderFund();
     buildFilters(); renderList(); buildBar(); renderStats();
   }
   window.addEventListener("langchange", renderAll);

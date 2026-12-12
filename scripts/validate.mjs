@@ -16,6 +16,10 @@ if (index) {
   for (const c of index.cases || []) {
     for (const k of ["slug", "name"]) if (!c[k]) errors.push(`data/cases.json: case missing "${k}"`);
     if (c.slug && !/^[a-z0-9-]+$/.test(c.slug)) errors.push(`data/cases.json: slug "${c.slug}" must be lowercase letters, digits and dashes`);
+    if (c.fundraiser) {
+      try { if (new URL(c.fundraiser.url).protocol !== "https:") throw 0; } catch { errors.push(`data/cases.json: ${c.slug} fundraiser url must be https`); }
+      if (!(c.fundraiser.confirmed_by || []).length) errors.push(`data/cases.json: ${c.slug} fundraiser needs at least one news source in "confirmed_by"`);
+    }
     const file = `data/${c.slug}.json`;
     if (!existsSync(file)) { errors.push(`missing data file ${file}`); continue; }
     checkCase(file, load(file));
