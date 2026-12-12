@@ -2,10 +2,34 @@
   "case": "jie-cai-liang",
   "last_reviewed": "2026-12-12",
   "phases": [
-    { "start": "2026-11-25", "end": "2026-12-03", "label": "Attack & hospital", "label_zh": "遇袭与抢救", "color": "#3a4044" },
-    { "start": "2026-12-04", "end": "2026-12-06", "label": "Death & charges", "label_zh": "离世与起诉", "color": "#5c6468" },
-    { "start": "2026-12-07", "end": "2026-12-12", "label": "Courts & nationwide rallies", "label_zh": "庭审与全国集会", "color": "#b8923a" },
-    { "start": "2026-12-13", "end": "2026-12-14", "label": "Upcoming", "label_zh": "后续日程", "color": "#a8a49a" }
+    {
+      "start": "2026-11-25",
+      "end": "2026-12-03",
+      "label": "Attack & hospital",
+      "label_zh": "遇袭与抢救",
+      "color": "#3a4044"
+    },
+    {
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "label": "Death & charges",
+      "label_zh": "离世与起诉",
+      "color": "#5c6468"
+    },
+    {
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "label": "Courts & nationwide rallies",
+      "label_zh": "庭审与全国集会",
+      "color": "#b8923a"
+    },
+    {
+      "start": "2026-12-13",
+      "end": "2026-12-14",
+      "label": "Upcoming",
+      "label_zh": "后续日程",
+      "color": "#a8a49a"
+    }
   ],
   "entries": [
     {
@@ -18,9 +42,24 @@
       "summary": "Jie Cai \"Jacky\" Liang, a 42-year-old chef, was riding a D train home after a long shift when a group of youths approached him. Video shows his cap being knocked off and a confrontation following. After he got off at Fort Hamilton Parkway station, he was allegedly punched and kicked on the platform until he was unconscious.",
       "summary_zh": "42岁的厨师梁杰财(Jacky Liang)长时间工作后乘D线地铁回家,一群青少年上前挑衅。视频显示他的帽子被打掉,随后双方发生冲突。他在汉密尔顿堡公园大道站(Fort Hamilton Parkway)下车后,据称在月台上遭拳打脚踢,直至失去意识。",
       "sources": [
-        { "outlet": "ABC News", "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC", "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240", "language": "en" },
-        { "outlet": "AP via PBS NewsHour", "title": "Chinese immigrant chef dies after NYC subway attack", "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged", "language": "en" },
-        { "outlet": "凤凰网", "title": "在美务工的中国厨师,倒在回家过年之前", "url": "https://news.ifeng.com/c/8yi5NrG5yTM", "language": "zh" }
+        {
+          "outlet": "ABC News",
+          "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC",
+          "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+          "language": "en"
+        },
+        {
+          "outlet": "AP via PBS NewsHour",
+          "title": "Chinese immigrant chef dies after NYC subway attack",
+          "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+          "language": "en"
+        },
+        {
+          "outlet": "凤凰网",
+          "title": "在美务工的中国厨师,倒在回家过年之前",
+          "url": "https://news.ifeng.com/c/8yi5NrG5yTM",
+          "language": "zh"
+        }
       ]
     },
     {
@@ -31,7 +70,12 @@
       "summary": "Police arrested a 12-year-old boy in connection with the assault.",
       "summary_zh": "警方逮捕了一名12岁男孩,指其与这起袭击有关。",
       "sources": [
-        { "outlet": "ABC News", "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC", "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240", "language": "en" }
+        {
+          "outlet": "ABC News",
+          "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC",
+          "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+          "language": "en"
+        }
       ]
     },
     {
@@ -42,7 +86,12 @@
       "summary": "A 17-year-old suspect was arraigned. Prosecutors told the court Liang had a fractured skull and bleeding in the brain and was not expected to survive.",
       "summary_zh": "一名17岁嫌疑人出庭提审。检方告诉法庭,梁杰财颅骨骨折、颅内出血,预计难以存活。",
       "sources": [
-        { "outlet": "Fox News", "title": "Chef in coma after Thanksgiving eve attack; young suspects arrested", "url": "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested", "language": "en" }
+        {
+          "outlet": "Fox News",
+          "title": "Chef in coma after Thanksgiving eve attack; young suspects arrested",
+          "url": "https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested",
+          "language": "en"
+        }
       ]
     },
     {
@@ -53,7 +102,12 @@
       "summary": "Liang's cousin, Jiming \"Jimmy\" Wu, described the attack and Liang's condition to local TV.",
       "summary_zh": "梁杰财的表弟Jiming \"Jimmy\" Wu向当地电视台讲述了袭击经过和梁杰财的伤情。",
       "sources": [
-        { "outlet": "ABC7 New York", "title": "Cousin describes subway attack", "url": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/", "language": "en" }
+        {
+          "outlet": "ABC7 New York",
+          "title": "Cousin describes subway attack",
+          "url": "https://abc7ny.com/post/cousin-describes-subway-attack-left-liang-jie-chai-paralyzed/20103787/",
+          "language": "en"
+        }
       ]
     },
     {
@@ -64,7 +118,12 @@
       "summary": "A teenage girl was arrested, so three minors were in custody, all initially charged with attempted murder. (Early reports gave her age as 16; later reports say 15.)",
       "summary_zh": "一名少女被捕,三名未成年人均被羁押,最初均被控谋杀未遂。(早期报道称她16岁,后续报道为15岁。)",
       "sources": [
-        { "outlet": "ABC News", "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC", "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240", "language": "en" }
+        {
+          "outlet": "ABC News",
+          "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC",
+          "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+          "language": "en"
+        }
       ]
     },
     {
@@ -75,8 +134,18 @@
       "summary": "Mayor Zohran Mamdani condemned the assault. Sen. Chuck Schumer said he was shocked and saddened, and Rep. Hakeem Jeffries called for it to be investigated as a possible hate crime.",
       "summary_zh": "市长马姆达尼(Zohran Mamdani)谴责这起袭击。参议员舒默(Chuck Schumer)表示震惊和悲痛,众议员杰弗里斯(Hakeem Jeffries)呼吁将其作为可能的仇恨犯罪进行调查。",
       "sources": [
-        { "outlet": "TheWrap", "title": "Reactions to Jacky Liang's death", "url": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/", "language": "en" },
-        { "outlet": "NYC Mayor on X", "title": "Mayor's statement", "url": "https://x.com/NYCMayor/status/2128244404267995444", "language": "en" }
+        {
+          "outlet": "TheWrap",
+          "title": "Reactions to Jacky Liang's death",
+          "url": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/",
+          "language": "en"
+        },
+        {
+          "outlet": "NYC Mayor on X",
+          "title": "Mayor's statement",
+          "url": "https://x.com/NYCMayor/status/2128244404267995444",
+          "language": "en"
+        }
       ]
     },
     {
@@ -89,8 +158,18 @@
       "summary": "Liang was pronounced dead nine days after the attack. His family chose to donate his organs.",
       "summary_zh": "遇袭九天后,梁杰财被宣布死亡。家属决定捐献他的器官。",
       "sources": [
-        { "outlet": "CBS New York", "title": "Brooklyn subway beating victim dies", "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/", "language": "en" },
-        { "outlet": "World Journal 世界日報", "title": "Death report", "url": "https://www.worldjournal.com/wj/story/121470/9921428", "language": "zh" }
+        {
+          "outlet": "CBS New York",
+          "title": "Brooklyn subway beating victim dies",
+          "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+          "language": "en"
+        },
+        {
+          "outlet": "World Journal 世界日報",
+          "title": "Death report",
+          "url": "https://www.worldjournal.com/wj/story/121470/9921428",
+          "language": "zh"
+        }
       ]
     },
     {
@@ -101,8 +180,18 @@
       "summary": "Brooklyn DA Eric Gonzalez announced that a grand jury had indicted the 17-year-old for attempted murder and said he would try him as an adult. Gonzalez said Liang acted in self-defense, but there was not enough evidence of bias to pursue a hate crime. The girl's charge was changed to gang assault and related counts.",
       "summary_zh": "布鲁克林地区检察官冈萨雷斯(Eric Gonzalez)宣布,大陪审团已以谋杀未遂罪起诉该17岁嫌疑人,并将按成年人审理。他表示梁杰财属于自卫,但目前没有足够证据显示存在偏见动机,因此暂不以仇恨犯罪起诉。少女的指控改为团伙袭击等罪名。",
       "sources": [
-        { "outlet": "ABC News", "title": "Chef assaulted on NYC subway platform dies", "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549", "language": "en" },
-        { "outlet": "AP via PBS NewsHour", "title": "Chinese immigrant chef dies after NYC subway attack", "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged", "language": "en" }
+        {
+          "outlet": "ABC News",
+          "title": "Chef assaulted on NYC subway platform dies",
+          "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+          "language": "en"
+        },
+        {
+          "outlet": "AP via PBS NewsHour",
+          "title": "Chinese immigrant chef dies after NYC subway attack",
+          "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+          "language": "en"
+        }
       ]
     },
     {
@@ -113,8 +202,18 @@
       "summary": "Mayor Mamdani visited Liang's family and posted a statement in English and Chinese. Public Advocate Jumaane Williams called the death senseless.",
       "summary_zh": "马姆达尼市长探望了梁杰财的家属,并以中英文发表声明。纽约市公共倡导人威廉姆斯(Jumaane Williams)称这是一起毫无意义的死亡。",
       "sources": [
-        { "outlet": "Fox News", "title": "Mamdani visits Jacky Liang's family", "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries", "language": "en" },
-        { "outlet": "NYC Public Advocate", "title": "Statement on the death of Jie Cai Liang", "url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang", "language": "en" }
+        {
+          "outlet": "Fox News",
+          "title": "Mamdani visits Jacky Liang's family",
+          "url": "https://www.foxnews.com/us/mayor-zohran-mamdani-visits-jacky-liang-family-chef-dies-subway-attack-injuries",
+          "language": "en"
+        },
+        {
+          "outlet": "NYC Public Advocate",
+          "title": "Statement on the death of Jie Cai Liang",
+          "url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+          "language": "en"
+        }
       ]
     },
     {
@@ -125,8 +224,18 @@
       "summary": "The cause of death was complications of blunt-force head injuries.",
       "summary_zh": "死因为头部钝力伤引发的并发症。",
       "sources": [
-        { "outlet": "CBS New York", "title": "Brooklyn subway beating victim dies", "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/", "language": "en" },
-        { "outlet": "凤凰网", "title": "在美务工的中国厨师,倒在回家过年之前", "url": "https://news.ifeng.com/c/8yi5NrG5yTM", "language": "zh" }
+        {
+          "outlet": "CBS New York",
+          "title": "Brooklyn subway beating victim dies",
+          "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+          "language": "en"
+        },
+        {
+          "outlet": "凤凰网",
+          "title": "在美务工的中国厨师,倒在回家过年之前",
+          "url": "https://news.ifeng.com/c/8yi5NrG5yTM",
+          "language": "zh"
+        }
       ]
     },
     {
@@ -137,8 +246,18 @@
       "summary": "Marchers walked from Cadman Plaza to City Hall. World Journal estimated more than 10,000 people. Liang's relatives joined a moment of silence, and the family's statement was read aloud.",
       "summary_zh": "游行队伍从卡德曼广场(Cadman Plaza)走到市政厅,《世界日报》估计人数超过一万。梁杰财的亲属参加了默哀,家属声明在现场宣读。",
       "sources": [
-        { "outlet": "Gothamist", "title": "Thousands rally on Saturday for victim of Brooklyn subway attack", "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack", "language": "en" },
-        { "outlet": "World Journal 世界日報", "title": "March estimate", "url": "https://www.worldjournal.com/wj/story/121172/9923124", "language": "zh" }
+        {
+          "outlet": "Gothamist",
+          "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
+          "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+          "language": "en"
+        },
+        {
+          "outlet": "World Journal 世界日報",
+          "title": "March estimate",
+          "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+          "language": "zh"
+        }
       ]
     },
     {
@@ -149,8 +268,18 @@
       "summary": "The GoFundMe for Liang's family had passed about $960,000 by the evening of Dec 4. By the time Gothamist reported on Dec 5 it had passed $3.8 million.",
       "summary_zh": "为梁杰财家属发起的GoFundMe募捐在12月4日晚已超过约96万美元;到Gothamist于12月5日报道时,已超过380万美元。",
       "sources": [
-        { "outlet": "Newsweek", "title": "NYC subway attack victim dies before family secures US visas", "url": "https://www.newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061", "language": "en" },
-        { "outlet": "Gothamist", "title": "Thousands rally on Saturday for victim of Brooklyn subway attack", "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack", "language": "en" }
+        {
+          "outlet": "Newsweek",
+          "title": "NYC subway attack victim dies before family secures US visas",
+          "url": "https://www.newsweek.com/nyc-subway-attack-victim-dies-before-family-secures-us-visas-12796061",
+          "language": "en"
+        },
+        {
+          "outlet": "Gothamist",
+          "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
+          "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+          "language": "en"
+        }
       ]
     },
     {
@@ -161,8 +290,18 @@
       "summary": "China's Ministry of Foreign Affairs confirmed that Liang was a Chinese citizen and offered condolences to his family. It also said it hoped the case would be handled fairly.",
       "summary_zh": "中国外交部确认梁杰财为中国公民,向其家属表示慰问,并表示希望案件得到公正处理。",
       "sources": [
-        { "outlet": "Wikipedia", "title": "Killing of Jacky Jie Cai Liang", "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang", "language": "en" },
-        { "outlet": "People's Daily 人民网", "title": "Report on the New York march", "url": "http://world.people.com.cn/n1/2026/1206/c1002-40846542.html", "language": "zh" }
+        {
+          "outlet": "Wikipedia",
+          "title": "Killing of Jacky Jie Cai Liang",
+          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+          "language": "en"
+        },
+        {
+          "outlet": "People's Daily 人民网",
+          "title": "Report on the New York march",
+          "url": "http://world.people.com.cn/n1/2026/1206/c1002-40846542.html",
+          "language": "zh"
+        }
       ]
     },
     {
@@ -173,8 +312,18 @@
       "summary": "A grand jury indicted the 17-year-old on charges of murder, manslaughter and assault, among others.",
       "summary_zh": "大陪审团以谋杀、过失杀人、袭击等罪名正式起诉该17岁嫌疑人。",
       "sources": [
-        { "outlet": "The Washington Post", "title": "17-year-old indicted on murder charge in New York beating death of Chinese chef", "url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/", "language": "en" },
-        { "outlet": "凤凰网", "title": "在美务工的中国厨师,倒在回家过年之前", "url": "https://news.ifeng.com/c/8yi5NrG5yTM", "language": "zh" }
+        {
+          "outlet": "The Washington Post",
+          "title": "17-year-old indicted on murder charge in New York beating death of Chinese chef",
+          "url": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/",
+          "language": "en"
+        },
+        {
+          "outlet": "凤凰网",
+          "title": "在美务工的中国厨师,倒在回家过年之前",
+          "url": "https://news.ifeng.com/c/8yi5NrG5yTM",
+          "language": "zh"
+        }
       ]
     },
     {
@@ -185,7 +334,12 @@
       "summary": "The city's Law Department said the youngest suspect, who is now 13, would have his charge raised from attempted murder to murder in Family Court.",
       "summary_zh": "纽约市法律事务局表示,现年13岁的最年幼嫌疑人在家事法庭面临的指控将由谋杀未遂升级为谋杀。",
       "sources": [
-        { "outlet": "ABC News", "title": "13-year-old to face murder charge as thousands demand justice", "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878", "language": "en" }
+        {
+          "outlet": "ABC News",
+          "title": "13-year-old to face murder charge as thousands demand justice",
+          "url": "https://abcnews.com/US/thousands-march-demanding-justice-chef-killed-new-york/story?id=138718878",
+          "language": "en"
+        }
       ]
     },
     {
@@ -196,7 +350,12 @@
       "summary": "Spokesperson Mao Ning condemned the attack in a post on X.",
       "summary_zh": "外交部发言人毛宁在X上发帖谴责这起袭击。",
       "sources": [
-        { "outlet": "Wikipedia", "title": "Killing of Jacky Jie Cai Liang", "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang", "language": "en" }
+        {
+          "outlet": "Wikipedia",
+          "title": "Killing of Jacky Jie Cai Liang",
+          "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+          "language": "en"
+        }
       ]
     },
     {
@@ -207,7 +366,12 @@
       "summary": "TIME examined calls for harsh punishment and how many Asian Americans see this case as part of a longer history of anti-Asian violence.",
       "summary_zh": "《时代》杂志探讨了要求严惩的呼声,以及许多亚裔美国人为何将此案视为长期反亚裔暴力历史的一部分。",
       "sources": [
-        { "outlet": "TIME", "title": "NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment", "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/", "language": "en" }
+        {
+          "outlet": "TIME",
+          "title": "NYC Subway Killing of Jacky Liang Spurs Calls For Harsh Punishment",
+          "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
+          "language": "en"
+        }
       ]
     },
     {
@@ -218,7 +382,12 @@
       "summary": "In an AP interview, Jimmy Wu said Liang came to the US seeking the American dream and that the family had hoped for a miracle recovery.",
       "summary_zh": "Jimmy Wu在接受美联社采访时表示,梁杰财来美国是为了追寻美国梦,家人曾一直期盼奇迹出现。",
       "sources": [
-        { "outlet": "AP via ABC News", "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death", "url": "https://abcnews.com/US/wireStory/cousin-chinese-chef-killed-new-york-family-struggling-138801887", "language": "en" }
+        {
+          "outlet": "AP via ABC News",
+          "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death",
+          "url": "https://abcnews.com/US/wireStory/cousin-chinese-chef-killed-new-york-family-struggling-138801887",
+          "language": "en"
+        }
       ]
     },
     {
@@ -229,7 +398,12 @@
       "summary": "Residents of Liang's largely Asian neighborhood filled a public meeting with police and officials near the station where he was attacked.",
       "summary_zh": "在梁杰财遇袭车站附近,他所在的亚裔聚居社区的居民挤满了一场与警方和官员的公开会议。",
       "sources": [
-        { "outlet": "France 24 / AFP", "title": "NYC subway killing revives 'long memory of violence' among Asian Americans", "url": "https://www.france24.com/en/live-news/20261211-nyc-subway-killing-revives-long-memory-of-violence-among-asian-americans", "language": "en" }
+        {
+          "outlet": "France 24 / AFP",
+          "title": "NYC subway killing revives 'long memory of violence' among Asian Americans",
+          "url": "https://www.france24.com/en/live-news/20261211-nyc-subway-killing-revives-long-memory-of-violence-among-asian-americans",
+          "language": "en"
+        }
       ]
     },
     {
@@ -240,7 +414,12 @@
       "summary": "At a contentious hearing in Brooklyn Family Court, the girl's charges were revised to attempted assault, menacing and theft of services. Her attorney argued that Liang started the fight. The 13-year-old, who faces murder and manslaughter charges, entered a general denial. All three suspects remain in custody, and activists rallied outside the courthouse.",
       "summary_zh": "在布鲁克林家事法庭一场气氛激烈的听证会上,少女的指控被改为袭击未遂、恐吓和逃票(theft of services)。她的律师辩称是梁杰财先动手。面临谋杀和过失杀人指控的13岁嫌疑人作出概括否认。三名嫌疑人目前仍被羁押,活动人士在法院外集会。",
       "sources": [
-        { "outlet": "ABC News", "title": "Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing", "url": "https://abcnews.com/US/attorney-teen-suspect-brooklyn-chefs-death-blames-victim/story?id=138822352", "language": "en" }
+        {
+          "outlet": "ABC News",
+          "title": "Attorney of teen suspect in Brooklyn chef's death blames victim during contentious hearing",
+          "url": "https://abcnews.com/US/attorney-teen-suspect-brooklyn-chefs-death-blames-victim/story?id=138822352",
+          "language": "en"
+        }
       ]
     },
     {
@@ -251,7 +430,12 @@
       "summary": "AFP looked at the debate over whether the attack should be charged as a hate crime.",
       "summary_zh": "法新社探讨了这起袭击是否应以仇恨犯罪起诉的争论。",
       "sources": [
-        { "outlet": "France 24 / AFP", "title": "NYC subway killing revives 'long memory of violence' among Asian Americans", "url": "https://www.france24.com/en/live-news/20261211-nyc-subway-killing-revives-long-memory-of-violence-among-asian-americans", "language": "en" }
+        {
+          "outlet": "France 24 / AFP",
+          "title": "NYC subway killing revives 'long memory of violence' among Asian Americans",
+          "url": "https://www.france24.com/en/live-news/20261211-nyc-subway-killing-revives-long-memory-of-violence-among-asian-americans",
+          "language": "en"
+        }
       ]
     },
     {
@@ -262,7 +446,12 @@
       "summary": "Community groups across the country held rallies and a 42-second moment of silence, one second for each year of Liang's life.",
       "summary_zh": "全美各地社区团体举行集会并默哀42秒,每一秒代表梁杰财生命中的一年。",
       "sources": [
-        { "outlet": "NPR", "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway", "url": "https://npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally", "language": "en" }
+        {
+          "outlet": "NPR",
+          "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+          "url": "https://npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "language": "en"
+        }
       ]
     },
     {
@@ -274,7 +463,48 @@
       "summary": "The 17-year-old is expected to be arraigned in adult court. Update this entry once the hearing happens.",
       "summary_zh": "该17岁嫌疑人预计将在成人法院接受提审。听证结束后请更新此条目。",
       "sources": [
-        { "outlet": "The Independent via Yahoo", "title": "New York chef who moved from China to support family", "url": "https://sg.news.yahoo.com/york-chef-moved-china-support-113736807.html", "language": "en" }
+        {
+          "outlet": "The Independent via Yahoo",
+          "title": "New York chef who moved from China to support family",
+          "url": "https://sg.news.yahoo.com/york-chef-moved-china-support-113736807.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "time": "7:30 p.m.",
+      "time_zh": "晚上7:30",
+      "category": "community",
+      "title": "Candlelight vigil in Fremont, California",
+      "title_zh": "加州弗里蒙特举行烛光悼念会",
+      "summary": "A candlelight vigil in Fremont opened a weekend of Bay Area events for National Jacky Liang Day. Organizers asked attendees to bring LED candles only.",
+      "summary_zh": "弗里蒙特(Fremont)的烛光悼念会拉开了湾区\"全国梁杰财纪念日\"系列活动的序幕。主办方请参加者只携带LED蜡烛。",
+      "sources": [
+        {
+          "outlet": "Luma (organizers' event page)",
+          "title": "12/12 — National Jacky Liang Day: San Francisco – Silicon Valley",
+          "url": "https://luma.com/Liang1212SV",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "time": "10:00 a.m.",
+      "time_zh": "上午10:00",
+      "category": "community",
+      "title": "Bay Area: rally at San Francisco City Hall and march to Embarcadero",
+      "title_zh": "湾区:旧金山市政厅集会并游行至内河码头",
+      "summary": "As part of a nationwide commemoration started by United Chinese Americans (UCA) and community groups, San Francisco events were scheduled to begin with a press conference in Chinatown, followed by a rally on the City Hall steps and a march to Embarcadero Plaza. Other gatherings were planned around Silicon Valley through Dec 13. Organizers called for justice, equal protection under the law and safer communities, and asked for peaceful, nonpartisan conduct.",
+      "summary_zh": "作为由美国华人联合会(UCA)和社区团体发起的全国纪念活动的一部分,旧金山的活动安排为:先在唐人街举行新闻发布会,随后在市政厅台阶前集会,再游行至内河码头广场(Embarcadero Plaza)。硅谷各地另有多场聚会,持续到12月13日。主办方呼吁伸张正义、法律面前人人平等保护和更安全的社区,并要求和平、无党派色彩地参与。",
+      "sources": [
+        {
+          "outlet": "Luma (organizers' event page)",
+          "title": "12/12 — National Jacky Liang Day: San Francisco – Silicon Valley",
+          "url": "https://luma.com/Liang1212SV",
+          "language": "en"
+        }
       ]
     }
   ]
