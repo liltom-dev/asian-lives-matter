@@ -19,6 +19,19 @@
     community: "社区", government: "政府", international: "国际", media: "媒体",
   };
 
+  // Category colors — muted traditional Chinese colors that sit with the slate/gold palette.
+  const CAT_COLORS = {
+    incident: "#9b5a3c",       // 赭石 ochre
+    investigation: "#5f7f6a",  // 竹青 bamboo green
+    legal: "#2f4a68",          // 藏青 navy
+    family: "#9b7a8f",         // 藕荷 lotus mauve
+    community: "#b8923a",      // 菊黄 chrysanthemum gold
+    government: "#6b7378",     // 苍灰 slate
+    international: "#3f8582",  // 青碧 teal
+    media: "#8c8a4b",          // 秋香 olive
+  };
+  const catColor = (c) => CAT_COLORS[c] || "#858c90";
+
   const state = { data: null, entries: [], category: "all", q: "", newestFirst: false, current: -1, playing: null, syncHold: 0 };
 
   const lang = () => (window.SITE && window.SITE.lang ? window.SITE.lang() : "en");
@@ -56,7 +69,7 @@
       const sources = (e.sources || []).map((s) =>
         `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.outlet)} — ${esc(s.title)}</a>${s.language && s.language !== "en" ? `<span class="lang">${esc(s.language)}</span>` : ""}</li>`).join("");
       const time = pick(e, "time");
-      html += `<li class="entry${e.upcoming ? " upcoming" : ""}${e._k === state.current ? " current" : ""}" id="${esc(e._id)}" data-k="${e._k}">
+      html += `<li class="entry${e.upcoming ? " upcoming" : ""}${e._k === state.current ? " current" : ""}" id="${esc(e._id)}" data-k="${e._k}" style="--cc:${catColor(e.category)}">
         <div class="tags">
           <span class="tag cat-${esc(e.category)}">${esc(catLabel(e.category))}</span>
           ${e.upcoming ? `<span class="tag upcoming">${T("Scheduled", "预定")}</span>` : ""}
@@ -74,7 +87,7 @@
   function buildFilters() {
     const cats = ["all", ...new Set(state.entries.map((e) => e.category))];
     els.filters.innerHTML = cats.map((c) =>
-      `<button class="chip" data-cat="${esc(c)}" aria-pressed="${c === state.category}">${esc(c === "all" ? T("All", "全部") : catLabel(c))}</button>`).join("");
+      `<button class="chip${c === "all" ? "" : " cchip"}" data-cat="${esc(c)}" aria-pressed="${c === state.category}" style="--cc:${catColor(c)}">${c === "all" ? "" : '<i class="cdot"></i>'}${esc(c === "all" ? T("All", "全部") : catLabel(c))}</button>`).join("");
   }
 
   // ── Horizontal bar ──
@@ -103,7 +116,7 @@
     }).join("");
 
     const ticks = state.entries.map((e) =>
-      `<button class="tick${e.upcoming ? " up" : ""}" data-k="${e._k}" style="left:${xOf(e) * 100}%" aria-label="${esc(fmtShort(e.date) + " · " + pick(e, "title"))}" tabindex="-1"></button>`).join("");
+      `<button class="tick${e.upcoming ? " up" : ""}" data-k="${e._k}" style="left:${xOf(e) * 100}%;--cc:${catColor(e.category)}" aria-label="${esc(fmtShort(e.date) + " · " + pick(e, "title"))}" tabindex="-1"></button>`).join("");
 
     const today = Date.now();
     const todayX = (today - bar.start) / DAY / bar.days;
@@ -307,8 +320,8 @@
     E.forEach((e) => (catCount[e.category] = (catCount[e.category] || 0) + 1));
     const palette = ["#3a4044", "#b8923a", "#5c6468", "#858c90", "#8a6a1f", "#a8a49a", "#d6c08a", "#26292b"];
     const cats = Object.entries(catCount).sort((a, b) => b[1] - a[1]);
-    const split = cats.map(([c, n], i) => `<i style="flex:${n};background:${palette[i % palette.length]}"></i>`).join("");
-    const legend = cats.slice(0, 4).map(([c, n], i) => `<span style="--c:${palette[i % palette.length]}">${esc(catLabel(c))} <b class="num">${n}</b></span>`).join("");
+    const split = cats.map(([c, n], i) => `<i style="flex:${n};background:${catColor(c)}"></i>`).join("");
+    const legend = cats.slice(0, 4).map(([c, n], i) => `<span style="--c:${catColor(c)}">${esc(catLabel(c))} <b class="num">${n}</b></span>`).join("");
 
     // Entries per day (activity bars)
     const perDay = [];

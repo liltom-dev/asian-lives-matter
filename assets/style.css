@@ -139,10 +139,10 @@ nav a:hover, nav a[aria-current="page"] { color: var(--ink); text-decoration: no
 .timeline { list-style: none; margin: 18px 0 40px; padding: 0 0 0 28px; position: relative; }
 .timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
 .day-label { font-size: 12.5px; font-weight: 600; color: var(--dim); margin: 26px 0 10px -28px; padding-left: 28px; text-transform: uppercase; letter-spacing: .08em; }
-.entry { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 10px; scroll-margin: 140px 0 140px; transition: border-color .2s, box-shadow .2s, background .2s; }
-.entry::before { content: ""; position: absolute; left: -27px; top: 22px; width: 11px; height: 11px; border-radius: 50%; background: var(--bg); border: 2px solid var(--dim); transition: all .2s; }
-.entry.current { border-color: var(--gold); box-shadow: 0 0 0 3px var(--accent-soft); }
-.entry.current::before { border-color: var(--gold); background: var(--gold); }
+.entry { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 10px; scroll-margin: 140px 0 140px; box-shadow: inset 4px 0 0 var(--cc, transparent); transition: border-color .2s, box-shadow .2s, background .2s; }
+.entry::before { content: ""; position: absolute; left: -27px; top: 22px; width: 11px; height: 11px; border-radius: 50%; background: var(--bg); border: 2px solid var(--cc, var(--dim)); transition: all .2s; }
+.entry.current { border-color: var(--gold); box-shadow: inset 4px 0 0 var(--cc, var(--gold)), 0 0 0 3px var(--accent-soft); }
+.entry.current::before { border-color: var(--cc, var(--gold)); background: var(--cc, var(--gold)); box-shadow: 0 0 0 4px color-mix(in srgb, var(--cc, var(--gold)) 22%, transparent); }
 .entry.upcoming { border-style: dashed; }
 .entry.upcoming::before { border-color: var(--amber); }
 .entry h3 { margin: 6px 0 4px; font: 700 19px/1.3 var(--serif); }
@@ -192,10 +192,10 @@ body.has-tbar { padding-bottom: 110px; }
 .phase { position: absolute; top: 0; bottom: 0; background: var(--c); border-right: 1px solid rgba(255,255,255,.35); opacity: .9; display: flex; align-items: center; overflow: hidden; }
 .phase:last-of-type { background: repeating-linear-gradient(135deg, var(--c) 0 6px, color-mix(in srgb, var(--c) 55%, transparent) 6px 12px); }
 .phase span { color: #fff; font-size: 11.5px; font-weight: 600; padding: 0 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
-.tick { position: absolute; bottom: 0; width: 2px; height: 10px; margin-left: -1px; padding: 0; border: 0; background: rgba(255,255,255,.8); pointer-events: none; transition: height .15s; }
-.tick.up { background: transparent; border-left: 2px dotted rgba(255,255,255,.9); }
+.tick { position: absolute; bottom: 5px; width: 9px; height: 9px; margin-left: -4.5px; padding: 0; border: 0; border-radius: 50%; background: var(--cc, #fff); box-shadow: 0 0 0 1.5px rgba(255,255,255,.95); pointer-events: none; transition: transform .15s; }
+.tick.up { background: #fff; box-shadow: inset 0 0 0 2.5px var(--cc, #999), 0 0 0 1.5px rgba(255,255,255,.95); }
 .tick.dim { opacity: .2; }
-.tick.on { height: 100%; background: #fff; }
+.tick.on { transform: scale(1.5); box-shadow: 0 0 0 1.5px #fff, 0 0 0 3px var(--ink); }
 .today { position: absolute; top: 0; bottom: 0; width: 0; border-left: 2px dashed rgba(255,255,255,.85); pointer-events: none; }
 .today span { position: absolute; top: 2px; left: 4px; font-size: 10px; color: #fff; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; }
 .tb-head { position: absolute; top: -3px; bottom: -3px; width: 4px; margin-left: -2px; border-radius: 2px; background: var(--ink); box-shadow: 0 0 0 2px var(--paper); pointer-events: none; transition: left .25s ease; }
@@ -212,3 +212,10 @@ body.has-tbar { padding-bottom: 110px; }
   .tb-step span { display: none; }
   .phase span { font-size: 10px; padding: 0 4px; }
 }
+
+/* ── Category colors ── */
+.entry .tag:not(.upcoming) { background: color-mix(in srgb, var(--cc) 15%, var(--paper)); color: color-mix(in srgb, var(--cc) 78%, var(--ink)); }
+.cdot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--cc); margin-right: 6px; vertical-align: 0; }
+.chip.cchip:hover { border-color: var(--cc); color: var(--ink); }
+.chip.cchip[aria-pressed="true"] { background: var(--cc); border-color: var(--cc); color: #fff; }
+.chip.cchip[aria-pressed="true"] .cdot { background: #fff; }
