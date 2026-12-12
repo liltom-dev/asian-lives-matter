@@ -178,7 +178,7 @@ html[data-lang="zh"] .lt-knob { transform: translateX(100%); }
 html:not([data-lang="zh"]) .lt-opt[data-v="en"], html[data-lang="zh"] .lt-opt[data-v="zh"] { color: #fff; }
 
 /* ── Horizontal timeline bar (fixed bottom) ── */
-body.has-tbar { padding-bottom: 110px; }
+body.has-tbar { padding-bottom: 118px; }
 .tbar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
   display: flex; align-items: center; gap: 16px; padding: 30px 24px 10px;
@@ -188,10 +188,10 @@ body.has-tbar { padding-bottom: 110px; }
 .tb-play { flex: none; width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--line-2); background: var(--paper); color: var(--ink); font-size: 13px; cursor: pointer; }
 .tb-play.on, .tb-play:hover { border-color: var(--gold); color: var(--accent); }
 .tb-main { position: relative; flex: 1; min-width: 0; }
-.tb-track { position: relative; height: 30px; border-radius: 8px; overflow: hidden; cursor: pointer; background: var(--raise); touch-action: none; }
-.phase { position: absolute; top: 0; bottom: 0; background: var(--c); border-right: 1px solid rgba(255,255,255,.35); opacity: .9; display: flex; align-items: center; overflow: hidden; }
+.tb-track { position: relative; height: 38px; border-radius: 8px; overflow: hidden; cursor: pointer; background: var(--raise); touch-action: none; }
+.phase { position: absolute; top: 0; bottom: 0; background: var(--c); border-right: 1px solid rgba(255,255,255,.35); opacity: .9; display: flex; align-items: flex-start; overflow: hidden; }
 .phase:last-of-type { background: repeating-linear-gradient(135deg, var(--c) 0 6px, color-mix(in srgb, var(--c) 55%, transparent) 6px 12px); }
-.phase span { color: #fff; font-size: 11.5px; font-weight: 600; padding: 0 8px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
+.phase span { color: #fff; font-size: 11px; font-weight: 600; padding: 4px 8px 0; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; pointer-events: none; }
 .tick { position: absolute; bottom: 5px; width: 9px; height: 9px; margin-left: -4.5px; padding: 0; border: 0; border-radius: 50%; background: var(--cc, #fff); box-shadow: 0 0 0 1.5px rgba(255,255,255,.95); pointer-events: none; transition: transform .15s; }
 .tick.up { background: #fff; box-shadow: inset 0 0 0 2.5px var(--cc, #999), 0 0 0 1.5px rgba(255,255,255,.95); }
 .tick.dim { opacity: .2; }
