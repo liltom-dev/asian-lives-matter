@@ -286,3 +286,11 @@ html[data-lang="zh"] .contribute .eyebrow { letter-spacing: .2em; }
 .gh-link { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 1px solid var(--line); border-radius: 99px; background: var(--paper); color: var(--ink); font-size: 13.5px; font-weight: 600; text-decoration: none; }
 .gh-link:hover { border-color: var(--gold); color: var(--accent); text-decoration: none; }
 @media (max-width: 760px) { .gh-link span { display: none; } .gh-link { width: 32px; padding: 0; justify-content: center; } }
+@media (max-width: 520px) {
+  .site-header .wrap { padding: 0 14px; gap: 8px; }
+  .brand { font-size: 16px; white-space: nowrap; }
+  .brand-mark { display: none; }
+  .header-right { gap: 8px; }
+  .lang-toggle { min-width: 84px; }
+  .btn-sm { padding: 6px 10px; }
+}
