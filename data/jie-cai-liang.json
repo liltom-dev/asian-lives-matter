@@ -2,10 +2,10 @@
   "case": "jie-cai-liang",
   "last_reviewed": "2026-12-12",
   "phases": [
-    { "start": "2026-11-25", "end": "2026-12-03", "label": "Attack & hospital", "label_zh": "遇袭与抢救", "color": "#1447e6" },
-    { "start": "2026-12-04", "end": "2026-12-06", "label": "Death & charges", "label_zh": "离世与起诉", "color": "#2f6fe8" },
-    { "start": "2026-12-07", "end": "2026-12-12", "label": "Courts & nationwide rallies", "label_zh": "庭审与全国集会", "color": "#3d8bff" },
-    { "start": "2026-12-13", "end": "2026-12-14", "label": "Upcoming", "label_zh": "后续日程", "color": "#3f3f46" }
+    { "start": "2026-11-25", "end": "2026-12-03", "label": "Attack & hospital", "label_zh": "遇袭与抢救", "color": "#7d3a2c" },
+    { "start": "2026-12-04", "end": "2026-12-06", "label": "Death & charges", "label_zh": "离世与起诉", "color": "#b3261e" },
+    { "start": "2026-12-07", "end": "2026-12-12", "label": "Courts & nationwide rallies", "label_zh": "庭审与全国集会", "color": "#c06a2b" },
+    { "start": "2026-12-13", "end": "2026-12-14", "label": "Upcoming", "label_zh": "后续日程", "color": "#9a8f80" }
   ],
   "entries": [
     {
