@@ -79,7 +79,7 @@ AGENTS.md                   Instructions for contributing and reviewing agents
 
 ## Deploy
 
-GitHub Pages serves the site with no build step: go to **Settings → Pages → Deploy from a branch**, then choose `main` and `/ (root)`.
+Live at **https://asianlivesmatter.news** (GitHub Pages, no build step). The `CNAME` file sets the custom domain. To deploy a fork, go to **Settings → Pages → Deploy from a branch**, then choose `main` and `/ (root)`.
 
 ## License
 
