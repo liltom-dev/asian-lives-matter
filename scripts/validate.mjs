@@ -25,12 +25,19 @@ if (index) {
 function checkCase(file, data) {
   if (!data) return;
   if (!Array.isArray(data.entries)) { errors.push(`${file}: "entries" must be a list`); return; }
+  (data.phases || []).forEach((p, i) => {
+    for (const k of ["start", "end"]) if (!/^\d{4}-\d{2}-\d{2}$/.test(p[k] || "")) errors.push(`${file} phase #${i + 1}: "${k}" must be YYYY-MM-DD`);
+    if (!p.label) errors.push(`${file} phase #${i + 1}: "label" is required`);
+    if (p.start > p.end) errors.push(`${file} phase #${i + 1}: start is after end`);
+  });
   const seen = new Set();
   data.entries.forEach((e, i) => {
     const where = `${file} entry #${i + 1}${e.title ? ` ("${e.title}")` : ""}`;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date || "") || isNaN(Date.parse(e.date))) errors.push(`${where}: "date" must be YYYY-MM-DD`);
     if (!CATEGORIES.includes(e.category)) errors.push(`${where}: "category" must be one of ${CATEGORIES.join(", ")}`);
     if (!e.title || e.title.length > 120) errors.push(`${where}: "title" is required (max 120 chars)`);
+    if (e.title_zh != null && (typeof e.title_zh !== "string" || e.title_zh.length > 120)) errors.push(`${where}: "title_zh" must be text (max 120 chars)`);
+    if (e.summary_zh != null && (typeof e.summary_zh !== "string" || e.summary_zh.length > 700)) errors.push(`${where}: "summary_zh" must be text (max 700 chars)`);
     if (!e.summary) errors.push(`${where}: "summary" is required`);
     else if (e.summary.length > 700) errors.push(`${where}: "summary" is too long (max 700 chars) — summarize, don't paste`);
     if ("upcoming" in e && typeof e.upcoming !== "boolean") errors.push(`${where}: "upcoming" must be true or false`);

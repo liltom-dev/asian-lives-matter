@@ -1,56 +1,73 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Jie Cai &quot;Jacky&quot; Liang — News Timeline · Asian Lives Matter" data-title-zh="梁杰财 — 新闻时间线 · 亚裔的命也是命">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jie Cai "Jacky" Liang — News Timeline · Asian Lives Matter</title>
-  <meta name="description" content="A sourced, community-maintained timeline of news about the killing of chef Jie Cai &quot;Jacky&quot; Liang on the New York City subway.">
+  <meta name="description" content="A sourced, community-maintained timeline of news about the killing of chef Jie Cai &quot;Jacky&quot; Liang (梁杰财) on the New York City subway.">
+  <script>(function(){var l;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("alm-lang")}catch(e){}if(!l)l=/^zh/i.test(navigator.language||"")?"zh":"en";document.documentElement.dataset.lang=l==="zh"?"zh":"en"})()</script>
   <link rel="stylesheet" href="../assets/style.css">
   <script src="../assets/site.js" defer></script>
   <script src="../assets/timeline.js" defer></script>
 </head>
-<body>
+<body class="has-tbar">
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="../index.html">Asian Lives <span>Matter</span></a>
-      <nav><ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="jie-cai-liang.html" aria-current="page">Jacky Liang</a></li>
-        <li><a href="../contribute.html">Contribute</a></li>
-        <li><a href="../about.html">About</a></li>
-      </ul></nav>
+      <a class="brand" href="../index.html"><span data-l="en">Asian Lives <em>Matter</em></span><span data-l="zh">亚裔的命<em>也是命</em></span></a>
+      <div class="header-right">
+        <nav><ul>
+          <li><a href="../index.html"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+          <li><a href="jie-cai-liang.html" aria-current="page"><span data-l="en">Jacky Liang</span><span data-l="zh">梁杰财</span></a></li>
+          <li><a href="../contribute.html"><span data-l="en">Contribute</span><span data-l="zh">参与贡献</span></a></li>
+          <li><a href="../about.html"><span data-l="en">About</span><span data-l="zh">关于</span></a></li>
+        </ul></nav>
+        <button class="lang-toggle" type="button">中文</button>
+      </div>
     </div>
   </header>
 
   <main class="wrap" data-case="jie-cai-liang" data-root="..">
     <section class="memorial">
       <span class="candle" aria-hidden="true">🕯️</span>
-      <h1>Jie Cai "Jacky" Liang</h1>
-      <div class="dates">Chef · Age 42 · Died December 4, 2026 · Brooklyn, New York</div>
-      <p class="lede">Jacky Liang moved to New York from China in 2022 and worked as a chef. On November 25, 2026, the night before Thanksgiving, he was beaten on a subway platform in Brooklyn while on his way home from work. He died nine days later. This timeline gathers the reporting on what happened and what has followed.</p>
+      <h1><span data-l="en">Jie Cai "Jacky" Liang</span><span data-l="zh">梁杰财 <small style="font-size:.5em;color:var(--muted);font-weight:400">Jacky Liang</small></span></h1>
+      <div class="dates">
+        <span data-l="en">Chef · Age 42 · Died December 4, 2026 · Brooklyn, New York</span>
+        <span data-l="zh">厨师 · 42岁 · 2026年12月4日离世 · 纽约布鲁克林</span>
+      </div>
+      <p class="lede" data-l="en">Jacky Liang came from Enping in Guangdong, China, and moved to New York in 2022, where he worked as a chef. On November 25, 2026, the night before Thanksgiving, he was beaten on a subway platform in Brooklyn while on his way home from work. He died nine days later. This timeline gathers the reporting on what happened and what has followed.</p>
+      <p class="lede" data-l="zh">梁杰财来自广东恩平,2022年移居纽约,在当地做厨师。2026年11月25日感恩节前夜,他在下班回家途中于布鲁克林一处地铁月台遭殴打,九天后离世。本页汇集了有关事件经过及后续发展的报道。</p>
     </section>
 
     <div class="notice">
-      <strong>About this page.</strong> Each entry summarizes published reporting and links to its sources. Facts not yet decided by a court are described as allegations. Reports sometimes conflict early on, so we note this where it happens. We do not publish the names of the minors charged. Last reviewed: <span id="last-reviewed">—</span>.
+      <span data-l="en"><strong>About this page.</strong> Each entry summarizes published reporting and links to its sources. Facts not yet decided by a court are described as allegations. Reports sometimes conflict early on, so we note this where it happens. We do not publish the names of the minors charged.</span>
+      <span data-l="zh"><strong>关于本页。</strong>每条内容均为已发表报道的摘要,并附有来源链接。尚未经法院判定的事实均以"据称"表述。早期报道有时互相矛盾,我们会在相应条目中注明。我们不公开被起诉未成年人的姓名。</span>
+      <span data-l="en">Last reviewed:</span><span data-l="zh">最近核对:</span> <span id="last-reviewed">—</span>.
     </div>
 
     <div class="controls">
-      <input type="search" id="search" placeholder="Search entries or outlets…" aria-label="Search timeline">
+      <input type="search" id="search" placeholder="Search entries or outlets…" data-ph-en="Search entries or outlets…" data-ph-zh="搜索条目或媒体…" aria-label="Search timeline" data-aria-en="Search timeline" data-aria-zh="搜索时间线">
       <button class="chip sort" id="sort" aria-pressed="false">Oldest first ↑</button>
       <div id="filters" style="display:flex;gap:6px;flex-wrap:wrap"></div>
       <div class="count" id="count"></div>
     </div>
 
-    <ol class="timeline" id="timeline"><li class="empty">Loading…</li></ol>
+    <ol class="timeline" id="timeline"><li class="empty">…</li></ol>
 
     <section class="cta">
-      <h2>Help keep this timeline complete</h2>
-      <p>Did you find a news story, court update or community event that isn't listed? Send us the link. Reporting in any language is welcome.</p>
-      <a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="../contribute.html">Submit a news link</a>
-      <a class="btn secondary" data-repo-path="/edit/main/data/jie-cai-liang.json" href="../contribute.html">Edit the data directly</a>
+      <h2><span data-l="en">Help keep this timeline complete</span><span data-l="zh">帮助完善这条时间线</span></h2>
+      <p data-l="en">Did you find a news story, court update or community event that isn't listed? Send us the link. Reporting in any language is welcome.</p>
+      <p data-l="zh">发现了尚未收录的新闻、庭审进展或社区活动?请把链接发给我们。欢迎任何语言的报道。</p>
+      <a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="../contribute.html"><span data-l="en">Submit a news link</span><span data-l="zh">提交新闻链接</span></a>
+      <a class="btn secondary" data-repo-path="/edit/main/data/jie-cai-liang.json" href="../contribute.html"><span data-l="en">Edit the data directly</span><span data-l="zh">直接编辑数据</span></a>
     </section>
   </main>
 
-  <footer><div class="wrap">Community project · Summaries of published reporting · Check the linked sources · <a data-repo-path="" href="#">GitHub</a></div></footer>
+  <footer><div class="wrap">
+    <span data-l="en">Community project · Summaries of published reporting · Check the linked sources ·</span>
+    <span data-l="zh">社区项目 · 已发表报道的摘要 · 请以原始来源为准 ·</span>
+    <a data-repo-path="" href="#">GitHub</a>
+  </div></footer>
+
+  <div class="tbar" id="tbar" role="region" aria-label="Timeline scrubber"></div>
 </body>
 </html>

@@ -1,0 +1,50 @@
+name: Submit a news link / 提交新闻链接
+description: Suggest a news story or update for a case timeline. No coding needed. / 为案件时间线推荐新闻或进展,无需编程。
+title: "[News] "
+labels: ["news-submission"]
+body:
+  - type: dropdown
+    id: case
+    attributes:
+      label: Which case? / 哪个案件?
+      options:
+        - Jie Cai "Jacky" Liang 梁杰财
+        - Other / new case (describe below) / 其他或新案件(请在下方说明)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link to the article or official statement / 文章或官方声明链接
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date the event happened (not the publish date, if different) / 事件发生日期(非发布日期)
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 分类
+      options: [incident, investigation, legal, family, community, government, international, media]
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: One to three sentence summary, in your own words (English or Chinese) / 用自己的话写一到三句摘要(中英文均可)
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Editorial rules / 编辑规则
+      options:
+        - label: The source is published reporting or an official statement, not a rumor. / 来源为已发表的报道或官方声明,而非传闻。
+          required: true
+        - label: My summary does not name minor suspects, share private addresses or link to graphic footage. / 摘要不含未成年嫌疑人姓名、私人住址或血腥视频链接。
+          required: true

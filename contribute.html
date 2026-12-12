@@ -1,61 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Contribute · Asian Lives Matter" data-title-zh="参与贡献 · 亚裔的命也是命">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contribute · Asian Lives Matter</title>
+  <script>(function(){var l;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("alm-lang")}catch(e){}if(!l)l=/^zh/i.test(navigator.language||"")?"zh":"en";document.documentElement.dataset.lang=l==="zh"?"zh":"en"})()</script>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">Asian Lives <span>Matter</span></a>
-      <nav><ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="cases/jie-cai-liang.html">Jacky Liang</a></li>
-        <li><a href="contribute.html" aria-current="page">Contribute</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul></nav>
+      <a class="brand" href="index.html"><span data-l="en">Asian Lives <em>Matter</em></span><span data-l="zh">亚裔的命<em>也是命</em></span></a>
+      <div class="header-right">
+        <nav><ul>
+          <li><a href="index.html"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+          <li><a href="cases/jie-cai-liang.html"><span data-l="en">Jacky Liang</span><span data-l="zh">梁杰财</span></a></li>
+          <li><a href="contribute.html" aria-current="page"><span data-l="en">Contribute</span><span data-l="zh">参与贡献</span></a></li>
+          <li><a href="about.html"><span data-l="en">About</span><span data-l="zh">关于</span></a></li>
+        </ul></nav>
+        <button class="lang-toggle" type="button">中文</button>
+      </div>
     </div>
   </header>
 
   <main class="wrap prose">
-    <h1>Contribute news</h1>
-    <p>Anyone can add to the timeline. There are two ways to do it.</p>
+    <div data-l="en">
+      <h1>Contribute news</h1>
+      <p>Anyone can add to the timeline. There are two ways to do it.</p>
 
-    <h2>1. The easy way: submit a link (no coding)</h2>
-    <p>Fill in a short form on GitHub. Paste the article link, give the date of the event and write a one-sentence summary. A maintainer will check it and add it.</p>
-    <p><a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="#">Open the submission form</a></p>
+      <h2>1. The easy way: submit a link (no coding)</h2>
+      <p>Fill in a short form on GitHub. Paste the article link, give the date of the event and write a one-sentence summary. A maintainer will check it and add it.</p>
+      <p><a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="#">Open the submission form</a></p>
 
-    <h2>2. Edit the timeline directly (pull request)</h2>
-    <p>Every case has one data file, such as <code>data/jie-cai-liang.json</code>. Open it on GitHub, click the pencil icon and add an entry anywhere in the <code>entries</code> list. The site sorts entries by date automatically.</p>
+      <h2>2. Edit the timeline directly (pull request)</h2>
+      <p>Every case has one data file, such as <code>data/jie-cai-liang.json</code>. Open it on GitHub, click the pencil icon and add an entry anywhere in the <code>entries</code> list. The site sorts entries by date automatically. Chinese fields (<code>title_zh</code>, <code>summary_zh</code>) are optional. If you leave them out, the English text is shown in both languages.</p>
 <pre><code>{
   "date": "2026-12-14",
   "category": "legal",
   "title": "Short, factual headline",
+  "title_zh": "简短、客观的标题",
   "summary": "One to three sentences in your own words.",
+  "summary_zh": "用自己的话写一到三句摘要。",
   "sources": [
     { "outlet": "Outlet name", "title": "Article headline", "url": "https://…", "language": "en" }
   ]
 }</code></pre>
-    <p><strong>Categories:</strong> <code>incident</code>, <code>investigation</code>, <code>legal</code>, <code>family</code>, <code>community</code>, <code>government</code>, <code>international</code>, <code>media</code>.<br>
-    <strong>Optional fields:</strong> <code>time</code> (e.g. "9:20 p.m.") and <code>"upcoming": true</code> for scheduled events, such as court dates.</p>
-    <p>When you open the pull request, an automatic check validates the file. If it fails, the error message tells you which entry and which field to fix.</p>
+      <p><strong>Categories:</strong> <code>incident</code>, <code>investigation</code>, <code>legal</code>, <code>family</code>, <code>community</code>, <code>government</code>, <code>international</code>, <code>media</code>.<br>
+      <strong>Optional fields:</strong> <code>time</code> / <code>time_zh</code> (for example, "9:20 p.m.") and <code>"upcoming": true</code> for scheduled events, such as court dates.</p>
+      <p>When you open the pull request, an automatic check validates the file. If it fails, the error message tells you which entry and which field to fix.</p>
 
-    <h2>Editorial rules</h2>
-    <ul>
-      <li><strong>Every entry needs at least one published source.</strong> We accept news outlets, court or government statements and official posts. We do not accept rumors or unsourced social media posts.</li>
-      <li><strong>Write summaries in your own words.</strong> Do not paste paragraphs from articles.</li>
-      <li><strong>Say "alleged" until a court decides.</strong> Describe charges as charges.</li>
-      <li><strong>Never name or show minors who are suspects,</strong> even if some outlets have named them. Do not post anyone's home address or private contact details.</li>
-      <li><strong>Do not link to graphic footage</strong> of the attack.</li>
-      <li><strong>Stay factual and calm.</strong> Opinion and analysis pieces go under <code>media</code> and are labeled as analysis.</li>
-      <li><strong>If sources disagree</strong> (for example, about someone's age), say so in the summary rather than picking one.</li>
-    </ul>
+      <h2>Editorial rules</h2>
+      <ul>
+        <li><strong>Every entry needs at least one published source.</strong> We accept news outlets, court or government statements and official posts. We do not accept rumors or unsourced social media posts.</li>
+        <li><strong>Write summaries in your own words.</strong> Do not paste paragraphs from articles.</li>
+        <li><strong>Say "alleged" until a court decides.</strong> Describe charges as charges.</li>
+        <li><strong>Never name or show minors who are suspects,</strong> even if some outlets have named them. Do not post anyone's home address or private contact details.</li>
+        <li><strong>Do not link to graphic footage</strong> of the attack.</li>
+        <li><strong>Stay factual and calm.</strong> Opinion and analysis pieces go under <code>media</code>.</li>
+        <li><strong>If sources disagree</strong> (for example, about someone's age), say so in the summary rather than picking one.</li>
+      </ul>
 
-    <h2>Adding a new case page</h2>
-    <p>Copy <code>cases/jie-cai-liang.html</code> and <code>data/jie-cai-liang.json</code>, then rename both to the new slug and add the case to <code>data/cases.json</code>. Open an issue first so maintainers can discuss it.</p>
+      <h2>Adding a new case page</h2>
+      <p>Copy <code>cases/jie-cai-liang.html</code> and <code>data/jie-cai-liang.json</code>, then rename both to the new slug and add the case to <code>data/cases.json</code>. Open an issue first so maintainers can discuss it.</p>
+    </div>
+
+    <div data-l="zh">
+      <h1>提交新闻</h1>
+      <p>任何人都可以补充时间线,有两种方式。</p>
+
+      <h2>1. 最简单:提交链接(无需编程)</h2>
+      <p>在 GitHub 上填写一个简短表单:粘贴文章链接,填写事件发生的日期,并写一句话摘要。维护者核实后会把它加进来。</p>
+      <p><a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="#">打开提交表单</a></p>
+
+      <h2>2. 直接编辑时间线(Pull Request)</h2>
+      <p>每个案件都有一个数据文件,例如 <code>data/jie-cai-liang.json</code>。在 GitHub 上打开它,点击铅笔图标,在 <code>entries</code> 列表的任意位置添加一条。网站会自动按日期排序。中文字段(<code>title_zh</code>、<code>summary_zh</code>)可选;如果不填,两种语言下都会显示英文。</p>
+<pre><code>{
+  "date": "2026-12-14",
+  "category": "legal",
+  "title": "Short, factual headline",
+  "title_zh": "简短、客观的标题",
+  "summary": "One to three sentences in your own words.",
+  "summary_zh": "用自己的话写一到三句摘要。",
+  "sources": [
+    { "outlet": "媒体名称", "title": "文章标题", "url": "https://…", "language": "zh" }
+  ]
+}</code></pre>
+      <p><strong>分类:</strong><code>incident</code>(事件)、<code>investigation</code>(调查)、<code>legal</code>(司法)、<code>family</code>(家属)、<code>community</code>(社区)、<code>government</code>(政府)、<code>international</code>(国际)、<code>media</code>(媒体)。<br>
+      <strong>可选字段:</strong><code>time</code> / <code>time_zh</code>(时间),以及 <code>"upcoming": true</code>,用于标记庭审日期等预定事件。</p>
+      <p>提交 Pull Request 后,系统会自动检查数据文件。如果检查未通过,错误信息会指出需要修改的条目和字段。</p>
+
+      <h2>编辑规则</h2>
+      <ul>
+        <li><strong>每条内容至少需要一个已发表的来源。</strong>可以是新闻媒体、法院或政府声明、官方账号发布。不接受传闻或无来源的社交媒体帖子。</li>
+        <li><strong>用自己的话写摘要,</strong>不要整段粘贴文章内容。</li>
+        <li><strong>法院判定前请使用"据称"。</strong>指控就写成指控。</li>
+        <li><strong>绝不公开未成年嫌疑人的姓名或照片,</strong>即使有媒体已经公开。不要发布任何人的住址或私人联系方式。</li>
+        <li><strong>不要链接袭击的血腥视频。</strong></li>
+        <li><strong>保持客观冷静。</strong>评论和分析文章归入 <code>media</code> 分类。</li>
+        <li><strong>来源说法不一时</strong>(例如年龄),请在摘要中注明,不要擅自取舍。</li>
+      </ul>
+
+      <h2>新增案件页面</h2>
+      <p>复制 <code>cases/jie-cai-liang.html</code> 和 <code>data/jie-cai-liang.json</code>,改成新的名称,并在 <code>data/cases.json</code> 中添加该案件。请先开一个 issue,方便维护者讨论。</p>
+    </div>
   </main>
 
   <footer><div class="wrap"><a data-repo-path="" href="#">GitHub</a></div></footer>

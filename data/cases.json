@@ -3,11 +3,16 @@
     {
       "slug": "jie-cai-liang",
       "name": "Jie Cai \"Jacky\" Liang",
+      "name_zh": "梁杰财",
       "dates": "Nov 25 – Dec 4, 2026",
+      "dates_zh": "2026年11月25日 – 12月4日",
       "place": "Brooklyn, New York",
+      "place_zh": "纽约布鲁克林",
       "blurb": "A 42-year-old chef was beaten on a subway platform while on his way home from work. He died nine days later.",
+      "blurb_zh": "一名42岁的厨师在下班回家途中于地铁月台遭殴打,九天后离世。",
       "page": "cases/jie-cai-liang.html",
-      "status": "Ongoing — court proceedings"
+      "status": "Ongoing — court proceedings",
+      "status_zh": "进行中 — 司法程序"
     }
   ]
 }

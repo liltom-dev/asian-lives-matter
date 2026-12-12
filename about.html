@@ -1,48 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="About · Asian Lives Matter" data-title-zh="关于 · 亚裔的命也是命">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About · Asian Lives Matter</title>
+  <script>(function(){var l;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("alm-lang")}catch(e){}if(!l)l=/^zh/i.test(navigator.language||"")?"zh":"en";document.documentElement.dataset.lang=l==="zh"?"zh":"en"})()</script>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">Asian Lives <span>Matter</span></a>
-      <nav><ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="cases/jie-cai-liang.html">Jacky Liang</a></li>
-        <li><a href="contribute.html">Contribute</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-      </ul></nav>
+      <a class="brand" href="index.html"><span data-l="en">Asian Lives <em>Matter</em></span><span data-l="zh">亚裔的命<em>也是命</em></span></a>
+      <div class="header-right">
+        <nav><ul>
+          <li><a href="index.html"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+          <li><a href="cases/jie-cai-liang.html"><span data-l="en">Jacky Liang</span><span data-l="zh">梁杰财</span></a></li>
+          <li><a href="contribute.html"><span data-l="en">Contribute</span><span data-l="zh">参与贡献</span></a></li>
+          <li><a href="about.html" aria-current="page"><span data-l="en">About</span><span data-l="zh">关于</span></a></li>
+        </ul></nav>
+        <button class="lang-toggle" type="button">中文</button>
+      </div>
     </div>
   </header>
 
   <main class="wrap prose">
-    <h1>About</h1>
-    <p>Asian Lives Matter is an open, volunteer-run record. When violence against Asian and Asian American people makes the news, the coverage spreads across dozens of outlets in several languages and is hard to follow over time. This project gathers it in one place, in order, with a source for every entry.</p>
+    <div data-l="en">
+      <h1>About</h1>
+      <p>Asian Lives Matter is an open, volunteer-run record. When violence against Asian and Asian American people makes the news, the coverage spreads across dozens of outlets in several languages and is hard to follow over time. This project gathers it in one place, in order, with a source for every entry.</p>
 
-    <h2>What we do</h2>
-    <ul>
-      <li>Keep a dated timeline of each case: the incident, the investigation, court proceedings, statements from families and officials, and community responses.</li>
-      <li>Link to original reporting in every language, including English and Chinese.</li>
-      <li>Correct errors in the open: every change is public in the GitHub history.</li>
-    </ul>
+      <h2>What we do</h2>
+      <ul>
+        <li>Keep a dated timeline of each case: the incident, the investigation, court proceedings, statements from families and officials, and community responses.</li>
+        <li>Link to original reporting in every language, including English and Chinese.</li>
+        <li>Correct errors in the open: every change is public in the GitHub history.</li>
+      </ul>
 
-    <h2>What we don't do</h2>
-    <ul>
-      <li>We don't decide guilt or whether something was a hate crime. We report what courts, officials and journalists say, including when they disagree.</li>
-      <li>We don't publish the identities of minors, private addresses or graphic footage.</li>
-      <li>We don't collect donations. Fundraisers are mentioned only when news outlets report on them.</li>
-    </ul>
+      <h2>What we don't do</h2>
+      <ul>
+        <li>We don't decide guilt or whether something was a hate crime. We report what courts, officials and journalists say, including when they disagree.</li>
+        <li>We don't publish the identities of minors, private addresses or graphic footage.</li>
+        <li>We don't collect donations. Fundraisers are mentioned only when news outlets report on them.</li>
+      </ul>
 
-    <h2>Corrections</h2>
-    <p>If you find an error, <a data-repo-path="/issues/new" href="#">open an issue</a> with a link to a source, and we'll fix it.</p>
+      <h2>Corrections</h2>
+      <p>If you find an error, <a data-repo-path="/issues/new" href="#">open an issue</a> with a link to a source, and we'll fix it.</p>
 
-    <h2>If you need help</h2>
-    <p>If you have experienced or witnessed anti-Asian harassment or violence, you can report it to local police and to community reporting centers such as <a href="https://stopaapihate.org/" target="_blank" rel="noopener">Stop AAPI Hate</a>. In an emergency in the US, call 911.</p>
+      <h2>If you need help</h2>
+      <p>If you have experienced or witnessed anti-Asian harassment or violence, you can report it to local police and to community reporting centers such as <a href="https://stopaapihate.org/" target="_blank" rel="noopener">Stop AAPI Hate</a>. In an emergency in the US, call 911.</p>
+    </div>
+
+    <div data-l="zh">
+      <h1>关于</h1>
+      <p>"亚裔的命也是命"(Asian Lives Matter)是一个开放的、由志愿者维护的记录项目。针对亚裔及亚裔美国人的暴力事件见诸报端后,相关报道往往分散在数十家、多种语言的媒体中,很难持续追踪。本项目把这些报道按时间顺序汇集在一起,每条内容都附有来源。</p>
+
+      <h2>我们做什么</h2>
+      <ul>
+        <li>为每个案件维护一条带日期的时间线:事件经过、调查、司法程序、家属和官员的声明,以及社区的回应。</li>
+        <li>链接各种语言的原始报道,包括英文和中文。</li>
+        <li>公开纠错:所有修改都记录在 GitHub 历史中。</li>
+      </ul>
+
+      <h2>我们不做什么</h2>
+      <ul>
+        <li>我们不判定是否有罪,也不判定是否属于仇恨犯罪。我们如实呈现法院、官员和记者的说法,包括他们之间的分歧。</li>
+        <li>我们不公开未成年人的身份、私人住址或血腥视频。</li>
+        <li>我们不募集捐款。只有在新闻媒体报道时,才会提及相关募捐。</li>
+      </ul>
+
+      <h2>纠错</h2>
+      <p>如发现错误,请<a data-repo-path="/issues/new" href="#">提交一个 issue</a>并附上来源链接,我们会尽快更正。</p>
+
+      <h2>如需帮助</h2>
+      <p>如果你遭遇或目睹了针对亚裔的骚扰或暴力,可以向当地警方以及 <a href="https://stopaapihate.org/" target="_blank" rel="noopener">Stop AAPI Hate</a> 等社区举报中心报告。在美国遇到紧急情况请拨打 911。</p>
+    </div>
   </main>
 
   <footer><div class="wrap"><a data-repo-path="" href="#">GitHub</a></div></footer>

@@ -1,59 +1,74 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Asian Lives Matter" data-title-zh="亚裔的命也是命 · Asian Lives Matter">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Asian Lives Matter</title>
   <meta name="description" content="A community-maintained, sourced record of violence against Asian and Asian American people, and the response to it.">
+  <script>(function(){var l;try{l=new URLSearchParams(location.search).get("lang")||localStorage.getItem("alm-lang")}catch(e){}if(!l)l=/^zh/i.test(navigator.language||"")?"zh":"en";document.documentElement.dataset.lang=l==="zh"?"zh":"en"})()</script>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/site.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html">Asian Lives <span>Matter</span></a>
-      <nav><ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="cases/jie-cai-liang.html">Jacky Liang</a></li>
-        <li><a href="contribute.html">Contribute</a></li>
-        <li><a href="about.html">About</a></li>
-      </ul></nav>
+      <a class="brand" href="index.html"><span data-l="en">Asian Lives <em>Matter</em></span><span data-l="zh">亚裔的命<em>也是命</em></span></a>
+      <div class="header-right">
+        <nav><ul>
+          <li><a href="index.html" aria-current="page"><span data-l="en">Home</span><span data-l="zh">首页</span></a></li>
+          <li><a href="cases/jie-cai-liang.html"><span data-l="en">Jacky Liang</span><span data-l="zh">梁杰财</span></a></li>
+          <li><a href="contribute.html"><span data-l="en">Contribute</span><span data-l="zh">参与贡献</span></a></li>
+          <li><a href="about.html"><span data-l="en">About</span><span data-l="zh">关于</span></a></li>
+        </ul></nav>
+        <button class="lang-toggle" type="button">中文</button>
+      </div>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero">
-      <div class="eyebrow">Remember · Record · Respond</div>
-      <h1>Asian lives matter.</h1>
-      <p>This is an open, community-maintained timeline of news about violence against Asian and Asian American people, and of how families, communities and institutions responded. Every entry links to its published source, and anyone can add to it on GitHub.</p>
+      <div class="eyebrow"><span data-l="en">Remember · Record · Respond</span><span data-l="zh">铭记 · 记录 · 回应</span></div>
+      <h1><span data-l="en">Asian lives matter.</span><span data-l="zh">亚裔的命也是命。</span></h1>
+      <p data-l="en">This is an open, community-maintained timeline of news about violence against Asian and Asian American people, and of how families, communities and institutions responded. Every entry links to its published source, and anyone can add to it on GitHub.</p>
+      <p data-l="zh">这是一个开放的、由社区共同维护的新闻时间线,记录针对亚裔及亚裔美国人的暴力事件,以及家属、社区和各机构的回应。每条内容都附有已发表的来源链接,任何人都可以在 GitHub 上补充。</p>
     </section>
 
-    <h2 class="eyebrow" style="margin-top:8px">Cases we are following</h2>
+    <h2 class="eyebrow" style="margin-top:8px"><span data-l="en">Cases we are following</span><span data-l="zh">正在追踪的案件</span></h2>
     <div class="cards" id="cases"></div>
 
     <section class="cta">
-      <h2>Saw news we're missing?</h2>
-      <p>You don't need to code. Open a short form on GitHub with the link and a one-line summary, and a maintainer will add it.</p>
-      <a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="contribute.html">Submit a news link</a>
-      <a class="btn secondary" href="contribute.html">How contributing works</a>
+      <h2><span data-l="en">Saw news we're missing?</span><span data-l="zh">看到我们遗漏的新闻?</span></h2>
+      <p data-l="en">You don't need to code. Open a short form on GitHub with the link and a one-line summary, and a maintainer will add it.</p>
+      <p data-l="zh">无需编程。在 GitHub 上填写一个简短表单,附上链接和一句话摘要,维护者会把它加进来。</p>
+      <a class="btn" data-repo-path="/issues/new?template=news-submission.yml" href="contribute.html"><span data-l="en">Submit a news link</span><span data-l="zh">提交新闻链接</span></a>
+      <a class="btn secondary" href="contribute.html"><span data-l="en">How contributing works</span><span data-l="zh">如何参与</span></a>
     </section>
   </main>
 
-  <footer><div class="wrap">Community project · Content is a summary of published reporting. Always check the linked sources. · <a data-repo-path="" href="#">GitHub</a></div></footer>
+  <footer><div class="wrap">
+    <span data-l="en">Community project · Content is a summary of published reporting. Always check the linked sources. ·</span>
+    <span data-l="zh">社区项目 · 内容为已发表报道的摘要,请以原始来源为准 ·</span>
+    <a data-repo-path="" href="#">GitHub</a>
+  </div></footer>
 
   <script>
-    fetch("data/cases.json").then(r => r.json()).then(({ cases }) => {
-      const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-      document.getElementById("cases").innerHTML = cases.map(c => `
-        <a class="card" href="${esc(c.page)}">
-          <h3>${esc(c.name)}</h3>
-          <div class="meta">${esc(c.dates)} · ${esc(c.place)}</div>
-          <p>${esc(c.blurb)}</p>
-          <span class="status">${esc(c.status)}</span>
-        </a>`).join("");
-    }).catch(() => {
-      document.getElementById("cases").innerHTML = '<a class="card" href="cases/jie-cai-liang.html"><h3>Jie Cai "Jacky" Liang</h3></a>';
-    });
+    (function () {
+      let cases = [];
+      const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      const p = (c, k) => (window.SITE && window.SITE.lang() === "zh" && c[k + "_zh"]) ? c[k + "_zh"] : c[k];
+      function render() {
+        document.getElementById("cases").innerHTML = cases.map(c => `
+          <a class="card" href="${esc(c.page)}">
+            <h3>${esc(p(c, "name"))}</h3>
+            <div class="meta">${esc(p(c, "dates"))} · ${esc(p(c, "place"))}</div>
+            <p>${esc(p(c, "blurb"))}</p>
+            <span class="status">${esc(p(c, "status"))}</span>
+          </a>`).join("");
+      }
+      window.addEventListener("langchange", render);
+      fetch("data/cases.json").then(r => r.json()).then(d => { cases = d.cases; render(); })
+        .catch(() => { document.getElementById("cases").innerHTML = '<a class="card" href="cases/jie-cai-liang.html"><h3>Jie Cai "Jacky" Liang · 梁杰财</h3></a>'; });
+    })();
   </script>
 </body>
 </html>
