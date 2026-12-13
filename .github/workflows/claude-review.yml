@@ -1,0 +1,59 @@
+name: Claude review
+
+# Automatic review of pull requests opened from branches in this repository.
+# Pull requests from forks get no secrets on GitHub, so they are reviewed on
+# request instead: a maintainer comments "@claude review" (see claude.yml).
+
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review, reopened]
+
+concurrency:
+  group: claude-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    if: >-
+      !github.event.pull_request.draft &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: write
+      id-token: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          # Set ONE of these repository secrets; the other can stay unset.
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          track_progress: true
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR NUMBER: ${{ github.event.pull_request.number }}
+
+            Review this pull request. Read AGENTS.md first and follow its
+            "For reviewing agents" checklist exactly:
+            - run `node scripts/validate.mjs`
+            - open every new source URL and check that the outlet, headline,
+              date and every claim in summary / summary_zh are supported
+            - check the event date, copied prose, names of minors or suspects,
+              private addresses, graphic footage, neutral wording, the Chinese
+              translation, and duplicates of existing entries
+            - if the PR touches files outside data/, say what changed and why
+              it needs a maintainer's attention
+
+            Put specific problems on the lines they concern with inline
+            comments. Finish with one top-level comment that ends with a
+            recommendation: approve, request changes (list the exact fixes),
+            or close. Write that comment in English, then repeat the
+            recommendation and fixes in Chinese. Never approve or merge.
+          claude_args: |
+            --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(node scripts/validate.mjs),WebFetch,WebSearch"
