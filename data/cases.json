@@ -78,6 +78,30 @@
       "status_zh": "进行中 — 司法程序"
     },
     {
+      "slug": "jin-yu",
+      "icon": "🕯️",
+      "short": "Jin Yu",
+      "short_zh": "余金花",
+      "name": "Jin Hua Yu",
+      "name_zh": "余金花",
+      "headline_sub": "news timeline",
+      "headline_sub_zh": "新闻时间线",
+      "meta": [
+        "Age 62",
+        "Killed November 20, 2026",
+        "Chinatown, Manhattan"
+      ],
+      "meta_zh": [
+        "62岁",
+        "2026年11月20日遇害",
+        "曼哈顿华埠"
+      ],
+      "lede": "Jin Hua Yu was a 62-year-old immigrant from Fujian, China, who lived in Manhattan's Chinatown, danced with neighbors at the Alfred E. Smith Houses plaza and loved badminton. On November 20, 2026, she was killed inside her apartment on Catherine Street. A suspect was arrested and has been indicted on first-degree murder and other charges. This timeline gathers the reporting on the case.",
+      "lede_zh": "余金花来自中国福建,62岁,住在曼哈顿华埠,常和邻居在史密斯公共住宅广场跳舞,也喜欢打羽毛球。2026年11月20日,她在凯瑟琳街的家中遇害。嫌疑人已被捕,并被以一级谋杀等罪名正式起诉。本页汇集了有关此案的报道。",
+      "status": "Ongoing — court proceedings",
+      "status_zh": "进行中 — 司法程序"
+    },
+    {
       "slug": "qin-angel-liang",
       "icon": "🤍",
       "short": "Qin \"Angel\" Liang",

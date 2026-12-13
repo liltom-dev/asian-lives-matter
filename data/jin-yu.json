@@ -1,0 +1,143 @@
+{
+  "case": "jin-yu",
+  "last_reviewed": "2026-12-12",
+  "phases": [
+    {
+      "start": "2026-11-20",
+      "end": "2026-11-22",
+      "label": "Killing & arrest",
+      "label_zh": "遇害与逮捕",
+      "color": "#3a4044"
+    },
+    {
+      "start": "2026-11-23",
+      "end": "2026-12-08",
+      "label": "Community response",
+      "label_zh": "社区回应",
+      "color": "#5c6468"
+    },
+    {
+      "start": "2026-12-09",
+      "end": "2026-12-12",
+      "label": "Indictment",
+      "label_zh": "正式起诉",
+      "color": "#b8923a"
+    }
+  ],
+  "entries": [
+    {
+      "date": "2026-11-20",
+      "time": "afternoon",
+      "time_zh": "下午",
+      "category": "incident",
+      "title": "Jin Yu killed in her Chinatown apartment",
+      "title_zh": "余金花在华埠家中遇害",
+      "summary": "Prosecutors say a man entered Jin Yu's apartment building on Catherine Street in Manhattan's Chinatown at about 2:07 p.m. and attacked her inside her home. She was taken to the hospital and pronounced dead. Her 66-year-old roommate was also attacked when he came home and was hospitalized.",
+      "summary_zh": "检方称,一名男子于下午约2点07分进入余金花位于曼哈顿华埠凯瑟琳街(Catherine Street)的公寓楼,在她家中对她施暴。她被送医后宣告死亡。她66岁的室友回家时也遭到袭击,被送医治疗。",
+      "sources": [
+        {
+          "outlet": "Manhattan District Attorney",
+          "title": "D.A. Bragg announces upgraded charges in Chinatown murder-burglary",
+          "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/",
+          "language": "en"
+        },
+        {
+          "outlet": "Gothamist",
+          "title": "NYPD charges homeless man with murder after woman, 62, was killed at Chinatown apartment",
+          "url": "https://gothamist.com/news/nypd-charges-homeless-man-with-murder-after-woman-62-was-killed-at-her-chinatown-home",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "category": "legal",
+      "title": "Suspect charged with murder and held without bail",
+      "title_zh": "嫌疑人被控谋杀,不得保释",
+      "summary": "Police charged a 25-year-old homeless man. At his arraignment he faced charges including second-degree murder, attempted murder, sexually motivated burglary and sexual abuse, and a judge ordered him held without bail. The NYPD publicly identified the victim as Jin Yu, 62.",
+      "summary_zh": "警方起诉了一名25岁的无家可归男子。提审时,他面临二级谋杀、谋杀未遂、性动机入室盗窃和性侵等指控,法官裁定不得保释。纽约市警察局公布了死者身份:62岁的余金花(Jin Yu)。",
+      "sources": [
+        {
+          "outlet": "Yahoo News",
+          "title": "Chinatown murder suspect held without bail as 62-year-old victim identified",
+          "url": "https://www.yahoo.com/news/us/articles/chinatown-murder-suspect-held-without-223342900.html",
+          "language": "en"
+        },
+        {
+          "outlet": "Gothamist",
+          "title": "NYPD charges homeless man with murder after woman, 62, was killed at Chinatown apartment",
+          "url": "https://gothamist.com/news/nypd-charges-homeless-man-with-murder-after-woman-62-was-killed-at-her-chinatown-home",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "time": "9 a.m.",
+      "time_zh": "上午9点",
+      "category": "community",
+      "title": "About 200 people rally and lay flowers in Chinatown",
+      "title_zh": "约200人在华埠集会并献花",
+      "summary": "Residents joined City Council Members Christopher Marte and Phil Wong in a march to Yu's building on Catherine Street. They called for more police officers in the 5th Precinct and better street lighting. Neighbors remembered Yu, an immigrant from Fujian, as a member of a dance group at the Alfred E. Smith Houses plaza who loved badminton.",
+      "summary_zh": "居民与市议员马特(Christopher Marte)和黄敏儀(Phil Wong)一起游行至余金花所住的凯瑟琳街公寓楼,呼吁为第五分局增派警力、改善街道照明。邻居们回忆,来自福建的余金花常在史密斯公共住宅(Alfred E. Smith Houses)广场跳舞,也喜欢打羽毛球。",
+      "sources": [
+        {
+          "outlet": "Our Town NY",
+          "title": "Chinatown murder victim Jin Yu mourned, community demands safety",
+          "url": "https://www.ourtownny.com/news/chinatown-murder-victim-jin-yu-mourned-community-demands-safety-IB6452309",
+          "language": "en"
+        },
+        {
+          "outlet": "Gothamist",
+          "title": "Chinatown residents, leaders call for more policing after neighbor's killing",
+          "url": "https://gothamist.com/news/chinatown-residents-leaders-call-for-more-policing-after-neighbors-killing",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "category": "legal",
+      "title": "Charges upgraded to first-degree murder",
+      "title_zh": "指控升级为一级谋杀",
+      "summary": "Manhattan DA Alvin Bragg announced a grand jury indictment of 17 counts, including first-degree murder, attempted murder and sexually motivated burglary. Bragg said the attack caused significant fear in Chinatown and pledged to use every tool available to keep the community safe.",
+      "summary_zh": "曼哈顿地区检察官布拉格(Alvin Bragg)宣布,大陪审团以17项罪名正式起诉嫌疑人,包括一级谋杀、谋杀未遂和性动机入室盗窃。布拉格表示,这起袭击在华埠造成了极大恐慌,检方将用尽一切手段保障社区安全。",
+      "sources": [
+        {
+          "outlet": "Manhattan District Attorney",
+          "title": "D.A. Bragg announces upgraded charges in Chinatown murder-burglary",
+          "url": "https://manhattanda.org/d-a-bragg-announces-upgraded-charges-in-chinatown-murder-burglary/",
+          "language": "en"
+        },
+        {
+          "outlet": "Gothamist",
+          "title": "Charges against Chinatown killing suspect upgraded to first-degree murder",
+          "url": "https://gothamist.com/news/charges-against-chinatown-killing-suspect-upgraded-to-first-degree-murder",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "category": "community",
+      "title": "Family fundraiser draws wider attention",
+      "title_zh": "家属募捐引发更多关注",
+      "summary": "A GoFundMe organized by Yu's son, Zongzheng Liu, drew new attention after an $11,000 donation under the name \"Eileen Gu\" appeared at the top of its donor list. A donation of the same amount appeared on Shao Ling Huang's fundraiser. Gu had not confirmed the donations, and names on donor lists are self-entered.",
+      "summary_zh": "由余金花的儿子 Zongzheng Liu 发起的 GoFundMe 募捐受到更多关注:捐款名单首位出现一笔署名\"Eileen Gu\"的11,000美元捐款,黄邵玲的募捐页面上也出现了同样金额的捐款。谷爱凌本人尚未确认,捐款名单上的署名由捐款人自行填写。",
+      "sources": [
+        {
+          "outlet": "GSM Global News",
+          "title": "$11,000 donations under the name \"Eileen Gu\" appear on fundraisers for two slain Chinese American women",
+          "url": "https://gsmglobalnews.com/article/d20261211-gudonations1.html",
+          "language": "en"
+        },
+        {
+          "outlet": "香港01",
+          "title": "谷爱凌为2名纽约遇害华妇各捐款1.1万美元",
+          "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60421084/%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%BA2%E5%90%8D%E7%BA%BD%E7%BA%A6%E9%81%87%E5%AE%B3%E5%8D%8E%E5%A6%87%E5%90%84%E6%8D%90%E6%AC%BE1-1%E4%B8%87%E7%BE%8E%E5%85%83-%E6%AD%A4%E5%89%8D%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E6%8D%90%E9%80%BE11%E4%B8%87",
+          "language": "zh"
+        }
+      ]
+    }
+  ]
+}

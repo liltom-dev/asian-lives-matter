@@ -16,7 +16,7 @@ index.html                 Case page (index.html?case=<slug>)
 assets/                    CSS / JS / icons. Do not edit when adding news
 ```
 
-Current cases: `jie-cai-liang` (Jie Cai "Jacky" Liang · 梁杰财), `shao-ling-huang` (Shao Ling Huang · 黄邵玲), `qin-angel-liang` (Qin "Angel" Liang). See `data/cases.json` for the full list.
+Current cases: `jie-cai-liang` (Jie Cai "Jacky" Liang · 梁杰财), `shao-ling-huang` (Shao Ling Huang · 黄邵玲), `jin-yu` (Jin Hua Yu · 余金花), `qin-angel-liang` (Qin "Angel" Liang). See `data/cases.json` for the full list.
 
 ## Adding a news entry (the usual task)
 
