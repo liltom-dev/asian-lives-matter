@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-12",
+  "last_reviewed": "2026-12-13",
   "phases": [
     {
       "start": "2026-11-25",
@@ -25,7 +25,7 @@
     },
     {
       "start": "2026-12-13",
-      "end": "2026-12-14",
+      "end": "2026-12-18",
       "label": "Upcoming",
       "label_zh": "后续日程",
       "color": "#a8a49a"
@@ -441,15 +441,39 @@
     {
       "date": "2026-12-12",
       "category": "community",
-      "title": "Nationwide rallies with a 42-second moment of silence",
-      "title_zh": "全美多地集会并默哀42秒",
-      "summary": "Community groups across the country held rallies and a 42-second moment of silence, one second for each year of Liang's life.",
-      "summary_zh": "全美各地社区团体举行集会并默哀42秒,每一秒代表梁杰财生命中的一年。",
+      "title": "National Jacky Liang Day: more than 100 rallies across the US",
+      "title_zh": "全国梁杰财纪念日:全美100多场集会",
+      "summary": "United Chinese Americans, which coordinated the day, said more than 100 rallies took place in at least 84 cities across 45 states and Canada, many with a 42-second moment of silence, one second for each year of Liang's life. Several thousand people marched from the Massachusetts State House to Boston's Chinatown, where Mayor Michelle Wu spoke. In Manhattan, marchers chanted \"Justice for Jacky\" on the way to City Hall. Rallies were also held in Philadelphia, Chicago, Los Angeles and other cities, calling for accountability for the attackers and safety reforms for working and immigrant families.",
+      "summary_zh": "负责协调这一天活动的美国华人联合会(UCA)表示,全美45个州至少84个城市以及加拿大举行了100多场集会,许多集会默哀42秒,每一秒代表梁杰财生命中的一年。数千人从马萨诸塞州议会大厦游行至波士顿唐人街,市长吴弭(Michelle Wu)到场讲话。在曼哈顿,游行者一路高喊\"为杰财讨公道\"(Justice for Jacky)走向市政厅。费城、芝加哥、洛杉矶等城市也举行了集会,呼吁追究袭击者的责任,并为劳工家庭和移民家庭推动公共安全改革。",
       "sources": [
         {
           "outlet": "NPR",
           "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
           "url": "https://npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera (AFP, AP)",
+          "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+          "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+          "language": "en"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
+          "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "language": "en"
+        },
+        {
+          "outlet": "Fox News (live updates)",
+          "title": "America honors Jacky Liang by holding more than 90 rallies around US",
+          "url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26",
+          "language": "en"
+        },
+        {
+          "outlet": "ABC7 Chicago",
+          "title": "Events in Chinatown, the Loop honor NYC subway attack victim Jacky Liang",
+          "url": "https://abc7chicago.com/post/jacky-liang-protest-today-saturday-downtown-chicago-chinatown-rally-events-honor-new-york-city-subway-attack-victim/20152404/",
           "language": "en"
         }
       ]
@@ -467,6 +491,12 @@
           "outlet": "The Independent via Yahoo",
           "title": "New York chef who moved from China to support family",
           "url": "https://sg.news.yahoo.com/york-chef-moved-china-support-113736807.html",
+          "language": "en"
+        },
+        {
+          "outlet": "Al Jazeera (AFP, AP)",
+          "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+          "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
           "language": "en"
         }
       ]
@@ -503,6 +533,79 @@
           "outlet": "Luma (organizers' event page)",
           "title": "12/12 — National Jacky Liang Day: San Francisco – Silicon Valley",
           "url": "https://luma.com/Liang1212SV",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "category": "family",
+      "title": "Liang's family arrives in the US; funeral set for Dec 18 in Brooklyn",
+      "title_zh": "梁杰财家人抵达美国,葬礼定于12月18日在布鲁克林举行",
+      "summary": "Liang's relatives from China, including his 11-year-old son and his mother, arrived in the US on Saturday after President Trump granted them emergency travel visas. In a social media post, Trump said they had arrived and thanked Chinese President Xi Jinping. Al Jazeera reported that the funeral is set for Friday, Dec 18, in Brooklyn.",
+      "summary_zh": "梁杰财在中国的亲属,包括他11岁的儿子和母亲,在特朗普总统为其批准紧急旅行签证后,于周六抵达美国。特朗普在社交媒体上发文称他们已抵达,并感谢中国国家主席习近平。据半岛电视台报道,葬礼定于12月18日(周五)在布鲁克林举行。",
+      "sources": [
+        {
+          "outlet": "Al Jazeera (AFP, AP)",
+          "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+          "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+          "language": "en"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
+          "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "category": "community",
+      "title": "Family fundraiser passes $12 million",
+      "title_zh": "家属募捐突破1200万美元",
+      "summary": "The GoFundMe organized by Liang's cousin Jimmy Wu passed $12 million with nearly 160,000 donations by Saturday. GoFundMe said it is the platform's largest campaign of 2026 and told The Washington Post it is among its 10 largest ever. CBS News reported that Eileen Gu, Jackson Wang and Justin Sun each gave more than $100,000. Some reports that day gave a lower total of more than $11 million.",
+      "summary_zh": "由梁杰财表弟吴吉明(Jimmy Wu)发起的GoFundMe募捐到周六已超过1200万美元,捐款近16万笔。GoFundMe称这是平台2026年规模最大的募捐,并告诉《华盛顿邮报》这是平台有史以来十大募捐之一。据CBS新闻报道,谷爱凌、王嘉尔和孙宇晨各捐款超过10万美元。当天也有报道给出的总额较低,为超过1100万美元。",
+      "sources": [
+        {
+          "outlet": "Al Jazeera (AFP, AP)",
+          "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+          "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+          "language": "en"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
+          "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "language": "en"
+        },
+        {
+          "outlet": "Fox News (live updates)",
+          "title": "America honors Jacky Liang by holding more than 90 rallies around US",
+          "url": "https://www.foxnews.com/live-news/national-jacky-liang-day-new-york-subway-beating-12-12-26",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "category": "family",
+      "upcoming": true,
+      "title": "Funeral in Brooklyn",
+      "title_zh": "布鲁克林葬礼",
+      "summary": "Liang's funeral is scheduled for Friday, Dec 18, in Brooklyn, with his family attending. Update this entry once it has taken place.",
+      "summary_zh": "梁杰财的葬礼定于12月18日(周五)在布鲁克林举行,家人将出席。葬礼举行后请更新此条目。",
+      "sources": [
+        {
+          "outlet": "Al Jazeera (AFP, AP)",
+          "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
+          "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+          "language": "en"
+        },
+        {
+          "outlet": "CBS News",
+          "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
+          "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
           "language": "en"
         }
       ]
