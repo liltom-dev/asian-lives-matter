@@ -298,7 +298,7 @@
     if (!els.hero || !caseInfo) return;
     const meta = (zh() && caseInfo.meta_zh ? caseInfo.meta_zh : caseInfo.meta || []).map(esc).join('<span class="dot"></span>');
     const title = zh()
-      ? `<span class="zh-name">${esc(caseInfo.name_zh || caseInfo.name)}</span>${caseInfo.name_zh && caseInfo.short && caseInfo.short !== caseInfo.name_zh ? ` <span style="color:var(--muted);font-weight:600">${esc(caseInfo.short)}</span>` : ""}`
+      ? `<span class="zh-name">${esc(caseInfo.name_zh || caseInfo.name)}</span>${caseInfo.name_zh && caseInfo.short && !caseInfo.name_zh.includes(caseInfo.short) ? ` <span style="color:var(--muted);font-weight:600">${esc(caseInfo.short)}</span>` : ""}`
       : esc(caseInfo.name);
     els.hero.innerHTML = `
       <div class="hero-main">
