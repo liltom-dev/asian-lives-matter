@@ -77,10 +77,6 @@ scripts/validate.mjs        数据检查(每个 pull request 都会运行)
 AGENTS.md                   给贡献和审查 agent 的说明
 ```
 
-## 部署
-
-网站地址:**https://asianlivesmatter.news**(由 GitHub Pages 托管,无需构建)。自定义域名由 `CNAME` 文件设置。如需部署自己的副本:进入 **Settings → Pages → Deploy from a branch**,选择 `main` 和 `/ (root)`。
-
 ## 许可
 
 代码:MIT。时间线摘要:CC BY 4.0。所链接的文章版权归原出版方所有。
