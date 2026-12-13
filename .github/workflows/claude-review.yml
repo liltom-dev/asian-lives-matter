@@ -30,6 +30,7 @@ jobs:
           fetch-depth: 1
 
       - uses: anthropics/claude-code-action@v1
+        id: claude
         with:
           # Set ONE of these repository secrets; the other can stay unset.
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -57,3 +58,11 @@ jobs:
             recommendation and fixes in Chinese. Never approve or merge.
           claude_args: |
             --allowedTools "mcp__github_inline_comment__create_inline_comment,Bash(gh pr comment:*),Bash(gh pr diff:*),Bash(gh pr view:*),Bash(node scripts/validate.mjs),WebFetch,WebSearch"
+
+      # Prints only the final error message (no tool output) if the review fails,
+      # e.g. an expired token. Full output stays hidden because this repo is public.
+      - name: Show error from Claude
+        if: failure()
+        run: |
+          f="$RUNNER_TEMP/claude-execution-output.json"
+          [ -f "$f" ] && jq -r '[.[] | select(.type == "result")] | last | .result // empty' "$f" | head -c 500 || true
