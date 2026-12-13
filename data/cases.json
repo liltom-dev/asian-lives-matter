@@ -75,7 +75,31 @@
       "lede": "Shao Ling Huang came from Guangxi, China, and worked in New York to support her 12-year-old son and elderly mother. On November 6, 2026, she was killed while working alone at a massage parlor in Flushing, Queens. A suspect was arrested three days later and has been indicted on murder and other charges. This timeline gathers the reporting on the case.",
       "lede_zh": "黄邵玲来自中国广西,在纽约工作,供养12岁的儿子和年迈的母亲。2026年11月6日,她独自在皇后区法拉盛一家按摩店工作时遇害。嫌疑人三天后被捕,已被以谋杀等罪名正式起诉。本页汇集了有关此案的报道。",
       "status": "Ongoing — court proceedings",
-      "status_zh": "进行中 — 司法程序"
+      "status_zh": "进行中 — 司法程序",
+      "fundraiser": {
+        "url": "https://www.gofundme.com/f/in-memory-of-shaoling-huang",
+        "platform": "GoFundMe",
+        "title": "Support Shao Ling Huang's son and family",
+        "title_zh": "支持黄邵玲的儿子和家人",
+        "byline": "Organized by Red Canary Song, a Flushing-based advocacy group",
+        "byline_zh": "由法拉盛倡导团体红莺歌(Red Canary Song)发起",
+        "note": "Funds support the daily care, education and future of her 12-year-old son and her family.",
+        "note_zh": "善款用于她12岁儿子的日常照顾、教育和未来生活,以及家人的生计。",
+        "confirmed_by": [
+          {
+            "outlet": "Documented NY",
+            "url": "https://documentedny.com/2026/12/10/shaoling-huang-massage-worker-killed/"
+          },
+          {
+            "outlet": "Dimsum Daily",
+            "url": "https://www.dimsumdaily.hk/chinese-massage-worker-stabbed-77-times-to-death-in-flushing-new-york-parolee-indicted-on-11-felony-charges/"
+          },
+          {
+            "outlet": "The Standard (HK)",
+            "url": "https://www.thestandard.com.hk/world/article/350917/Slain-Chinese-massage-worker-in-New-York-mourned-as-devoted-mother"
+          }
+        ]
+      }
     },
     {
       "slug": "jin-yu",
@@ -99,7 +123,27 @@
       "lede": "Jin Hua Yu was a 62-year-old immigrant from Fujian, China, who lived in Manhattan's Chinatown, danced with neighbors at the Alfred E. Smith Houses plaza and loved badminton. On November 20, 2026, she was killed inside her apartment on Catherine Street. A suspect was arrested and has been indicted on first-degree murder and other charges. This timeline gathers the reporting on the case.",
       "lede_zh": "余金花来自中国福建,62岁,住在曼哈顿华埠,常和邻居在史密斯公共住宅广场跳舞,也喜欢打羽毛球。2026年11月20日,她在凯瑟琳街的家中遇害。嫌疑人已被捕,并被以一级谋杀等罪名正式起诉。本页汇集了有关此案的报道。",
       "status": "Ongoing — court proceedings",
-      "status_zh": "进行中 — 司法程序"
+      "status_zh": "进行中 — 司法程序",
+      "fundraiser": {
+        "url": "https://www.gofundme.com/f/justice-for-my-mother-pxe2t",
+        "platform": "GoFundMe",
+        "title": "Support Jin Hua Yu's family",
+        "title_zh": "支持余金花的家人",
+        "byline": "Organized by her son, Zongzheng Liu",
+        "byline_zh": "由她的儿子 Zongzheng Liu 发起",
+        "note": "Funds support legal fees, a memorial and housing stability for her family, including her husband.",
+        "note_zh": "善款用于法律费用、悼念事宜,以及包括她丈夫在内的家人的住房和生活。",
+        "confirmed_by": [
+          {
+            "outlet": "Yahoo News / NY Daily News",
+            "url": "https://www.yahoo.com/news/us/articles/chinatown-woman-62-killed-her-191300228.html"
+          },
+          {
+            "outlet": "GSM Global News",
+            "url": "https://gsmglobalnews.com/article/d20261211-gudonations1.html"
+          }
+        ]
+      }
     },
     {
       "slug": "qin-angel-liang",
