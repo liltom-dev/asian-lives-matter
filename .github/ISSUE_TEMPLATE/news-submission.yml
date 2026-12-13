@@ -9,6 +9,9 @@ body:
       label: Which case? / 哪个案件?
       options:
         - Jie Cai "Jacky" Liang 梁杰财
+        - Shao Ling Huang 黄邵玲
+        - Jin Hua Yu 余金花
+        - Qin "Angel" Liang
         - Other / new case (describe below) / 其他或新案件(请在下方说明)
     validations:
       required: true
