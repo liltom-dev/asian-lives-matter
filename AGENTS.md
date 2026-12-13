@@ -16,7 +16,7 @@ index.html                 Case page (index.html?case=<slug>)
 assets/                    CSS / JS / icons. Do not edit when adding news
 ```
 
-Current cases: `jie-cai-liang` (Jie Cai "Jacky" Liang · 梁杰财).
+Current cases: `jie-cai-liang` (Jie Cai "Jacky" Liang · 梁杰财), `shao-ling-huang` (Shao Ling Huang · 黄邵玲), `qin-angel-liang` (Qin "Angel" Liang). See `data/cases.json` for the full list.
 
 ## Adding a news entry (the usual task)
 
@@ -93,6 +93,7 @@ Review every pull request against this file and report findings as a PR review. 
    published reporting or an official statement, and every claim in `summary` / `summary_zh` appears in a source.
 3. **Date** is the date the event happened, not the publish date.
 4. **No copied prose** (long verbatim passages from the article).
+   Suspects are referred to by age and role, not by name, in every case.
 5. **No minors' names**, private addresses, or graphic-footage links anywhere in the diff.
 6. **Neutral wording**: allegations framed as allegations; no opinion or advocacy.
 7. **Chinese text** is a faithful translation of the English, with no added or missing facts.

@@ -50,6 +50,58 @@
         "byline": "Official family fundraiser, organized by his cousin Jimmy Wu",
         "byline_zh": "家属官方募捐,由表弟 Jimmy Wu 发起"
       }
+    },
+    {
+      "slug": "shao-ling-huang",
+      "icon": "🕯️",
+      "short": "Shao Ling Huang",
+      "short_zh": "黄邵玲",
+      "name": "Shao Ling Huang",
+      "name_zh": "黄邵玲",
+      "headline_sub": "news timeline",
+      "headline_sub_zh": "新闻时间线",
+      "meta": [
+        "Massage worker",
+        "Age 39",
+        "Killed November 6, 2026",
+        "Flushing, Queens"
+      ],
+      "meta_zh": [
+        "按摩店员工",
+        "39岁",
+        "2026年11月6日遇害",
+        "皇后区法拉盛"
+      ],
+      "lede": "Shao Ling Huang came from Guangxi, China, and worked in New York to support her 12-year-old son and elderly mother. On November 6, 2026, she was killed while working alone at a massage parlor in Flushing, Queens. A suspect was arrested three days later and has been indicted on murder and other charges. This timeline gathers the reporting on the case.",
+      "lede_zh": "黄邵玲来自中国广西,在纽约工作,供养12岁的儿子和年迈的母亲。2026年11月6日,她独自在皇后区法拉盛一家按摩店工作时遇害。嫌疑人三天后被捕,已被以谋杀等罪名正式起诉。本页汇集了有关此案的报道。",
+      "status": "Ongoing — court proceedings",
+      "status_zh": "进行中 — 司法程序"
+    },
+    {
+      "slug": "qin-angel-liang",
+      "icon": "🤍",
+      "short": "Qin \"Angel\" Liang",
+      "short_zh": "Qin \"Angel\" Liang",
+      "name": "Qin \"Angel\" Liang",
+      "name_zh": "Qin \"Angel\" Liang",
+      "headline_sub": "news timeline",
+      "headline_sub_zh": "新闻时间线",
+      "meta": [
+        "Nail salon owner",
+        "Age 43",
+        "Attacked December 5, 2026",
+        "Lower East Side, Manhattan"
+      ],
+      "meta_zh": [
+        "美甲店店主",
+        "43岁",
+        "2026年12月5日遇袭",
+        "曼哈顿下东城"
+      ],
+      "lede": "Qin \"Angel\" Liang owns a nail salon on the Lower East Side. On December 5, 2026, the morning New Yorkers marched for Jacky Liang, she was beaten in her salon by a woman who allegedly shouted anti-Chinese slurs. The NYPD has classified the attack as a hate crime. She survived and has returned to work.",
+      "lede_zh": "Qin \"Angel\" Liang 在曼哈顿下东城经营一家美甲店。2026年12月5日,也就是纽约民众为梁杰财游行的那天上午,一名女子据称在店内用反华言论辱骂她并将她殴打。纽约市警察局已将此案认定为仇恨犯罪。她幸存下来,并已回到店里工作。",
+      "status": "Ongoing — hate crime case",
+      "status_zh": "进行中 — 仇恨犯罪案件"
     }
   ]
 }
