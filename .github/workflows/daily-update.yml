@@ -55,7 +55,9 @@ jobs:
             PART 1 — Update existing cases
             1. Read data/cases.json and every data/<slug>.json.
             2. For each case, search the news for developments since the latest entry date
-               (look back at least 3 days). Open each article before using it.
+               (look back at least 3 days). Run at least three different searches per case,
+               including one in Chinese (e.g. the Chinese name plus 最新). Open each article
+               before using it.
             3. Add new entries for real developments. Skip anything already covered; add a second
                source to an existing entry instead of duplicating it.
             4. For entries with "upcoming": true whose date is today or earlier, find what
@@ -79,8 +81,13 @@ jobs:
                - Never push to main. Never merge or approve anything.
 
             PART 2 — Look for possible new cases (report only)
-            1. Search news from the last 48 hours for violent attacks or killings in the US where
-               the victim is Asian or Asian American, whatever the motive.
+            1. Search news published in the last 72 hours for violent attacks or killings in the
+               US where the victim is Asian or Asian American, whatever the motive. Include
+               incidents that happened earlier but were first reported in that window. Run at
+               least six different searches, for example: "Asian American attacked", "anti-Asian
+               hate crime", "Chinese woman killed", "Asian man assaulted subway", city-specific
+               searches (New York, San Francisco, Los Angeles, Boston, Seattle), and Chinese
+               searches such as 华人 遇袭 and 亚裔 遇害.
             2. Skip incidents already on the site (data/cases.json) and incidents already listed
                in any issue labeled case-candidate
                (`gh issue list --label case-candidate --state all --limit 50 --json title,body`).
