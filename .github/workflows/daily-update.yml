@@ -101,6 +101,15 @@ jobs:
             --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(git switch:*),Bash(git checkout:*),Bash(git fetch:*),Bash(git pull:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(gh pr list:*),Bash(gh pr view:*),Bash(gh pr create:*),Bash(gh pr comment:*),Bash(gh issue list:*),Bash(gh issue view:*),Bash(gh issue create:*)"
             --disallowedTools "Bash(git push origin main:*),Bash(git push origin HEAD:main:*),Bash(gh pr merge:*),Bash(gh pr review:*)"
 
+      # Shows Claude's final summary (not its tool output) on the run page.
+      - name: Summary
+        if: always()
+        run: |
+          f="$RUNNER_TEMP/claude-execution-output.json"
+          if [ -f "$f" ]; then
+            { echo "## Daily news update"; echo; jq -r '[.[] | select(.type == "result")] | last | .result // "No summary"' "$f" | head -c 4000; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Show error from Claude
         if: failure()
         run: |
