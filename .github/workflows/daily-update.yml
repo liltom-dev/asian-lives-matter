@@ -1,0 +1,108 @@
+name: Daily news update
+
+# Every morning Claude checks the news for every case on the site.
+# - Updates for existing cases go into one pull request (label: daily-update).
+#   The Claude review workflow checks it; a maintainer merges it. Nothing is merged automatically.
+# - Possible new cases are only reported in an issue (label: case-candidate). They are never added
+#   automatically; a maintainer decides, then can comment "@claude add candidate N" on the issue.
+# - If there is no news, nothing is opened.
+
+on:
+  schedule:
+    - cron: "7 15 * * *" # 7:07 a.m. Pacific in winter (8:07 a.m. during daylight time)
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+
+concurrency:
+  group: daily-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Today's date (Pacific)
+        id: today
+        run: echo "date=$(TZ=America/Los_Angeles date +%F)" >> "$GITHUB_OUTPUT"
+
+      - uses: anthropics/claude-code-action@v1
+        id: claude
+        with:
+          # Set ONE of these repository secrets; the other can stay unset.
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            TODAY: ${{ steps.today.outputs.date }} (America/Los_Angeles)
+
+            You maintain the news timelines on this site. Read AGENTS.md first and follow its
+            editorial rules exactly: every fact needs a published news report or official
+            statement; your own words; neutral tone; allegations stay allegations; differing
+            figures are noted; never name or picture minors who are suspects, even if outlets do;
+            no private addresses; no links to graphic footage; English plus a faithful Chinese
+            translation. X/social posts are leads only, never sources, unless they are an official
+            account's own statement.
+
+            PART 1 — Update existing cases
+            1. Read data/cases.json and every data/<slug>.json.
+            2. For each case, search the news for developments since the latest entry date
+               (look back at least 3 days). Open each article before using it.
+            3. Add new entries for real developments. Skip anything already covered; add a second
+               source to an existing entry instead of duplicating it.
+            4. For entries with "upcoming": true whose date is today or earlier, find what
+               happened. If reporting exists, remove "upcoming" and rewrite the entry as a past
+               event. If not, leave it.
+            5. Add newly announced scheduled events (court dates, funerals) as "upcoming" entries
+               only if they are within the next 21 days; mention later dates in the text instead.
+            6. Keep phases sensible (the last phase may be extended to cover new dates), set
+               "last_reviewed" to TODAY in every file you change, and run
+               `node scripts/validate.mjs` until it passes.
+            7. Only change files under data/. Never change data/cases.json except to fix a field
+               a source shows is wrong. Never add a new case and never touch fundraiser links.
+            8. If you changed anything:
+               - Check for an open PR with the label daily-update
+                 (`gh pr list --label daily-update --state open`). If one exists, check out its
+                 branch, add your changes on top, push, and comment on it with what changed.
+               - Otherwise create a branch named daily/TODAY, commit, push, and open a PR against
+                 main with `gh pr create --label daily-update`. Title: "Daily update TODAY".
+                 Body: one bullet per new or changed entry with its sources, a note on anything
+                 uncertain, and a short Chinese summary at the end.
+               - Never push to main. Never merge or approve anything.
+
+            PART 2 — Look for possible new cases (report only)
+            1. Search news from the last 48 hours for violent attacks or killings in the US where
+               the victim is Asian or Asian American, whatever the motive.
+            2. Skip incidents already on the site (data/cases.json) and incidents already listed
+               in any issue labeled case-candidate
+               (`gh issue list --label case-candidate --state all --limit 50 --json title,body`).
+            3. Keep only incidents reported by at least one established news outlet.
+            4. If any remain, open ONE issue with `gh issue create --label case-candidate`, titled
+               "New case candidates TODAY". Number each candidate and give: what happened (2–3
+               sentences, own words), where and when, the victim's age and occupation if
+               reported, arrest/charge status, whether bias or a hate crime is alleged or
+               charged, links to sources, and anything a maintainer should weigh before adding it
+               (conflicting accounts, unclear heritage, minors involved). Do not name minors who
+               are suspects. Add a short Chinese summary at the end. End with:
+               "To add one, comment `@claude add candidate N` on this issue."
+            5. If nothing new, do not open an issue.
+
+            Finish with a short plain summary of what you opened, or "No news today".
+          claude_args: |
+            --max-turns 120
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(node scripts/validate.mjs),Bash(git status:*),Bash(git diff:*),Bash(git log:*),Bash(git switch:*),Bash(git checkout:*),Bash(git fetch:*),Bash(git pull:*),Bash(git add:*),Bash(git commit:*),Bash(git push:*),Bash(gh pr list:*),Bash(gh pr view:*),Bash(gh pr create:*),Bash(gh pr comment:*),Bash(gh issue list:*),Bash(gh issue view:*),Bash(gh issue create:*)"
+            --disallowedTools "Bash(git push origin main:*),Bash(git push origin HEAD:main:*),Bash(gh pr merge:*),Bash(gh pr review:*)"
+
+      - name: Show error from Claude
+        if: failure()
+        run: |
+          f="$RUNNER_TEMP/claude-execution-output.json"
+          [ -f "$f" ] && jq -r '[.[] | select(.type == "result")] | last | .result // empty' "$f" | head -c 500 || true
