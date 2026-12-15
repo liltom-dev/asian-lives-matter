@@ -494,7 +494,7 @@
         },
         {
           "outlet": "Gothamist",
-          "title": "Brooklyn judge rules 17-year-old charged in Liang killing will stay in adult court",
+          "title": "17-year-old to face adult charges in Liang killing, as all defendants remain in custody",
           "url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court",
           "language": "en"
         },
@@ -608,7 +608,7 @@
       "summary_zh": "梁杰财的葬礼定于12月18日(周五)在布鲁克林举行;特朗普表示家人将出席。",
       "sources": [
         {
-          "outlet": "Yahoo News",
+          "outlet": "REVOLT via Yahoo News",
           "title": "17-year-old accused of killing Jacky Liang to be tried as an adult, DA condemns “horrific violence against a hard-working man”",
           "url": "https://www.yahoo.com/news/us/articles/17-old-accused-killing-jacky-203103532.html",
           "language": "en"
@@ -647,9 +647,9 @@
       "date": "2026-12-13",
       "category": "government",
       "title": "Mayor Mamdani: no evidence so far that the attack was a hate crime",
-      "title_zh": "市长Mamdani:目前没有证据显示袭击属仇恨犯罪",
+      "title_zh": "市长马姆达尼:目前没有证据显示袭击属仇恨犯罪",
       "summary": "On NBC's Meet the Press, New York City Mayor Zohran Mamdani said there has not been evidence of specific hate animus in the attack itself, while saying the killing has started a long overdue conversation about violence and harassment against Asian Americans. No hate-crime charges have been filed. He also thanked President Trump for helping bring Liang's family to the US.",
-      "summary_zh": "纽约市长Zohran Mamdani在NBC《Meet the Press》节目中表示,目前没有证据显示这次袭击本身带有特定的仇恨动机,同时称这起命案引发了一场关于针对亚裔暴力和骚扰的、早该进行的讨论。目前没有提出仇恨犯罪指控。他还感谢特朗普总统帮助梁杰财的家人来美。",
+      "summary_zh": "纽约市长马姆达尼(Zohran Mamdani)在NBC《Meet the Press》节目中表示,目前没有证据显示这次袭击本身带有特定的仇恨动机,同时称这起命案引发了一场关于针对亚裔暴力和骚扰的、早该进行的讨论。目前没有提出仇恨犯罪指控。他还感谢特朗普总统帮助梁杰财的家人来美。",
       "sources": [
         {
           "outlet": "NBC News",
@@ -661,6 +661,12 @@
           "outlet": "Reuters via Yahoo News",
           "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
           "url": "https://www.yahoo.com/news/articles/liang-killing-spurs-talk-anti-183248784.html",
+          "language": "en"
+        },
+        {
+          "outlet": "The National News Desk via KOMO",
+          "title": "Mamdani says no evidence subway attack on Chinese chef was a hate crime",
+          "url": "https://komonews.com/news/nation-world/mamdani-says-no-evidence-subway-attack-on-chinese-chef-was-hate-crime-jacky-liang",
           "language": "en"
         }
       ]
