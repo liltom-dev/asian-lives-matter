@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-13",
+  "last_reviewed": "2026-12-14",
   "phases": [
     {
       "start": "2026-11-25",
@@ -18,13 +18,13 @@
     },
     {
       "start": "2026-12-07",
-      "end": "2026-12-12",
+      "end": "2026-12-14",
       "label": "Courts & nationwide rallies",
       "label_zh": "庭审与全国集会",
       "color": "#b8923a"
     },
     {
-      "start": "2026-12-13",
+      "start": "2026-12-15",
       "end": "2026-12-18",
       "label": "Upcoming",
       "label_zh": "后续日程",
@@ -481,22 +481,33 @@
     {
       "date": "2026-12-14",
       "category": "legal",
-      "upcoming": true,
-      "title": "17-year-old due in Brooklyn Supreme Court",
-      "title_zh": "17岁嫌疑人将在布鲁克林最高法院出庭",
-      "summary": "The 17-year-old, indicted on a murder charge, is expected to be arraigned in adult court on Monday.",
-      "summary_zh": "已被大陪审团以谋杀罪起诉的这名17岁嫌疑人,预计将于周一在成人法院接受提审。",
+      "title": "17-year-old pleads not guilty; judge keeps the case in adult court",
+      "title_zh": "17岁嫌疑人不认罪,法官裁定案件留在成人法院审理",
+      "summary": "The 17-year-old was arraigned in Brooklyn Supreme Court on an indictment charging two counts of second-degree murder, first-degree manslaughter, attempted murder, assault and theft of services, and pleaded not guilty. Justice Craig Walker ruled that he will be prosecuted as an adult; the two younger suspects remain in Family Court. Prosecutors showed video of the platform beating, and DA Eric Gonzalez said the 17-year-old was the first to chase Liang off the train. He is held without bail, and his next court date is Feb 8, 2027. Supporters rallied outside the courthouse.",
+      "summary_zh": "这名17岁嫌疑人在布鲁克林最高法院就起诉书接受提审,罪名包括两项二级谋杀、一级过失杀人、谋杀未遂、伤害和逃票,他作无罪答辩。法官Craig Walker裁定他将按成年人受审;另外两名较年幼的嫌疑人仍由家事法庭处理。检方播放了站台殴打的录像,地检官Eric Gonzalez称这名17岁少年最先追着梁杰财下车。他被拘押不得保释,下次出庭日期为2027年2月8日。支持者在法院外集会。",
       "sources": [
         {
-          "outlet": "The Independent via Yahoo",
-          "title": "New York chef who moved from China to support family",
-          "url": "https://sg.news.yahoo.com/york-chef-moved-china-support-113736807.html",
+          "outlet": "Brooklyn District Attorney's Office",
+          "title": "Brooklyn Teenager to be Prosecuted as an Adult for Murder and Other Charges in Fatal Beating of Subway Passenger",
+          "url": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
           "language": "en"
         },
         {
-          "outlet": "Al Jazeera (AFP, AP)",
-          "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
-          "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+          "outlet": "Gothamist",
+          "title": "17-year-old to face adult charges in Liang killing, as all defendants remain in custody",
+          "url": "https://gothamist.com/news/brooklyn-judge-rules-17-year-old-charged-in-liang-killing-will-stay-in-adult-court",
+          "language": "en"
+        },
+        {
+          "outlet": "NBC News",
+          "title": "17-year-old will be tried as an adult in Liang 'Jacky' Jie Cai's killing, judge rules as tears flow in court",
+          "url": "https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099",
+          "language": "en"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
+          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
           "language": "en"
         }
       ]
@@ -593,9 +604,15 @@
       "upcoming": true,
       "title": "Funeral in Brooklyn",
       "title_zh": "布鲁克林葬礼",
-      "summary": "Liang's funeral is scheduled for Friday in Brooklyn, according to Al Jazeera; President Trump said the family would attend.",
-      "summary_zh": "据半岛电视台报道,梁杰财的葬礼定于周五在布鲁克林举行;特朗普表示家人将出席。",
+      "summary": "Liang's funeral is scheduled for Friday, Dec 18, in Brooklyn; President Trump said the family would attend.",
+      "summary_zh": "梁杰财的葬礼定于12月18日(周五)在布鲁克林举行;特朗普表示家人将出席。",
       "sources": [
+        {
+          "outlet": "REVOLT via Yahoo News",
+          "title": "17-year-old accused of killing Jacky Liang to be tried as an adult, DA condemns “horrific violence against a hard-working man”",
+          "url": "https://www.yahoo.com/news/us/articles/17-old-accused-killing-jacky-203103532.html",
+          "language": "en"
+        },
         {
           "outlet": "Al Jazeera (AFP, AP)",
           "title": "Thousands rally across US in honor of slain Chinese immigrant Jacky Liang",
@@ -606,6 +623,67 @@
           "outlet": "CBS News",
           "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
           "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "category": "legal",
+      "title": "Family Court delays the 15-year-old's fact-finding hearing",
+      "title_zh": "家事法庭推迟15岁少女的事实认定听证",
+      "summary": "A Brooklyn Family Court judge postponed the 15-year-old girl's fact-finding hearing by at least a week after city attorneys said they needed more time to gather evidence and prepare new witnesses, and adjourned proceedings for both younger suspects until Monday.",
+      "summary_zh": "布鲁克林家事法庭法官在市府律师表示需要更多时间收集证据、准备新证人后,将15岁少女的事实认定听证推迟至少一周,并将两名较年幼嫌疑人的程序延至下周一。",
+      "sources": [
+        {
+          "outlet": "Los Angeles Magazine",
+          "title": "Jacky Liang Homicide: Judge Grants Delay as New Witnesses and Evidence Emerge",
+          "url": "https://lamag.com/crimeinla/jacky-liang-homicide-judge-grants-delay-as-new-witnesses-and-evidence-emerge/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "category": "government",
+      "title": "Mayor Mamdani: no evidence so far that the attack was a hate crime",
+      "title_zh": "市长马姆达尼:目前没有证据显示袭击属仇恨犯罪",
+      "summary": "On NBC's Meet the Press, New York City Mayor Zohran Mamdani said there has not been evidence of specific hate animus in the attack itself, while saying the killing has started a long overdue conversation about violence and harassment against Asian Americans. No hate-crime charges have been filed. He also thanked President Trump for helping bring Liang's family to the US.",
+      "summary_zh": "纽约市长马姆达尼(Zohran Mamdani)在NBC《Meet the Press》节目中表示,目前没有证据显示这次袭击本身带有特定的仇恨动机,同时称这起命案引发了一场关于针对亚裔暴力和骚扰的、早该进行的讨论。目前没有提出仇恨犯罪指控。他还感谢特朗普总统帮助梁杰财的家人来美。",
+      "sources": [
+        {
+          "outlet": "NBC News",
+          "title": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
+          "url": "https://www.nbcnews.com/politics/politics-news/nyc-mayor-zohran-mamdani-no-evidence-subway-attack-hate-crime-liang-rcna614241",
+          "language": "en"
+        },
+        {
+          "outlet": "Reuters via Yahoo News",
+          "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
+          "url": "https://www.yahoo.com/news/articles/liang-killing-spurs-talk-anti-183248784.html",
+          "language": "en"
+        },
+        {
+          "outlet": "The National News Desk via KOMO",
+          "title": "Mamdani says no evidence subway attack on Chinese chef was a hate crime",
+          "url": "https://komonews.com/news/nation-world/mamdani-says-no-evidence-subway-attack-on-chinese-chef-was-hate-crime-jacky-liang",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "category": "legal",
+      "upcoming": true,
+      "title": "Two younger suspects due back in Family Court",
+      "title_zh": "两名较年幼嫌疑人将再次在家事法庭出庭",
+      "summary": "The 15-year-old girl and the 13-year-old boy were ordered to return to Brooklyn Family Court on Thursday.",
+      "summary_zh": "15岁少女和13岁男孩被要求于周四再次到布鲁克林家事法庭出庭。",
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
+          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
           "language": "en"
         }
       ]
