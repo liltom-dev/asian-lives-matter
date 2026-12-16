@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-14",
+  "last_reviewed": "2026-12-15",
   "phases": [
     {
       "start": "2026-11-25",
@@ -630,11 +630,17 @@
     {
       "date": "2026-12-11",
       "category": "legal",
-      "title": "Family Court delays the 15-year-old's fact-finding hearing",
-      "title_zh": "家事法庭推迟15岁少女的事实认定听证",
-      "summary": "A Brooklyn Family Court judge postponed the 15-year-old girl's fact-finding hearing by at least a week after city attorneys said they needed more time to gather evidence and prepare new witnesses, and adjourned proceedings for both younger suspects until Monday.",
-      "summary_zh": "布鲁克林家事法庭法官在市府律师表示需要更多时间收集证据、准备新证人后,将15岁少女的事实认定听证推迟至少一周,并将两名较年幼嫌疑人的程序延至下周一。",
+      "title": "Family Court: 15-year-old did not commit a crime that led to Liang's death; hearing delayed",
+      "title_zh": "家事法庭:15岁少女未犯下导致梁杰财死亡的罪行;听证延期",
+      "summary": "A Brooklyn Family Court judge found that the 15-year-old girl did not commit a crime that led to Liang's death, rejecting the city's argument that she set the fatal confrontation in motion; she still faces misdemeanor charges. The judge postponed her fact-finding hearing by at least a week after city attorneys asked for more time to gather evidence and prepare witnesses, and put off a decision on her release until Monday. She remains in custody.",
+      "summary_zh": "布鲁克林家事法庭法官认定,这名15岁少女没有犯下导致梁杰财死亡的罪行,驳回了市府关于她引发致命冲突的说法;她仍面临轻罪指控。在市府律师要求更多时间收集证据、准备证人后,法官将她的事实认定听证推迟至少一周,并把是否释放她的决定推迟到下周一。她仍被羁押。",
       "sources": [
+        {
+          "outlet": "ABC7 New York",
+          "title": "Judge rejects claim that 15-year-old girl set Jacky Liang killing in motion",
+          "url": "https://abc7ny.com/post/jacky-liang-subway-beating-death-judge-weighs-trial-delay-15-year-old-suspect/20146045/",
+          "language": "en"
+        },
         {
           "outlet": "Los Angeles Magazine",
           "title": "Jacky Liang Homicide: Judge Grants Delay as New Witnesses and Evidence Emerge",
@@ -684,6 +690,86 @@
           "outlet": "ABC News",
           "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
           "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "time": "evening",
+      "time_zh": "傍晚",
+      "category": "family",
+      "title": "Liang's family joins a vigil at the station where he was attacked",
+      "title_zh": "梁杰财家人出席事发车站的悼念会",
+      "summary": "Liang's relatives, including his 11-year-old son, joined a candlelight vigil and Buddhist ceremony beneath the Fort Hamilton Parkway station in Sunset Park. amNY estimated about 1,000 people; NBC New York reported thousands. His cousin Jimmy Wu thanked those who came.",
+      "summary_zh": "梁杰财的亲属,包括他11岁的儿子,出席了在日落公园Fort Hamilton Parkway车站下举行的烛光悼念会和佛教仪式。amNY估计约有1000人参加,NBC纽约台则报道有数千人。他的表弟吴吉明(Jimmy Wu)向到场者致谢。",
+      "sources": [
+        {
+          "outlet": "amNY",
+          "title": "Family of slain chef Jacky Liang break down into tears as they visit site of fatal beating",
+          "url": "https://www.amny.com/police-fire/family-of-slain-chef-jacky-liang-break-down-into-tears-as-they-visit-site-of-fatal-beating/",
+          "language": "en"
+        },
+        {
+          "outlet": "NBC New York",
+          "title": "Jacky Liang's family visits Brooklyn platform as thousands hold vigil for slain chef",
+          "url": "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/",
+          "language": "en"
+        },
+        {
+          "outlet": "CNN via ABC7 News",
+          "title": "Jacky Liang's 11-year-old son, now in the US, awaits father's funeral after deadly NYC subway attack",
+          "url": "https://abc7news.com/post/nyc-subway-attack-jacky-liangs-11-year-old-son-now-us-awaits-fathers-funeral-brooklyn-new-york-beating-death/20157899/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "category": "legal",
+      "title": "Family Court again keeps the 15-year-old in detention",
+      "title_zh": "家事法庭再次决定继续羁押15岁少女",
+      "summary": "A Family Court judge again denied the 15-year-old girl's request for release. She remains in detention while the court considers a suitable alternative, with the discussion continuing on Thursday.",
+      "summary_zh": "家事法庭法官再次驳回15岁少女的释放请求。她仍被羁押,法庭正在考虑合适的替代羁押方案,相关讨论将在周四继续。",
+      "sources": [
+        {
+          "outlet": "NewsNation",
+          "title": "17-year-old accused in Jacky Liang killing pleads not guilty",
+          "url": "https://www.newsnationnow.com/us-news/northeast/jie-cai-jacky-liang-subway-new-york-teens/",
+          "language": "en"
+        },
+        {
+          "outlet": "Yahoo News",
+          "title": "\"Family member\" of teen charged in Jacky Liang killing flips off crowd",
+          "url": "https://www.yahoo.com/news/us/articles/family-member-teen-charged-jacky-093611669.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "category": "government",
+      "title": "Governor Hochul announces $350 million for subway fare gates, citing Liang's death",
+      "title_zh": "州长霍楚宣布投入3.5亿美元升级地铁闸机,称受梁杰财之死推动",
+      "summary": "Governor Kathy Hochul announced $350 million to install modern fare gates at 50 more subway stations, expanding the MTA's overhaul to 200 stations serving more than 80% of riders by 2029. Authorities have said the three suspects entered the subway without paying. Asked how much Liang's death motivated the plan, Hochul said she was highly motivated by it. Public Advocate Jumaane Williams said more police and arrests alone would not provide the safety needed.",
+      "summary_zh": "纽约州长霍楚(Kathy Hochul)宣布投入3.5亿美元,在另外50个地铁站安装新式闸机,使大都会运输署(MTA)的闸机改造到2029年扩大至200个车站,覆盖八成以上乘客。当局称三名嫌疑人当时逃票进入地铁。被问及梁杰财之死对这项计划的推动作用时,霍楚表示她深受触动。公共倡导人Jumaane Williams则表示,仅靠增加警力和逮捕无法带来所需的安全。",
+      "sources": [
+        {
+          "outlet": "AP via CP24",
+          "title": "N.Y. governor announces US$350 million in funding for subway safety after Jacky Liang's death",
+          "url": "https://www.cp24.com/news/world/2026/12/15/ny-governor-announces-us350-million-in-funding-for-subway-safety-after-jacky-liangs-death/",
+          "language": "en"
+        },
+        {
+          "outlet": "CBS New York",
+          "title": "New NYC subway safety investments announced in wake of Jacky Liang murder",
+          "url": "https://www.cbsnews.com/newyork/news/governor-kathy-hochul-jacky-liang-murder-subway-safety/",
+          "language": "en"
+        },
+        {
+          "outlet": "amNY",
+          "title": "Fifty more subway stations to get modern fare gates by 2029 as Hochul touts more subway security in wake of Jacky Liang murder",
+          "url": "https://www.amny.com/nyc-transit/more-subway-station-fare-gates-hochul-jacky-liang/",
           "language": "en"
         }
       ]
