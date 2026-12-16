@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-15",
+  "last_reviewed": "2026-12-16",
   "phases": [
     {
       "start": "2026-11-25",
@@ -604,8 +604,8 @@
       "upcoming": true,
       "title": "Funeral in Brooklyn",
       "title_zh": "布鲁克林葬礼",
-      "summary": "Liang's funeral is scheduled for Friday, Dec 18, in Brooklyn; President Trump said the family would attend.",
-      "summary_zh": "梁杰财的葬礼定于12月18日(周五)在布鲁克林举行;特朗普表示家人将出席。",
+      "summary": "Liang's funeral is scheduled for Friday, Dec 18, at Wan Shou Funeral Home in Brooklyn, according to a report published December 11; no service time had been announced. President Trump said the family would attend.",
+      "summary_zh": "据12月11日的报道,梁杰财的葬礼定于12月18日(周五)在布鲁克林的万寿殡仪馆举行,具体时间尚未公布。特朗普表示家人将出席。",
       "sources": [
         {
           "outlet": "REVOLT via Yahoo News",
@@ -623,6 +623,12 @@
           "outlet": "CBS News",
           "title": "Jacky Liang's family arrives in U.S. ahead of funeral as supporters rally nationwide",
           "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "language": "en"
+        },
+        {
+          "outlet": "OKC Fox (syndicated)",
+          "title": "Brooklyn chef Jacky Liang's funeral set for Dec. 18 after deadly subway beating",
+          "url": "https://okcfox.com/news/nation-world/brooklyn-chef-jacky-liangs-funeral-set-for-dec-18-after-deadly-subway-beating-new-york-city-relatives-chinese-immigrant-president-trump-visas-mayor-mamdani-gofundme-fundraiser-nypd-national-guard-teens-charged",
           "language": "en"
         }
       ]
