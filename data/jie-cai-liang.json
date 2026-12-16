@@ -712,7 +712,7 @@
         },
         {
           "outlet": "NBC New York",
-          "title": "Jacky Liang's family visits Brooklyn platform as thousands hold vigil for slain chef",
+          "title": "‘Justice for Jacky’: Thousands march in NYC as family arrives from China",
           "url": "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/",
           "language": "en"
         },
@@ -729,15 +729,9 @@
       "category": "legal",
       "title": "Family Court again keeps the 15-year-old in detention",
       "title_zh": "家事法庭再次决定继续羁押15岁少女",
-      "summary": "A Family Court judge again denied the 15-year-old girl's request for release. She remains in detention while the court considers a suitable alternative, with the discussion continuing on Thursday.",
-      "summary_zh": "家事法庭法官再次驳回15岁少女的释放请求。她仍被羁押,法庭正在考虑合适的替代羁押方案,相关讨论将在周四继续。",
+      "summary": "A Family Court judge again denied the 15-year-old girl's request for release. She could be released if her home state provides appropriate child services.",
+      "summary_zh": "家事法庭法官再次驳回15岁少女的释放请求。如果她所在的州能提供合适的儿童服务,她有可能获释。",
       "sources": [
-        {
-          "outlet": "NewsNation",
-          "title": "17-year-old accused in Jacky Liang killing pleads not guilty",
-          "url": "https://www.newsnationnow.com/us-news/northeast/jie-cai-jacky-liang-subway-new-york-teens/",
-          "language": "en"
-        },
         {
           "outlet": "Yahoo News",
           "title": "\"Family member\" of teen charged in Jacky Liang killing flips off crowd",
@@ -751,8 +745,8 @@
       "category": "government",
       "title": "Governor Hochul announces $350 million for subway fare gates, citing Liang's death",
       "title_zh": "州长霍楚宣布投入3.5亿美元升级地铁闸机,称受梁杰财之死推动",
-      "summary": "Governor Kathy Hochul announced $350 million to install modern fare gates at 50 more subway stations, expanding the MTA's overhaul to 200 stations serving more than 80% of riders by 2029. Authorities have said the three suspects entered the subway without paying. Asked how much Liang's death motivated the plan, Hochul said she was highly motivated by it. Public Advocate Jumaane Williams said more police and arrests alone would not provide the safety needed.",
-      "summary_zh": "纽约州长霍楚(Kathy Hochul)宣布投入3.5亿美元,在另外50个地铁站安装新式闸机,使大都会运输署(MTA)的闸机改造到2029年扩大至200个车站,覆盖八成以上乘客。当局称三名嫌疑人当时逃票进入地铁。被问及梁杰财之死对这项计划的推动作用时,霍楚表示她深受触动。公共倡导人Jumaane Williams则表示,仅靠增加警力和逮捕无法带来所需的安全。",
+      "summary": "Governor Kathy Hochul announced $350 million to install modern fare gates at 50 more subway stations, expanding the MTA's overhaul to 200 stations serving more than 80% of riders by 2029. Authorities have said the three suspects entered the subway without paying. Asked how much Liang's death motivated the plan, Hochul said she was highly motivated by it.",
+      "summary_zh": "纽约州长霍楚(Kathy Hochul)宣布投入3.5亿美元,在另外50个地铁站安装新式闸机,使大都会运输署(MTA)的闸机改造到2029年扩大至200个车站,覆盖八成以上乘客。当局称三名嫌疑人当时逃票进入地铁。被问及梁杰财之死对这项计划的推动作用时,霍楚表示她深受触动。",
       "sources": [
         {
           "outlet": "AP via CP24",
