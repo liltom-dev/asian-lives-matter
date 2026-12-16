@@ -8,8 +8,11 @@ name: Daily news update
 # - If there is no news, nothing is opened.
 
 on:
+  # GitHub can delay or drop scheduled runs, especially on new repos, so there are two a day.
+  # The second run adds to the open daily-update PR and skips candidates already reported.
   schedule:
     - cron: "7 15 * * *" # 7:07 a.m. Pacific in winter (8:07 a.m. during daylight time)
+    - cron: "37 21 * * *" # 1:37 p.m. Pacific in winter (2:37 p.m. during daylight time)
   workflow_dispatch: # "Run workflow" button on the Actions tab
 
 concurrency:
