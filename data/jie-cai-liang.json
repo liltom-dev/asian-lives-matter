@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-18",
+  "last_reviewed": "2026-12-19",
   "phases": [
     {
       "start": "2026-11-25",
@@ -679,16 +679,21 @@
     {
       "date": "2026-12-17",
       "category": "legal",
-      "upcoming": true,
-      "title": "Two younger suspects due back in Family Court",
-      "title_zh": "两名较年幼嫌疑人将再次在家事法庭出庭",
-      "summary": "The 15-year-old girl and the 13-year-old boy were ordered to return to Brooklyn Family Court on Thursday.",
-      "summary_zh": "15岁少女和13岁男孩被要求于周四再次到布鲁克林家事法庭出庭。",
+      "title": "Family Court releases the 15-year-old to her mother's custody; the 13-year-old stays detained",
+      "title_zh": "家事法庭裁定15岁少女交由母亲监护;13岁男孩继续被羁押",
+      "summary": "A Brooklyn Family Court judge ordered the 15-year-old girl released to her mother's custody. Newsweek reported conditions including remote supervision, home schooling with a tutor and no travel to Brooklyn. Fox 5 NY said she faces charges including attempted assault, menacing and theft of services. Newsweek reported the 13-year-old boy remains detained; his charges include second-degree murder and first-degree manslaughter as a minor. Newsweek gave the girl's next court date as January 11.",
+      "summary_zh": "布鲁克林家事法庭法官裁定,15岁少女交由母亲监护。《新闻周刊》报道,附带条件包括远程监督、聘请家教在家学习以及不得前往布鲁克林。福克斯5台称她面临袭击未遂、威胁及逃票等指控。《新闻周刊》报道,13岁男孩仍被羁押,他以未成年人身份面临二级谋杀和一级过失杀人等指控。《新闻周刊》称该少女下次出庭日期为1月11日。",
       "sources": [
         {
-          "outlet": "ABC News",
-          "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
-          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+          "outlet": "Fox 5 NY (via FOX 35 Orlando)",
+          "title": "15-year-old suspect in Jacky Liang beating to be released from custody into mother's care",
+          "url": "https://www.fox35orlando.com/news/jacky-liang-death-case-15-year-old-suspect-to-be-released-from-custody",
+          "language": "en"
+        },
+        {
+          "outlet": "Newsweek",
+          "title": "New York judge weighs releasing teen girl in Jacky Liang case today",
+          "url": "https://newsweek.com/new-york-judge-weighs-releasing-teen-girl-in-jacky-liang-case-today-12835791",
           "language": "en"
         }
       ]
