@@ -1,6 +1,6 @@
 {
   "case": "qin-angel-liang",
-  "last_reviewed": "2026-12-12",
+  "last_reviewed": "2026-12-20",
   "phases": [
     {
       "start": "2026-12-05",
@@ -11,7 +11,7 @@
     },
     {
       "start": "2026-12-08",
-      "end": "2026-12-10",
+      "end": "2026-12-14",
       "label": "Charges & hate-crime finding",
       "label_zh": "起诉与仇恨犯罪认定",
       "color": "#b8923a"
@@ -121,6 +121,22 @@
           "title": "Asian communities from U.S. to China remain rattled by deadly attack on Chinese chef in NY subway",
           "url": "https://www.pbs.org/newshour/nation/asian-communities-from-u-s-to-china-remain-rattled-by-deadly-attack-on-chinese-chef-in-ny-subway",
           "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "category": "community",
+      "title": "Rep. Grace Meng and Assemblymember Grace Lee visit Liang at her salon",
+      "title_zh": "孟昭文议员与李荣恩州众议员到店探望 Liang",
+      "summary": "Congresswoman Grace Meng and Assemblymember Grace Lee visited Liang at her Madison Street salon. World Journal reported that Liang described her mental state as poor and said she needs counseling, and that some regular customers have stayed away. Community members have sent letters and donations, and a community group installed security cameras. Her lawyer said the suspect remains in custody, with a further arraignment expected in January and hate-crime charges anticipated.",
+      "summary_zh": "联邦众议员孟昭文和州众议员李荣恩到访 Liang 位于麦迪逊街的美甲店探望。《世界日报》报道,Liang 表示自己精神状态很差,需要心理辅导,部分老顾客因此不再上门。社区民众寄来信件和捐款,一个社区团体为她在店内安装了监控摄像头。她的律师表示嫌疑人仍被羁押,预计1月还将再次提审,并预计面临仇恨犯罪指控。",
+      "sources": [
+        {
+          "outlet": "World Journal",
+          "title": "紐約華埠美甲店主遭仇恨暴力險喪命 憂嫌犯獲釋尋仇",
+          "url": "https://www.worldjournal.com/wj/story/121470/9940229",
+          "language": "zh"
         }
       ]
     }

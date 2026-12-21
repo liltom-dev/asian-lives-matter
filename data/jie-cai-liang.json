@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-18",
+  "last_reviewed": "2026-12-19",
   "phases": [
     {
       "start": "2026-11-25",
@@ -679,16 +679,21 @@
     {
       "date": "2026-12-17",
       "category": "legal",
-      "upcoming": true,
-      "title": "Two younger suspects due back in Family Court",
-      "title_zh": "两名较年幼嫌疑人将再次在家事法庭出庭",
-      "summary": "The 15-year-old girl and the 13-year-old boy were ordered to return to Brooklyn Family Court on Thursday.",
-      "summary_zh": "15岁少女和13岁男孩被要求于周四再次到布鲁克林家事法庭出庭。",
+      "title": "Family Court releases the 15-year-old to her mother's custody",
+      "title_zh": "家事法庭裁定15岁少女交由母亲监护",
+      "summary": "At a Thursday hearing, a Brooklyn Family Court judge ordered the 15-year-old girl released to her mother's custody. Fox 5 NY said she faces charges including attempted assault and menacing as a minor. Newsweek reported remote supervision, home tutoring and no travel to Brooklyn; it said an earlier Connecticut supervision requirement was set but did not say if it was met. Fox 5 said the 13-year-old boy faces murder and manslaughter charges as a minor, without giving his status; Newsweek said he remains detained. Newsweek gave January 11 as her next court date.",
+      "summary_zh": "在周四的庭审中,布鲁克林家事法庭法官裁定15岁少女交由母亲监护。福克斯5台称,她以未成年人身份面临袭击未遂和威胁等指控。《新闻周刊》报道,她须接受远程监督、请家教在家学习且不得前往布鲁克林;该报称法官此前曾要求在康涅狄格州安排监督措施,但未说明是否已落实。福克斯5台称,13岁男孩以未成年人身份面临谋杀和过失杀人指控,未说明他的处置情况;《新闻周刊》称他仍被羁押。《新闻周刊》称该少女下次出庭日期为1月11日。",
       "sources": [
         {
-          "outlet": "ABC News",
-          "title": "17-year-old suspect pleads not guilty in fatal subway beating of chef Jie Cai 'Jacky' Liang",
-          "url": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+          "outlet": "Fox 5 NY (via LiveNOW from FOX)",
+          "title": "15-year-old suspect in Jacky Liang beating released from custody into mother's care",
+          "url": "https://www.livenowfox.com/news/jacky-liang-death-case-15-year-old-suspect-to-be-released-from-custody",
+          "language": "en"
+        },
+        {
+          "outlet": "Newsweek",
+          "title": "Judge releases Jacky Liang suspect, family says 'both communities' hurting",
+          "url": "https://newsweek.com/new-york-judge-weighs-releasing-teen-girl-in-jacky-liang-case-today-12835791",
           "language": "en"
         }
       ]
