@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-19",
+  "last_reviewed": "2026-12-21",
   "phases": [
     {
       "start": "2026-11-25",
@@ -603,8 +603,8 @@
       "category": "family",
       "title": "Hundreds attend Liang's funeral in Brooklyn",
       "title_zh": "数百人出席梁杰财在布鲁克林的葬礼",
-      "summary": "Liang's funeral was held on Friday morning, Dec 18, at Wan Shou Funeral Home in Brooklyn. Hundreds of people attended, including relatives who traveled from China, and his 11-year-old son. Mayor Zohran Mamdani, Governor Kathy Hochul, Connecticut Attorney General William Tong and his cousin Jimmy Wu were among the speakers; Wu closed with \"We are Jacky, we are one.\" ABC News reported that he was buried at Moravian Cemetery on Staten Island.",
-      "summary_zh": "梁杰财的葬礼于12月18日(周五)上午在布鲁克林的万寿殡仪馆举行。数百人到场,包括从中国赶来的亲属和他11岁的儿子。纽约市长曼达尼(Zohran Mamdani)、州长霍楚(Kathy Hochul)、康涅狄格州总检察长William Tong以及他的表弟Jimmy Wu等人先后发言,Wu以“We are Jacky, we are one”作结。据ABC新闻报道,他安葬于史坦顿岛的摩拉维亚公墓(Moravian Cemetery)。",
+      "summary": "Liang's funeral was held on Friday morning, Dec 18, at Wan Shou Funeral Home in Brooklyn. Hundreds attended (Cnyes put it above 1,000), including relatives from China and his 11-year-old son. Mayor Zohran Mamdani, Governor Kathy Hochul, Connecticut Attorney General William Tong and cousin Jimmy Wu spoke. ABC News reported burial at Moravian Cemetery on Staten Island. Cnyes said Wu announced plans for a nonprofit, \"WE ARE JACKY\"; no formal launch was reported.",
+      "summary_zh": "梁杰财的葬礼于12月18日(周五)上午在布鲁克林的万寿殡仪馆举行。数百人到场(鉅亨网称逾千人),包括从中国赶来的亲属和他11岁的儿子。纽约市长曼达尼(Zohran Mamdani)、州长霍楚(Kathy Hochul)、康涅狄格州总检察长William Tong以及他的表弟Jimmy Wu等人发言。据ABC新闻报道,他安葬于史坦顿岛的摩拉维亚公墓(Moravian Cemetery)。鉅亨网称Wu宣布计划成立名为“WE ARE JACKY”的公益机构,目前未见正式成立的报道。",
       "sources": [
         {
           "outlet": "ABC News",
@@ -623,6 +623,12 @@
           "title": "‘We cannot bring Jacky back’: Hundreds gather to mourn slain chef ‘Jacky’ Liang at funeral",
           "url": "https://www.brooklynpaper.com/jacky-liang-funeral-brooklyn-slaying-mourners/",
           "language": "en"
+        },
+        {
+          "outlet": "Cnyes (via WantGoo)",
+          "title": "梁杰財葬禮逾千人送別!家屬宣布成立公益機構、15歲嫌犯獲准返家",
+          "url": "https://www.wantgoo.com/news/1269325",
+          "language": "zh"
         }
       ]
     },
