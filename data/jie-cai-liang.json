@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-19",
+  "last_reviewed": "2026-12-22",
   "phases": [
     {
       "start": "2026-11-25",
@@ -603,8 +603,8 @@
       "category": "family",
       "title": "Hundreds attend Liang's funeral in Brooklyn",
       "title_zh": "数百人出席梁杰财在布鲁克林的葬礼",
-      "summary": "Liang's funeral was held on Friday morning, Dec 18, at Wan Shou Funeral Home in Brooklyn. Hundreds of people attended, including relatives who traveled from China, and his 11-year-old son. Mayor Zohran Mamdani, Governor Kathy Hochul, Connecticut Attorney General William Tong and his cousin Jimmy Wu were among the speakers; Wu closed with \"We are Jacky, we are one.\" ABC News reported that he was buried at Moravian Cemetery on Staten Island.",
-      "summary_zh": "梁杰财的葬礼于12月18日(周五)上午在布鲁克林的万寿殡仪馆举行。数百人到场,包括从中国赶来的亲属和他11岁的儿子。纽约市长曼达尼(Zohran Mamdani)、州长霍楚(Kathy Hochul)、康涅狄格州总检察长William Tong以及他的表弟Jimmy Wu等人先后发言,Wu以“We are Jacky, we are one”作结。据ABC新闻报道,他安葬于史坦顿岛的摩拉维亚公墓(Moravian Cemetery)。",
+      "summary": "Liang's funeral was held on Friday morning, Dec 18, at Wan Shou Funeral Home in Brooklyn. Hundreds attended (Cnyes put it above 1,000), including relatives from China and his 11-year-old son. Mayor Zohran Mamdani, Governor Kathy Hochul, Connecticut Attorney General William Tong and cousin Jimmy Wu spoke. ABC News reported burial at Moravian Cemetery on Staten Island. Cnyes said Wu announced plans for a nonprofit, \"WE ARE JACKY\"; no formal launch was reported.",
+      "summary_zh": "梁杰财的葬礼于12月18日(周五)上午在布鲁克林的万寿殡仪馆举行。数百人到场(鉅亨网称逾千人),包括从中国赶来的亲属和他11岁的儿子。纽约市长曼达尼(Zohran Mamdani)、州长霍楚(Kathy Hochul)、康涅狄格州总检察长William Tong以及他的表弟Jimmy Wu等人发言。据ABC新闻报道,他安葬于史坦顿岛的摩拉维亚公墓(Moravian Cemetery)。鉅亨网称Wu宣布计划成立名为“WE ARE JACKY”的公益机构,目前未见正式成立的报道。",
       "sources": [
         {
           "outlet": "ABC News",
@@ -623,6 +623,12 @@
           "title": "‘We cannot bring Jacky back’: Hundreds gather to mourn slain chef ‘Jacky’ Liang at funeral",
           "url": "https://www.brooklynpaper.com/jacky-liang-funeral-brooklyn-slaying-mourners/",
           "language": "en"
+        },
+        {
+          "outlet": "Cnyes (via WantGoo)",
+          "title": "梁杰財葬禮逾千人送別!家屬宣布成立公益機構、15歲嫌犯獲准返家",
+          "url": "https://www.wantgoo.com/news/1269325",
+          "language": "zh"
         }
       ]
     },
@@ -769,6 +775,44 @@
           "title": "Fifty more subway stations to get modern fare gates by 2029 as Hochul touts more subway security in wake of Jacky Liang murder",
           "url": "https://www.amny.com/nyc-transit/more-subway-station-fare-gates-hochul-jacky-liang/",
           "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "category": "family",
+      "title": "Cousin pauses fundraiser donations, citing exhaustion and plans for a foundation",
+      "title_zh": "表弟暂停募捐接收捐款,称身心疲惫并考虑成立基金会",
+      "summary": "Newsweek reported that organizer Jimmy Wu paused donations to the family's GoFundMe on the evening of Dec 12, and GoFundMe confirmed he had initiated the pause. The total stood at about $12.3 million. Wu said he needed time to care for his family and bury his cousin, was seeking experienced people to manage the money transparently, and would take seriously supporters' calls to reopen donations and set up a foundation in Liang's honor.",
+      "summary_zh": "据《新闻周刊》报道,发起人吉明(Jimmy Wu)于12月12日晚暂停了家属GoFundMe募捐的接收捐款,GoFundMe证实暂停由他本人发起,当时总额约为1230万美元。他表示需要时间照顾家人、安葬表哥,并在寻找有经验的人以透明方式管理善款,同时会认真考虑支持者提出的重新开放捐款和以梁杰财之名成立基金会的建议。",
+      "sources": [
+        {
+          "outlet": "Newsweek",
+          "title": "Jacky Liang GoFundMe donations paused as rallies held nationwide",
+          "url": "https://newsweek.com/jacky-liang-gofundme-donations-paused-rallies-nationwide-12820267",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "category": "legal",
+      "title": "Former NYPD deputy commissioner Hugh Mo to represent Liang's family free of charge",
+      "title_zh": "前纽约警察局副局长莫虎免费代理梁杰财家属",
+      "summary": "After the ruling keeping the 17-year-old's case in adult court, lawyer Hugh Mo appeared alongside Brooklyn District Attorney Eric Gonzalez as the family's attorney. IBTimes reported he is taking the case pro bono and that the family wants justice and accountability; a Chinese-language report said Mo confirmed on Dec 14 that his firm had taken over the family's representation at no charge.",
+      "summary_zh": "法官裁定17岁嫌疑人案件继续留在成人法庭后,律师莫虎(Hugh Mo)与布鲁克林地方检察官埃里克·冈萨雷斯一同出席,以家属律师身份露面。国际财经时报报道称,他将免费代理此案,家属希望获得公正并追究责任;一篇中文报道称,莫虎12月14日证实其律所已无偿接手家属的代理工作。",
+      "sources": [
+        {
+          "outlet": "IBTimes UK",
+          "title": "Who Is Hugh Mo? NYPD's First Asian-American Deputy Commissioner Takes on Jacky Liang Case Pro Bono",
+          "url": "https://www.ibtimes.co.uk/hugh-mo-represents-jacky-liang-family-1839000",
+          "language": "en"
+        },
+        {
+          "outlet": "Chengdu Business Daily via Sina News",
+          "title": "泰斗级华裔律师接手梁杰财案:曾整顿纽约警察局、系现任美最高法大法官“引路人”",
+          "url": "https://news.sina.cn/2026-12-16/detail-inkeieyu1301034.d.html",
+          "language": "zh"
         }
       ]
     }
