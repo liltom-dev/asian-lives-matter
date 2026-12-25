@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-22",
+  "last_reviewed": "2026-12-24",
   "phases": [
     {
       "start": "2026-11-25",
@@ -25,7 +25,7 @@
     },
     {
       "start": "2026-12-15",
-      "end": "2026-12-18",
+      "end": "2026-12-24",
       "label": "Upcoming",
       "label_zh": "后续日程",
       "color": "#a8a49a"
@@ -813,6 +813,28 @@
           "title": "泰斗级华裔律师接手梁杰财案:曾整顿纽约警察局、系现任美最高法大法官“引路人”",
           "url": "https://news.sina.cn/2026-12-16/detail-inkeieyu1301034.d.html",
           "language": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "category": "government",
+      "title": "Rep. Meng and Mayor Mamdani unveil \"Get Home Safe\" federal safety agenda",
+      "title_zh": "孟昭文与市长曼达尼公布\"安全回家\"联邦安全议程",
+      "summary": "At an event in Flushing, Queens, Rep. Grace Meng, joined by Mayor Zohran Mamdani, outlined a federal agenda prompted by Liang's killing. It covers youth violence prevention, hate-crime investigation and prevention, and transit safety measures such as staffing, emergency call boxes, lighting and platform barriers. CBS New York described it as a framework light on specifics. Meng said she will push for it when the new Congress convenes in January.",
+      "summary_zh": "在皇后区法拉盛的一场活动上,联邦众议员孟昭文(Grace Meng)在市长佐兰·曼达尼(Zohran Mamdani)陪同下,公布了一项因梁杰财遇害而起的联邦议程,内容涵盖预防青少年暴力、仇恨犯罪的调查与预防,以及地铁安全措施,如增加人手、紧急呼叫装置、照明和站台屏障。CBS纽约台称这只是一个框架,细节不多。孟昭文表示将在新一届国会1月开议后推动。",
+      "sources": [
+        {
+          "outlet": "amNY",
+          "title": "'Get Home Safe': Mamdani and Meng seek new federal funding plan to boost subway safety in wake of Jacky Liang murder",
+          "url": "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/",
+          "language": "en"
+        },
+        {
+          "outlet": "CBS New York",
+          "title": "Federal \"Get Home Safe\" legislation aims to reduce crime in NYC after Jacky Liang's murder",
+          "url": "https://www.cbsnews.com/newyork/news/get-home-safe-legislation-zohran-mamdani-grace-meng-nyc-jacky-liang/",
+          "language": "en"
         }
       ]
     }
