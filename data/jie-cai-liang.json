@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-24",
+  "last_reviewed": "2026-12-26",
   "phases": [
     {
       "start": "2026-11-25",
@@ -25,7 +25,7 @@
     },
     {
       "start": "2026-12-15",
-      "end": "2026-12-24",
+      "end": "2026-12-26",
       "label": "Upcoming",
       "label_zh": "后续日程",
       "color": "#a8a49a"
@@ -834,6 +834,38 @@
           "outlet": "CBS New York",
           "title": "Federal \"Get Home Safe\" legislation aims to reduce crime in NYC after Jacky Liang's murder",
           "url": "https://www.cbsnews.com/newyork/news/get-home-safe-legislation-zohran-mamdani-grace-meng-nyc-jacky-liang/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "category": "community",
+      "title": "Asian American Foundation launches $25 million Asian American Safety Fund",
+      "title_zh": "亚裔美国人基金会推出2500万美元“亚裔安全基金”",
+      "summary": "The Asian American Foundation announced a $25 million Asian American Safety Fund after Liang's death. According to amNY, it is meant to give victims of anti-Asian violence and their families financial, legal and social help, and to back criminal justice reform, repeat-offense reduction, safety technology in subways and commercial areas, and youth violence prevention. The foundation's CEO and board co-founder Peng Zhao were quoted.",
+      "summary_zh": "梁杰财离世后,亚裔美国人基金会宣布设立2500万美元的“亚裔安全基金”。据amNY报道,基金将为针对亚裔暴力的受害者及其家属提供经济、法律和社会服务方面的帮助,并支持刑事司法改革、减少再犯、在地铁和商业区推广安全技术以及预防青少年暴力。报道引述了该基金会首席执行官和董事会联合创始人赵鹏的话。",
+      "sources": [
+        {
+          "outlet": "amNY",
+          "title": "Asian American Foundation placing $25 million into safety programs following Jacky Liang murder",
+          "url": "https://www.amny.com/new-york/asian-american-foundation-safety-fund-jacky-liang/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "category": "family",
+      "title": "Liang's family flies to China to tell his mother of his death",
+      "title_zh": "梁杰财家人飞往中国,向其母亲告知噩耗",
+      "summary": "According to family lawyer Hugh Mo, relatives boarded a flight from JFK to Guangdong on Friday night, Dec. 25. Cousin Jimmy Wu said the family would go to the ancestral village in Enping, place Liang's memorial tablet with those of his ancestors, and tell his 75-year-old mother that he was killed. Family attorney Jennifer Wu told CNN the family had held back the news out of concern for her heart condition. Fox News reported on Dec. 26.",
+      "summary_zh": "据家属律师莫虎(Hugh Mo)说,亲属于12月25日(周五)晚从肯尼迪机场搭机前往广东。表亲Jimmy Wu表示,家人将前往恩平祖籍地,把梁杰财的牌位与祖先牌位供奉在一起,并告知他75岁的母亲儿子遇害的消息。家属律师Jennifer Wu对CNN说,此前出于对她心脏状况的担心而没有告知。福克斯新闻于12月26日报道。",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Jacky Liang's family to tell his 75-year-old mother he was murdered",
+          "url": "https://www.foxnews.com/us/jacky-liangs-family-travel-china-tell-his-mother-his-death-cousin",
           "language": "en"
         }
       ]
