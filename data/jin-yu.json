@@ -1,6 +1,6 @@
 {
   "case": "jin-yu",
-  "last_reviewed": "2026-12-12",
+  "last_reviewed": "2026-12-25",
   "phases": [
     {
       "start": "2026-11-20",
@@ -18,7 +18,7 @@
     },
     {
       "start": "2026-12-09",
-      "end": "2026-12-12",
+      "end": "2026-12-22",
       "label": "Indictment",
       "label_zh": "正式起诉",
       "color": "#b8923a"
@@ -135,6 +135,50 @@
           "outlet": "香港01",
           "title": "谷爱凌为2名纽约遇害华妇各捐款1.1万美元",
           "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E4%B8%AD%E5%9B%BD/60421084/%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%BA2%E5%90%8D%E7%BA%BD%E7%BA%A6%E9%81%87%E5%AE%B3%E5%8D%8E%E5%A6%87%E5%90%84%E6%8D%90%E6%AC%BE1-1%E4%B8%87%E7%BE%8E%E5%85%83-%E6%AD%A4%E5%89%8D%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E6%8D%90%E9%80%BE11%E4%B8%87",
+          "language": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "category": "family",
+      "title": "Yu’s son begins a solitary protest on Wall Street seeking justice",
+      "title_zh": "余金花之子在华尔街独自发起请愿,要求严惩凶手",
+      "summary": "Yu’s son, Zongzheng Liu, 35, travelled from Florida and began handing out flyers on Wall Street on December 8, calling for a maximum sentence for the suspect and bail reform. Reports note a judge had released the suspect under supervision on petty larceny charges the day before the killing, although prosecutors had asked for bail. The suspect has been charged with murder and sexual abuse, among other counts; Dimsum Daily reports he has pleaded not guilty.",
+      "summary_zh": "余金花的儿子 Zongzheng Liu(35岁)从佛罗里达赶到纽约,自12月8日起在华尔街发放传单,呼吁对嫌疑人处以最高刑期并改革保释制度。报道称,嫌疑人在案发前一天因小额盗窃案被法官裁定监督释放,而检方当时曾要求设定保释金。嫌疑人被控谋杀、性侵犯等多项罪名;据 Dimsum Daily 报道,他已作无罪答辩。",
+      "sources": [
+        {
+          "outlet": "World Journal",
+          "title": "余金花案家属求助 (Dec. 21, 2026)",
+          "url": "https://www.worldjournal.com/wj/story/121390/9952519",
+          "language": "zh"
+        },
+        {
+          "outlet": "Dimsum Daily",
+          "title": "Son of 62-year-old woman raped and strangled in Chinatown fights for justice on Wall Street",
+          "url": "https://www.dimsumdaily.hk/son-of-62-year-old-woman-raped-and-strangled-in-chinatown-fights-for-justice-on-wall-street%EF%BF%BC/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "category": "family",
+      "title": "Yu’s husband describes nights without a home and calls for a life sentence",
+      "title_zh": "余金花的丈夫讲述无家可归的夜晚,要求终身监禁",
+      "summary": "In an ABC7 interview, Yu’s husband, 63, said he spent the night after the killing in a McDonald’s and then in the subway, and that victim services reached him only the week before the report, more than three weeks later. A family attorney said she hoped that would not happen again. He said he wants the suspect to spend his life in prison. World Journal reported he is now staying in a Chinatown shelter after being unable to pay rent.",
+      "summary_zh": "在ABC7的采访中,余金花63岁的丈夫表示,案发后他先后在麦当劳和地铁里过夜,直到报道前一周、即案发三周多之后才开始获得受害者援助服务。家属律师表示,希望这类情况不再发生。他希望嫌疑人终身服刑。《世界日报》报道,他因无力支付房租,目前住在华埠一处收容所。",
+      "sources": [
+        {
+          "outlet": "ABC7 New York",
+          "title": "Husband says he slept in subway after wife's brutal murder in Chinatown apartment",
+          "url": "https://abc7ny.com/post/chinatown-murder-husband-jin-hua-yu-says-nyc-failed/20185711/",
+          "language": "en"
+        },
+        {
+          "outlet": "World Journal",
+          "title": "余金花案家属求助 (Dec. 21, 2026)",
+          "url": "https://www.worldjournal.com/wj/story/121390/9952519",
           "language": "zh"
         }
       ]
