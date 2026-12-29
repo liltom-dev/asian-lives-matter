@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-26",
+  "last_reviewed": "2026-12-29",
   "phases": [
     {
       "start": "2026-11-25",
@@ -25,7 +25,7 @@
     },
     {
       "start": "2026-12-15",
-      "end": "2026-12-26",
+      "end": "2026-12-31",
       "label": "Upcoming",
       "label_zh": "后续日程",
       "color": "#a8a49a"
@@ -867,6 +867,28 @@
           "title": "Jacky Liang's family to tell his 75-year-old mother he was murdered",
           "url": "https://www.foxnews.com/us/jacky-liangs-family-travel-china-tell-his-mother-his-death-cousin",
           "language": "en"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "category": "family",
+      "title": "Family reaches Enping and tells Liang's mother of his death",
+      "title_zh": "家属抵达恩平,向梁杰财的母亲告知噩耗",
+      "summary": "Seven relatives, including cousin Jimmy Wu, landed at Guangzhou's Baiyun airport in the early hours of Dec. 27 and went on to the family's home village in Shengtang town, Enping. Reports said Liang's 75-year-old mother was told that morning; villagers did not know how the news was delivered. A village official said comforting the family was going steadily and that residents had been asked not to share details about the family with outsiders. Wu said the family also planned to place Liang's memorial tablet with those of his ancestors.",
+      "summary_zh": "包括表亲Jimmy Wu在内的七名亲属于12月27日凌晨抵达广州白云机场,随后前往恩平圣堂镇的老家。报道称,梁杰财75岁的母亲当天上午得知了噩耗;村民不清楚消息是如何告知的。一名村干部表示,对家属的安抚工作正在稳步进行,村里已要求村民不要向外人透露这户人家的情况。Jimmy Wu说,家人还计划把梁杰财的牌位与祖先牌位供奉在一起。",
+      "sources": [
+        {
+          "outlet": "The Standard (HK)",
+          "title": "Family of slain NYC chef Jacky Liang returns to Guangdong to tell elderly mother",
+          "url": "https://www.thestandard.com.hk/world/article/352423/Family-of-slain-NYC-chef-Jacky-Liang-returns-to-Guangdong-to-tell-elderly-mother",
+          "language": "en"
+        },
+        {
+          "outlet": "Sing Tao Headline",
+          "title": "梁杰财案|家人抵恩平老家告知噩耗 75岁梁母获接走干部要村民封嘴",
+          "url": "https://www.stheadline.com/zh-hans/realtime-world/3652242/梁杰财案家人抵恩平老家告知噩耗-75岁梁母获接走干部要村民封嘴",
+          "language": "zh"
         }
       ]
     }
