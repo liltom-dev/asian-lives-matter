@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-29",
+  "last_reviewed": "2026-12-30",
   "phases": [
     {
       "start": "2026-11-25",
@@ -25,7 +25,7 @@
     },
     {
       "start": "2026-12-15",
-      "end": "2026-12-31",
+      "end": "2027-01-15",
       "label": "Upcoming",
       "label_zh": "后续日程",
       "color": "#a8a49a"
@@ -888,6 +888,22 @@
           "outlet": "Sing Tao Headline",
           "title": "梁杰财案|家人抵恩平老家告知噩耗 75岁梁母获接走干部要村民封嘴",
           "url": "https://www.stheadline.com/zh-hans/realtime-world/3652242/梁杰财案家人抵恩平老家告知噩耗-75岁梁母获接走干部要村民封嘴",
+          "language": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "category": "family",
+      "title": "Cousin Jimmy Wu makes first public statement since reaching Enping",
+      "title_zh": "表弟吴继明抵达恩平后首次公开发声",
+      "summary": "In his first public remarks since the family reached Liang's hometown, cousin Jimmy Wu shared a conversation with Liang's 11-year-old son about what it means to be a good child, according to Sing Tao. Wu also recalled family holiday meals and karaoke, and said he now speaks for ordinary, hardworking people who want dignity, respect and a safe way home.",
+      "summary_zh": "据星岛报道,表弟Jimmy Wu(吴继明)在家人抵达梁杰财家乡后首次公开发声,分享了他与梁杰财11岁儿子关于“什么是好孩子”的一段对话。他还回忆了家人在节日里一起吃饭、唱卡拉OK的情景,并表示自己现在是在为普通、辛勤工作、希望获得尊严与尊重并能平安回家的人发声。",
+      "sources": [
+        {
+          "outlet": "Sing Tao Headline",
+          "title": "梁杰财案︱表弟吴继明回恩平首发声 透露与表哥儿子揪心对话",
+          "url": "https://www.stheadline.com/zh-hans/realtime-china/3652664/梁杰财案表弟吴继明回恩平首发声-透露与表哥儿子揪心对话",
           "language": "zh"
         }
       ]
