@@ -1,6 +1,6 @@
 {
   "case": "jie-cai-liang",
-  "last_reviewed": "2026-12-30",
+  "last_reviewed": "2027-01-01",
   "phases": [
     {
       "start": "2026-11-25",
@@ -905,6 +905,25 @@
           "title": "梁杰财案︱表弟吴继明回恩平首发声 透露与表哥儿子揪心对话",
           "url": "https://www.stheadline.com/zh-hans/realtime-china/3652664/梁杰财案表弟吴继明回恩平首发声-透露与表哥儿子揪心对话",
           "language": "zh"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-11",
+      "time": "11:30 a.m.",
+      "time_zh": "上午11:30",
+      "category": "legal",
+      "upcoming": true,
+      "title": "Next Family Court date for the two younger suspects",
+      "title_zh": "两名较年幼嫌疑人下次出席家事法庭",
+      "summary": "LA Magazine reported that the juvenile defendants are due back in Brooklyn Family Court on January 11 at 11:30 a.m.; the same article also gave 10:30 a.m. as the time for the 13-year-old's in-person appearance. The 17-year-old, who is being tried as an adult, is next due in Brooklyn Supreme Court on February 8.",
+      "summary_zh": "据《LA Magazine》报道,两名未成年被告将于1月11日上午11:30回到布鲁克林家事法庭;同一报道另称13岁嫌疑人亲自出庭的时间为上午10:30。按成年人受审的17岁嫌疑人下次在布鲁克林最高法院出庭的日期为2月8日。",
+      "sources": [
+        {
+          "outlet": "LA Magazine",
+          "title": "Teen Girl Released to Mother's Custody in Jacky Liang Subway Homicide Case",
+          "url": "https://lamag.com/crimeinla/teen-girl-released-to-mothers-custody-in-jacky-liang-subway-homicide-case/",
+          "language": "en"
         }
       ]
     }
